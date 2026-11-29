@@ -2,15 +2,15 @@
   "ticker": "HEI",
   "cusip": "422806109",
   "sharesOutstanding": 55241647,
-  "lastUpdated": "2026-11-28T18:46:11.339Z",
+  "lastUpdated": "2026-11-29T19:06:47.513Z",
   "summary": {
     "funds": 441,
-    "totalShares": 19745541,
-    "pctOut": 35.743900000000004,
+    "totalShares": 19745406,
+    "pctOut": 35.743700000000004,
     "newFunds": 23,
-    "sellouts": 47,
+    "sellouts": 48,
     "linkedManagers": 25,
-    "linkedShares": 16928152
+    "linkedShares": 16928017
   },
   "newHolders": [
     {
@@ -432,6 +432,13 @@
       "manager": "FMR (Fidelity)",
       "lastShares": 6754,
       "lastReport": "2026-03-31"
+    },
+    {
+      "fundName": "PGIM Jennison Diversified Growth Fund",
+      "registrant": "Prudential Investment Portfolios 5",
+      "manager": "PGIM (Prudential)",
+      "lastShares": 6225,
+      "lastReport": "2026-01-30"
     },
     {
       "fundName": "OAK HARVEST LONG/SHORT HEDGED EQUITY",
@@ -1203,7 +1210,7 @@
     {
       "manager": "State Street",
       "fundCount": 12,
-      "shares": 628325,
+      "shares": 628190,
       "funds": [
         {
           "fundName": "State Street(R) SPDR(R) S&amp;P(R) Aerospace &amp; Defense ETF",
@@ -1227,7 +1234,7 @@
         },
         {
           "fundName": "State Street(R) SPDR(R) S&amp;P Kensho Future Security ETF",
-          "shares": 6126
+          "shares": 5991
         },
         {
           "fundName": "State Street(R) SPDR(R) S&amp;P Kensho Smart Mobility ETF",
@@ -4510,19 +4517,6 @@
       "action": "Bought"
     },
     {
-      "fundName": "State Street(R) SPDR(R) S&amp;P Kensho Future Security ETF",
-      "registrant": "SPDR SERIES TRUST",
-      "manager": "State Street",
-      "cik": "1064642",
-      "shares": 6126,
-      "value": 1857281,
-      "reportDate": "2026-09-30",
-      "priorShares": 5991,
-      "change": 135,
-      "pctOut": 0.0111,
-      "action": "Bought"
-    },
-    {
       "fundName": "T. Rowe Price Extended Equity Market Index Fund",
       "registrant": "T. ROWE PRICE INDEX TRUST, INC.",
       "manager": "T. Rowe Price",
@@ -4559,6 +4553,19 @@
       "priorShares": 4339,
       "change": 1718,
       "pctOut": 0.011000000000000001,
+      "action": "Bought"
+    },
+    {
+      "fundName": "State Street(R) SPDR(R) S&amp;P Kensho Future Security ETF",
+      "registrant": "SPDR SERIES TRUST",
+      "manager": "State Street",
+      "cik": "1064642",
+      "shares": 5991,
+      "value": 2133934,
+      "reportDate": "2026-06-30",
+      "priorShares": 4921,
+      "change": 1070,
+      "pctOut": 0.010799999999999999,
       "action": "Bought"
     },
     {

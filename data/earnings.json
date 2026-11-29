@@ -1,20 +1,6 @@
 {
-  "asOf": "2026-11-28T19:02:07.148Z",
+  "asOf": "2026-11-29T19:22:48.153Z",
   "companies": [
-    {
-      "sym": "HEI",
-      "name": "HEICO",
-      "main": true,
-      "lag": 29,
-      "lastReport": {
-        "period": "2026-07-31",
-        "filed": "2026-08-27"
-      },
-      "nextEstimated": {
-        "date": "2026-11-29",
-        "daysAway": 0
-      }
-    },
     {
       "sym": "RTX",
       "name": "RTX Corp",
@@ -26,7 +12,7 @@
       },
       "nextEstimated": {
         "date": "2027-01-21",
-        "daysAway": 53
+        "daysAway": 52
       }
     },
     {
@@ -40,7 +26,7 @@
       },
       "nextEstimated": {
         "date": "2027-01-25",
-        "daysAway": 57
+        "daysAway": 56
       }
     },
     {
@@ -54,7 +40,7 @@
       },
       "nextEstimated": {
         "date": "2027-01-28",
-        "daysAway": 60
+        "daysAway": 59
       }
     },
     {
@@ -68,7 +54,7 @@
       },
       "nextEstimated": {
         "date": "2027-01-29",
-        "daysAway": 61
+        "daysAway": 60
       }
     },
     {
@@ -82,7 +68,7 @@
       },
       "nextEstimated": {
         "date": "2027-02-01",
-        "daysAway": 64
+        "daysAway": 63
       }
     },
     {
@@ -96,7 +82,7 @@
       },
       "nextEstimated": {
         "date": "2027-02-05",
-        "daysAway": 68
+        "daysAway": 67
       }
     },
     {
@@ -110,7 +96,7 @@
       },
       "nextEstimated": {
         "date": "2027-02-05",
-        "daysAway": 68
+        "daysAway": 67
       }
     },
     {
@@ -124,7 +110,7 @@
       },
       "nextEstimated": {
         "date": "2027-02-06",
-        "daysAway": 69
+        "daysAway": 68
       }
     },
     {
@@ -138,7 +124,21 @@
       },
       "nextEstimated": {
         "date": "2027-02-11",
-        "daysAway": 74
+        "daysAway": 73
+      }
+    },
+    {
+      "sym": "HEI",
+      "name": "HEICO",
+      "main": true,
+      "lag": 29,
+      "lastReport": {
+        "period": "2026-07-31",
+        "filed": "2026-08-27"
+      },
+      "nextEstimated": {
+        "date": "2027-03-01",
+        "daysAway": 91
       }
     }
   ]
