@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T19:06:47.513Z",
+  "lastUpdated": "2026-12-01T00:01:01.030Z",
   "peers": [
     {
       "name": "RTX Corp.",
@@ -198,12 +198,6 @@
           "value": 875821433
         },
         {
-          "fund": "JPMORGAN TRUST II",
-          "manager": "JPMorgan",
-          "shares": 4418980,
-          "value": 838413075
-        },
-        {
           "fund": "AMERICAN FUNDS INSURANCE SERIES",
           "manager": "Capital Group (American Funds)",
           "shares": 3809781,
@@ -226,6 +220,12 @@
           "manager": "FMR (Fidelity)",
           "shares": 2735800,
           "value": 568307734
+        },
+        {
+          "fund": "AMERICAN BALANCED FUND",
+          "manager": "",
+          "shares": 2964651,
+          "value": 550387458
         }
       ]
     },
@@ -402,12 +402,6 @@
           "value": 802217802
         },
         {
-          "fund": "LOOMIS SAYLES FUNDS II",
-          "manager": "",
-          "shares": 3655297,
-          "value": 791262142
-        },
-        {
           "fund": "VANGUARD INSTITUTIONAL INDEX FUNDS",
           "manager": "Vanguard Group",
           "shares": 4180831,
@@ -418,6 +412,12 @@
           "manager": "",
           "shares": 4046496,
           "value": 752850581
+        },
+        {
+          "fund": "LOOMIS SAYLES FUNDS II",
+          "manager": "",
+          "shares": 3469532,
+          "value": 645506429
         },
         {
           "fund": "FIDELITY CONTRAFUND",
@@ -636,6 +636,12 @@
           "value": 363207941
         },
         {
+          "fund": "JPMorgan Trust I",
+          "manager": "JPMorgan",
+          "shares": 1555815,
+          "value": 351894237
+        },
+        {
           "fund": "Fidelity Rutland Square Trust II",
           "manager": "FMR (Fidelity)",
           "shares": 1328836,
@@ -676,12 +682,6 @@
           "manager": "MFS",
           "shares": 726074,
           "value": 177851826
-        },
-        {
-          "fund": "FIDELITY SELECT PORTFOLIOS",
-          "manager": "FMR (Fidelity)",
-          "shares": 722500,
-          "value": 176976375
         }
       ]
     },
@@ -1098,22 +1098,22 @@
           "value": 148732165
         },
         {
-          "fund": "JP MORGAN MUTUAL FUND INVESTMENT TRUST",
-          "manager": "JPMorgan",
-          "shares": 190587,
-          "value": 127102470
-        },
-        {
           "fund": "VANGUARD EXPLORER FUND",
           "manager": "Vanguard Group",
           "shares": 175914,
           "value": 115323941
         },
         {
+          "fund": "JP MORGAN MUTUAL FUND INVESTMENT TRUST",
+          "manager": "JPMorgan",
+          "shares": 181726,
+          "value": 110273154
+        },
+        {
           "fund": "JPMORGAN TRUST II",
           "manager": "JPMorgan",
-          "shares": 165154,
-          "value": 110141203
+          "shares": 158941,
+          "value": 96446988
         },
         {
           "fund": "JP MORGAN FLEMING MUTUAL FUND GROUP INC",
@@ -1302,12 +1302,6 @@
           "value": 51244191
         },
         {
-          "fund": "JPMorgan Trust I",
-          "manager": "JPMorgan",
-          "shares": 527191,
-          "value": 42496867
-        },
-        {
           "fund": "BARON INVESTMENT FUNDS TRUST (f/k/a BARON ASSET FUND)",
           "manager": "Baron Capital",
           "shares": 575000,
@@ -1336,6 +1330,12 @@
           "manager": "",
           "shares": 384936,
           "value": 26398911
+        },
+        {
+          "fund": "JPMorgan Trust I",
+          "manager": "JPMorgan",
+          "shares": 417599,
+          "value": 25690690
         },
         {
           "fund": "BARON SELECT FUNDS",
@@ -1572,12 +1572,6 @@
           "value": 21379716
         },
         {
-          "fund": "JPMorgan Trust I",
-          "manager": "JPMorgan",
-          "shares": 435271,
-          "value": 20083404
-        },
-        {
           "fund": "T. Rowe Price Exchange-Traded Funds, Inc.",
           "manager": "T. Rowe Price",
           "shares": 386917,
@@ -1594,6 +1588,12 @@
           "manager": "",
           "shares": 309750,
           "value": 15298553
+        },
+        {
+          "fund": "JPMorgan Trust I",
+          "manager": "JPMorgan",
+          "shares": 304494,
+          "value": 15038959
         }
       ]
     },
@@ -1788,12 +1788,6 @@
           "value": 31703500
         },
         {
-          "fund": "JPMORGAN TRUST II",
-          "manager": "JPMorgan",
-          "shares": 127782,
-          "value": 29198187
-        },
-        {
           "fund": "VANGUARD TAX-MANAGED FUNDS",
           "manager": "Vanguard Group",
           "shares": 170770,
@@ -1822,6 +1816,12 @@
           "manager": "Lord Abbett",
           "shares": 124049,
           "value": 24113885
+        },
+        {
+          "fund": "ARTISAN PARTNERS FUNDS INC",
+          "manager": "",
+          "shares": 139948,
+          "value": 23049436
         }
       ]
     },
@@ -2004,12 +2004,6 @@
           "value": 17901194
         },
         {
-          "fund": "Six Circles Trust",
-          "manager": "",
-          "shares": 48821,
-          "value": 13207545
-        },
-        {
           "fund": "AIM GROWTH SERIES (INVESCO GROWTH SERIES)",
           "manager": "Invesco",
           "shares": 49255,
@@ -2044,6 +2038,12 @@
           "manager": "Columbia (Ameriprise)",
           "shares": 53904,
           "value": 8994421
+        },
+        {
+          "fund": "Six Circles Trust",
+          "manager": "",
+          "shares": 48821,
+          "value": 8154572
         },
         {
           "fund": "VANGUARD INSTITUTIONAL INDEX FUNDS",

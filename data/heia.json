@@ -3,7 +3,7 @@
   "cusip": "422806208",
   "currentPeriod": "2026-09-30",
   "priorPeriod": "2026-06-30",
-  "lastUpdated": "2026-11-29T19:06:47.513Z",
+  "lastUpdated": "2026-12-01T00:01:01.030Z",
   "holdings": [
     {
       "filerName": "PRINCIPAL FINANCIAL GROUP INC  (PFG)",
@@ -807,7 +807,7 @@
       "currentValue": 42547415,
       "action": "New Position",
       "firstSeen": "2026-11-24",
-      "newThisWeek": true
+      "newThisWeek": false
     },
     {
       "filerName": "GENEVA CAPITAL MANAGEMENT LLC",
@@ -1275,7 +1275,7 @@
       "currentValue": 20583264,
       "action": "Bought",
       "firstSeen": "2026-11-24",
-      "newThisWeek": true
+      "newThisWeek": false
     },
     {
       "filerName": "PRICE T ROWE ASSOCIATES INC /MD/",
@@ -2799,7 +2799,7 @@
       "currentValue": 3059,
       "action": "Bought",
       "firstSeen": "2026-11-23",
-      "newThisWeek": true
+      "newThisWeek": false
     },
     {
       "filerName": "Rafferty Asset Management, LLC",
@@ -4683,7 +4683,7 @@
       "currentValue": 559693,
       "action": "Bought",
       "firstSeen": "2026-11-23",
-      "newThisWeek": true
+      "newThisWeek": false
     },
     {
       "filerName": "Curi Capital, LLC",
@@ -7215,7 +7215,7 @@
       "currentValue": 13471,
       "action": "New Position",
       "firstSeen": "2026-11-24",
-      "newThisWeek": true
+      "newThisWeek": false
     },
     {
       "filerName": "ELEVATION WEALTH PARTNERS, LLC",
@@ -7686,18 +7686,6 @@
       "newThisWeek": false
     },
     {
-      "filerName": "Principia Wealth Advisory, LLC",
-      "filerCik": "2041436",
-      "currentShares": 11,
-      "priorShares": 2,
-      "change": 9,
-      "pctChange": 450,
-      "currentValue": 2512,
-      "action": "Bought",
-      "firstSeen": "2026-11-12",
-      "newThisWeek": false
-    },
-    {
       "filerName": "HANTZ FINANCIAL SERVICES, INC.",
       "filerCik": "1071061",
       "currentShares": 11,
@@ -7731,6 +7719,18 @@
       "currentValue": 2512,
       "action": "No Change",
       "firstSeen": "2026-10-30",
+      "newThisWeek": false
+    },
+    {
+      "filerName": "Principia Wealth Advisory, LLC",
+      "filerCik": "2041436",
+      "currentShares": 11,
+      "priorShares": 2,
+      "change": 9,
+      "pctChange": 450,
+      "currentValue": 2512,
+      "action": "Bought",
+      "firstSeen": "2026-11-12",
       "newThisWeek": false
     },
     {

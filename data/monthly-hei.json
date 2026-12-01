@@ -8,14 +8,14 @@
     "2025-12-31"
   ],
   "sharesOutstanding": 55241647,
-  "lastUpdated": "2026-11-29T19:06:47.513Z",
+  "lastUpdated": "2026-12-01T00:01:01.030Z",
   "summary": {
-    "institutions": 775,
-    "totalShares": 43461611,
+    "institutions": 776,
+    "totalShares": 43462429,
     "pctOut": 78.68,
     "newHolders": 77,
-    "sellouts": 85,
-    "bought": 273,
+    "sellouts": 84,
+    "bought": 274,
     "sold": 276,
     "held": 149
   },
@@ -2266,24 +2266,6 @@
         null
       ],
       "netChg": -791,
-      "currentValue": null,
-      "pctOut": null,
-      "action": "Sellout",
-      "discretion": null,
-      "voteSole": null,
-      "voteShared": null,
-      "voteNone": null
-    },
-    {
-      "filerName": "NewEdge Wealth, LLC",
-      "filerCik": "1861796",
-      "shares": [
-        null,
-        783,
-        748,
-        1112
-      ],
-      "netChg": -783,
       "currentValue": null,
       "pctOut": null,
       "action": "Sellout",
@@ -13293,6 +13275,24 @@
       "voteNone": 820
     },
     {
+      "filerName": "NewEdge Wealth, LLC",
+      "filerCik": "1861796",
+      "shares": [
+        818,
+        783,
+        748,
+        1112
+      ],
+      "netChg": 35,
+      "currentValue": 248001,
+      "pctOut": 0,
+      "action": "Bought",
+      "discretion": "SOLE",
+      "voteSole": 6,
+      "voteShared": 0,
+      "voteNone": 812
+    },
+    {
       "filerName": "Koshinski Asset Management, Inc.",
       "filerCik": "1633389",
       "shares": [
@@ -18207,13 +18207,13 @@
       "voteNone": null
     },
     {
-      "filerName": "Reyes Financial Architecture, Inc.",
-      "filerCik": "2047201",
+      "filerName": "Cornerstone Wealth Group, LLC",
+      "filerCik": "1774879",
       "shares": [
         null,
         null,
         null,
-        8
+        620
       ],
       "netChg": null,
       "currentValue": null,
@@ -18225,13 +18225,13 @@
       "voteNone": null
     },
     {
-      "filerName": "Cornerstone Wealth Group, LLC",
-      "filerCik": "1774879",
+      "filerName": "Reyes Financial Architecture, Inc.",
+      "filerCik": "2047201",
       "shares": [
         null,
         null,
         null,
-        620
+        8
       ],
       "netChg": null,
       "currentValue": null,
@@ -19827,24 +19827,6 @@
       "voteNone": null
     },
     {
-      "filerName": "NewEdge Wealth, LLC",
-      "filerCik": "1861796",
-      "shares": [
-        null,
-        783,
-        748,
-        1112
-      ],
-      "netChg": -783,
-      "currentValue": null,
-      "pctOut": null,
-      "action": "Sellout",
-      "discretion": null,
-      "voteSole": null,
-      "voteShared": null,
-      "voteNone": null
-    },
-    {
       "filerName": "Hilltop National Bank",
       "filerCik": "2021658",
       "shares": [
@@ -19917,13 +19899,13 @@
       "voteNone": null
     },
     {
-      "filerName": "PICTON MAHONEY ASSET MANAGEMENT",
-      "filerCik": "1539041",
+      "filerName": "Sachetta, LLC",
+      "filerCik": "2010574",
       "shares": [
         null,
         null,
-        1248,
-        1173
+        9,
+        10
       ],
       "netChg": null,
       "currentValue": null,
@@ -19935,13 +19917,13 @@
       "voteNone": null
     },
     {
-      "filerName": "Sachetta, LLC",
-      "filerCik": "2010574",
+      "filerName": "PICTON MAHONEY ASSET MANAGEMENT",
+      "filerCik": "1539041",
       "shares": [
         null,
         null,
-        9,
-        10
+        1248,
+        1173
       ],
       "netChg": null,
       "currentValue": null,

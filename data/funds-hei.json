@@ -2,15 +2,15 @@
   "ticker": "HEI",
   "cusip": "422806109",
   "sharesOutstanding": 55241647,
-  "lastUpdated": "2026-11-29T19:06:47.513Z",
+  "lastUpdated": "2026-12-01T00:01:01.030Z",
   "summary": {
-    "funds": 441,
-    "totalShares": 19745406,
-    "pctOut": 35.743700000000004,
+    "funds": 442,
+    "totalShares": 19724014,
+    "pctOut": 35.705,
     "newFunds": 23,
     "sellouts": 48,
     "linkedManagers": 25,
-    "linkedShares": 16928017
+    "linkedShares": 16905864
   },
   "newHolders": [
     {
@@ -105,19 +105,6 @@
       "action": "New"
     },
     {
-      "fundName": "VOYA INDEX PLUS LARGECAP PORTFOLIO",
-      "registrant": "Voya VARIABLE PORTFOLIOS INC",
-      "manager": "Voya",
-      "cik": "1015965",
-      "shares": 3483,
-      "value": 1240610,
-      "reportDate": "2026-06-30",
-      "priorShares": null,
-      "change": null,
-      "pctOut": 0.0063,
-      "action": "New"
-    },
-    {
       "fundName": "SEI QiM U.S. Equity Factor Allocation Active ETF",
       "registrant": "SEI EXCHANGE TRADED FUNDS",
       "manager": "",
@@ -193,6 +180,19 @@
       "priorShares": null,
       "change": null,
       "pctOut": 0.0013,
+      "action": "New"
+    },
+    {
+      "fundName": "Truth Social America First ETF",
+      "registrant": "Yorkville America Investment Trust",
+      "manager": "",
+      "cik": "1040674",
+      "shares": 581,
+      "value": 176148,
+      "reportDate": "2026-09-30",
+      "priorShares": null,
+      "change": null,
+      "pctOut": 0.0011,
       "action": "New"
     },
     {
@@ -1210,7 +1210,7 @@
     {
       "manager": "State Street",
       "fundCount": 12,
-      "shares": 628190,
+      "shares": 628325,
       "funds": [
         {
           "fundName": "State Street(R) SPDR(R) S&amp;P(R) Aerospace &amp; Defense ETF",
@@ -1234,7 +1234,7 @@
         },
         {
           "fundName": "State Street(R) SPDR(R) S&amp;P Kensho Future Security ETF",
-          "shares": 5991
+          "shares": 6126
         },
         {
           "fundName": "State Street(R) SPDR(R) S&amp;P Kensho Smart Mobility ETF",
@@ -1485,15 +1485,15 @@
     {
       "manager": "Voya",
       "fundCount": 11,
-      "shares": 232722,
+      "shares": 202196,
       "funds": [
         {
           "fundName": "Voya Large Cap Growth Portfolio",
-          "shares": 108841
+          "shares": 76000
         },
         {
           "fundName": "VOYA MIDCAP OPPORTUNITIES PORTFOLIO",
-          "shares": 51414
+          "shares": 50732
         },
         {
           "fundName": "VOYA MIDCAP OPPORTUNITIES FUND",
@@ -1505,27 +1505,27 @@
         },
         {
           "fundName": "VOYA INDEX PLUS LARGECAP PORTFOLIO",
-          "shares": 3483
+          "shares": 6644
+        },
+        {
+          "fundName": "Voya RussellTM Mid Cap Index Portfolio",
+          "shares": 2380
         },
         {
           "fundName": "VOYA INFRASTRUCTURE, INDUSTRIALS &amp; MATERIALS FUND",
           "shares": 2220
         },
         {
-          "fundName": "Voya RussellTM Mid Cap Index Portfolio",
-          "shares": 2202
-        },
-        {
-          "fundName": "Voya Balanced Income Portfolio",
-          "shares": 1191
-        },
-        {
           "fundName": "Voya VACS Index Series MC Portfolio",
-          "shares": 1080
+          "shares": 1082
         },
         {
           "fundName": "VOYA RUSSELLTM MID CAP GROWTH INDEX PORTFOLIO",
           "shares": 892
+        },
+        {
+          "fundName": "Voya Balanced Income Fund",
+          "shares": 847
         },
         {
           "fundName": "Voya VACS Series LCC Fund",
@@ -1720,32 +1720,21 @@
       ]
     },
     {
-      "manager": "ARK Invest",
-      "fundCount": 1,
-      "shares": 40866,
-      "funds": [
-        {
-          "fundName": "ARK Space &amp; Defense Innovation ETF",
-          "shares": 40866
-        }
-      ]
-    },
-    {
       "manager": "WisdomTree",
       "fundCount": 10,
-      "shares": 36434,
+      "shares": 44672,
       "funds": [
         {
           "fundName": "WisdomTree U.S. Quality Growth Fund",
-          "shares": 28908
+          "shares": 37092
         },
         {
           "fundName": "WisdomTree U.S. Efficient Core Fund",
-          "shares": 2537
+          "shares": 2557
         },
         {
           "fundName": "WisdomTree U.S. LargeCap Dividend Fund",
-          "shares": 2369
+          "shares": 2347
         },
         {
           "fundName": "WisdomTree Efficient Gold Plus Equity Strategy Fund",
@@ -1753,7 +1742,7 @@
         },
         {
           "fundName": "WisdomTree U.S. LargeCap Fund",
-          "shares": 690
+          "shares": 704
         },
         {
           "fundName": "WisdomTree U.S. Adaptive Moving Average Fund",
@@ -1761,19 +1750,30 @@
         },
         {
           "fundName": "WisdomTree U.S. Total Dividend Fund",
-          "shares": 323
+          "shares": 325
         },
         {
           "fundName": "WisdomTree Global Defense Fund",
-          "shares": 305
+          "shares": 323
         },
         {
           "fundName": "WisdomTree Efficient U.S. Plus International Equity Fund",
-          "shares": 67
+          "shares": 89
         },
         {
           "fundName": "WisdomTree 500 Digital Fund",
           "shares": 35
+        }
+      ]
+    },
+    {
+      "manager": "ARK Invest",
+      "fundCount": 1,
+      "shares": 40866,
+      "funds": [
+        {
+          "fundName": "ARK Space &amp; Defense Innovation ETF",
+          "shares": 40866
         }
       ]
     },
@@ -2398,19 +2398,6 @@
       "action": "No Change"
     },
     {
-      "fundName": "Voya Large Cap Growth Portfolio",
-      "registrant": "Voya Investors Trust",
-      "manager": "Voya",
-      "cik": "837276",
-      "shares": 108841,
-      "value": 38768076,
-      "reportDate": "2026-06-30",
-      "priorShares": 111454,
-      "change": -2613,
-      "pctOut": 0.197,
-      "action": "Sold"
-    },
-    {
       "fundName": "JNL/T. Rowe Price Growth Stock Fund",
       "registrant": "JNL Series Trust",
       "manager": "T. Rowe Price",
@@ -2526,6 +2513,19 @@
       "change": 19986,
       "pctOut": 0.1472,
       "action": "Bought"
+    },
+    {
+      "fundName": "Voya Large Cap Growth Portfolio",
+      "registrant": "Voya Investors Trust",
+      "manager": "Voya",
+      "cik": "837276",
+      "shares": 76000,
+      "value": 23041680,
+      "reportDate": "2026-09-30",
+      "priorShares": 108841,
+      "change": -32841,
+      "pctOut": 0.1376,
+      "action": "Sold"
     },
     {
       "fundName": "Eaton Vance Tax-Managed Diversified Equity Income Fund",
@@ -2671,19 +2671,6 @@
       "action": "No Change"
     },
     {
-      "fundName": "VOYA MIDCAP OPPORTUNITIES PORTFOLIO",
-      "registrant": "Voya Variable Products Trust",
-      "manager": "Voya",
-      "cik": "916403",
-      "shares": 51414,
-      "value": 18313153,
-      "reportDate": "2026-06-30",
-      "priorShares": 52897,
-      "change": -1483,
-      "pctOut": 0.0931,
-      "action": "Sold"
-    },
-    {
       "fundName": "Schwab Fundamental U.S. Small Company ETF",
       "registrant": "SCHWAB STRATEGIC TRUST",
       "manager": "Charles Schwab",
@@ -2695,6 +2682,19 @@
       "change": 6147,
       "pctOut": 0.0924,
       "action": "Bought"
+    },
+    {
+      "fundName": "VOYA MIDCAP OPPORTUNITIES PORTFOLIO",
+      "registrant": "Voya Variable Products Trust",
+      "manager": "Voya",
+      "cik": "916403",
+      "shares": 50732,
+      "value": 15380928,
+      "reportDate": "2026-09-30",
+      "priorShares": 51414,
+      "change": -682,
+      "pctOut": 0.09179999999999999,
+      "action": "Sold"
     },
     {
       "fundName": "VANGUARD MORNINGSTAR LARGE-CAP INDEX FUND",
@@ -2931,6 +2931,19 @@
       "action": "Sold"
     },
     {
+      "fundName": "WisdomTree U.S. Quality Growth Fund",
+      "registrant": "WisdomTree Trust",
+      "manager": "WisdomTree",
+      "cik": "1350487",
+      "shares": 37092,
+      "value": 11245553,
+      "reportDate": "2026-09-30",
+      "priorShares": 28908,
+      "change": 8184,
+      "pctOut": 0.0671,
+      "action": "Bought"
+    },
+    {
       "fundName": "T. Rowe Price Institutional Mid-Cap Equity Growth Fund",
       "registrant": "T. Rowe Price Equity Funds, Inc.",
       "manager": "T. Rowe Price",
@@ -3035,19 +3048,6 @@
       "action": "Sold"
     },
     {
-      "fundName": "WisdomTree U.S. Quality Growth Fund",
-      "registrant": "WisdomTree Trust",
-      "manager": "WisdomTree",
-      "cik": "1350487",
-      "shares": 28908,
-      "value": 10296741,
-      "reportDate": "2026-06-30",
-      "priorShares": 26202,
-      "change": 2706,
-      "pctOut": 0.0523,
-      "action": "Bought"
-    },
-    {
       "fundName": "U.S. CORE EQUITY 1 PORTFOLIO",
       "registrant": "DFA INVESTMENT DIMENSIONS GROUP INC",
       "manager": "Dimensional",
@@ -3118,12 +3118,12 @@
       "manager": "T. Rowe Price",
       "cik": "1039001",
       "shares": 25827,
-      "value": 9199319,
-      "reportDate": "2026-06-30",
-      "priorShares": 33340,
-      "change": -7513,
+      "value": 7830230,
+      "reportDate": "2026-09-30",
+      "priorShares": 25827,
+      "change": 0,
       "pctOut": 0.0468,
-      "action": "Sold"
+      "action": "No Change"
     },
     {
       "fundName": "ALGER CAPITAL APPRECIATION FUND",
@@ -3196,12 +3196,12 @@
       "manager": "",
       "cik": "1724826",
       "shares": 24714,
-      "value": 8802880,
-      "reportDate": "2026-06-30",
-      "priorShares": 3816,
-      "change": 20898,
+      "value": 7492791,
+      "reportDate": "2026-09-30",
+      "priorShares": 24714,
+      "change": 0,
       "pctOut": 0.044700000000000004,
-      "action": "Bought"
+      "action": "No Change"
     },
     {
       "fundName": "Nuveen Large Cap Growth Index Fund",
@@ -3300,12 +3300,12 @@
       "manager": "",
       "cik": "1724826",
       "shares": 21835,
-      "value": 7777409,
-      "reportDate": "2026-06-30",
-      "priorShares": 9179,
-      "change": 12656,
+      "value": 6619935,
+      "reportDate": "2026-09-30",
+      "priorShares": 21835,
+      "change": 0,
       "pctOut": 0.0395,
-      "action": "Bought"
+      "action": "No Change"
     },
     {
       "fundName": "ALGER MID CAP FOCUS FUND",
@@ -3443,8 +3443,8 @@
       "manager": "",
       "cik": "1406305",
       "shares": 18373,
-      "value": 6544279,
-      "reportDate": "2026-06-30",
+      "value": 5570326,
+      "reportDate": "2026-09-30",
       "priorShares": 18373,
       "change": 0,
       "pctOut": 0.0333,
@@ -4145,12 +4145,12 @@
       "manager": "",
       "cik": "1260729",
       "shares": 9000,
-      "value": 3205710,
-      "reportDate": "2026-06-30",
-      "priorShares": 10000,
-      "change": -1000,
+      "value": 2728620,
+      "reportDate": "2026-09-30",
+      "priorShares": 9000,
+      "change": 0,
       "pctOut": 0.016300000000000002,
-      "action": "Sold"
+      "action": "No Change"
     },
     {
       "fundName": "LVIP Blended Mid Cap Managed Volatility Fund",
@@ -4478,6 +4478,19 @@
       "action": "No Change"
     },
     {
+      "fundName": "VOYA INDEX PLUS LARGECAP PORTFOLIO",
+      "registrant": "Voya VARIABLE PORTFOLIOS INC",
+      "manager": "Voya",
+      "cik": "1015965",
+      "shares": 6644,
+      "value": 2014328,
+      "reportDate": "2026-09-30",
+      "priorShares": 3483,
+      "change": 3161,
+      "pctOut": 0.012,
+      "action": "Bought"
+    },
+    {
       "fundName": "T. Rowe Price Mid-Cap Growth Portfolio",
       "registrant": "T. ROWE PRICE EQUITY SERIES, INC.",
       "manager": "T. Rowe Price",
@@ -4517,6 +4530,19 @@
       "action": "Bought"
     },
     {
+      "fundName": "State Street(R) SPDR(R) S&amp;P Kensho Future Security ETF",
+      "registrant": "SPDR SERIES TRUST",
+      "manager": "State Street",
+      "cik": "1064642",
+      "shares": 6126,
+      "value": 1857281,
+      "reportDate": "2026-09-30",
+      "priorShares": 5991,
+      "change": 135,
+      "pctOut": 0.0111,
+      "action": "Bought"
+    },
+    {
       "fundName": "T. Rowe Price Extended Equity Market Index Fund",
       "registrant": "T. ROWE PRICE INDEX TRUST, INC.",
       "manager": "T. Rowe Price",
@@ -4553,19 +4579,6 @@
       "priorShares": 4339,
       "change": 1718,
       "pctOut": 0.011000000000000001,
-      "action": "Bought"
-    },
-    {
-      "fundName": "State Street(R) SPDR(R) S&amp;P Kensho Future Security ETF",
-      "registrant": "SPDR SERIES TRUST",
-      "manager": "State Street",
-      "cik": "1064642",
-      "shares": 5991,
-      "value": 2133934,
-      "reportDate": "2026-06-30",
-      "priorShares": 4921,
-      "change": 1070,
-      "pctOut": 0.010799999999999999,
       "action": "Bought"
     },
     {
@@ -4795,8 +4808,8 @@
       "manager": "",
       "cik": "912900",
       "shares": 4380,
-      "value": 1560112,
-      "reportDate": "2026-06-30",
+      "value": 1327928,
+      "reportDate": "2026-09-30",
       "priorShares": 4380,
       "change": 0,
       "pctOut": 0.007899999999999999,
@@ -4925,8 +4938,8 @@
       "manager": "",
       "cik": "912900",
       "shares": 3838,
-      "value": 1367057,
-      "reportDate": "2026-06-30",
+      "value": 1163605,
+      "reportDate": "2026-09-30",
       "priorShares": 3838,
       "change": 0,
       "pctOut": 0.0069,
@@ -4970,19 +4983,6 @@
       "change": 0,
       "pctOut": 0.006600000000000001,
       "action": "No Change"
-    },
-    {
-      "fundName": "VOYA INDEX PLUS LARGECAP PORTFOLIO",
-      "registrant": "Voya VARIABLE PORTFOLIOS INC",
-      "manager": "Voya",
-      "cik": "1015965",
-      "shares": 3483,
-      "value": 1240610,
-      "reportDate": "2026-06-30",
-      "priorShares": null,
-      "change": null,
-      "pctOut": 0.0063,
-      "action": "New"
     },
     {
       "fundName": "EQ/Large Cap Growth Index Portfolio",
@@ -5133,12 +5133,12 @@
       "manager": "",
       "cik": "783898",
       "shares": 3200,
-      "value": 1139808,
-      "reportDate": "2026-06-30",
-      "priorShares": 3800,
-      "change": -600,
+      "value": 970176,
+      "reportDate": "2026-09-30",
+      "priorShares": 3200,
+      "change": 0,
       "pctOut": 0.0058,
-      "action": "Sold"
+      "action": "No Change"
     },
     {
       "fundName": "MML VIP T. Rowe Price Blue Chip Growth Fund",
@@ -5288,13 +5288,13 @@
       "registrant": "WisdomTree Trust",
       "manager": "WisdomTree",
       "cik": "1350487",
-      "shares": 2537,
-      "value": 903654,
-      "reportDate": "2026-06-30",
-      "priorShares": 2540,
-      "change": -3,
+      "shares": 2557,
+      "value": 775231,
+      "reportDate": "2026-09-30",
+      "priorShares": 2537,
+      "change": 20,
       "pctOut": 0.0046,
-      "action": "Sold"
+      "action": "Bought"
     },
     {
       "fundName": "Needham Small Cap Growth Fund",
@@ -5323,17 +5323,30 @@
       "action": "Sold"
     },
     {
+      "fundName": "Voya RussellTM Mid Cap Index Portfolio",
+      "registrant": "Voya VARIABLE PORTFOLIOS INC",
+      "manager": "Voya",
+      "cik": "1015965",
+      "shares": 2380,
+      "value": 721568,
+      "reportDate": "2026-09-30",
+      "priorShares": 2202,
+      "change": 178,
+      "pctOut": 0.0043,
+      "action": "Bought"
+    },
+    {
       "fundName": "WisdomTree U.S. LargeCap Dividend Fund",
       "registrant": "WisdomTree Trust",
       "manager": "WisdomTree",
       "cik": "1350487",
-      "shares": 2369,
-      "value": 843814,
-      "reportDate": "2026-06-30",
-      "priorShares": 2347,
-      "change": 22,
-      "pctOut": 0.0043,
-      "action": "Bought"
+      "shares": 2347,
+      "value": 711563,
+      "reportDate": "2026-09-30",
+      "priorShares": 2369,
+      "change": -22,
+      "pctOut": 0.0042,
+      "action": "Sold"
     },
     {
       "fundName": "VictoryShares US 500 Enhanced Volatility Wtd ETF",
@@ -5386,19 +5399,6 @@
       "change": 0,
       "pctOut": 0.004,
       "action": "No Change"
-    },
-    {
-      "fundName": "Voya RussellTM Mid Cap Index Portfolio",
-      "registrant": "Voya VARIABLE PORTFOLIOS INC",
-      "manager": "Voya",
-      "cik": "1015965",
-      "shares": 2202,
-      "value": 784330,
-      "reportDate": "2026-06-30",
-      "priorShares": 2119,
-      "change": 83,
-      "pctOut": 0.004,
-      "action": "Bought"
     },
     {
       "fundName": "Themes Transatlantic Defense ETF",
@@ -5463,6 +5463,19 @@
       "priorShares": 743,
       "change": 1099,
       "pctOut": 0.0033000000000000004,
+      "action": "Bought"
+    },
+    {
+      "fundName": "Gabelli Commercial Aerospace and Defense Fund",
+      "registrant": "Gabelli ETFs Trust",
+      "manager": "",
+      "cik": "1748425",
+      "shares": 1760,
+      "value": 533597,
+      "reportDate": "2026-09-30",
+      "priorShares": 1580,
+      "change": 180,
+      "pctOut": 0.0031999999999999997,
       "action": "Bought"
     },
     {
@@ -5620,19 +5633,6 @@
       "change": 0,
       "pctOut": 0.0029,
       "action": "No Change"
-    },
-    {
-      "fundName": "Gabelli Commercial Aerospace and Defense Fund",
-      "registrant": "Gabelli ETFs Trust",
-      "manager": "",
-      "cik": "1748425",
-      "shares": 1580,
-      "value": 562780,
-      "reportDate": "2026-06-30",
-      "priorShares": 1196,
-      "change": 384,
-      "pctOut": 0.0029,
-      "action": "Bought"
     },
     {
       "fundName": "Blackstone Alternative Multi-Strategy Fund",
@@ -5856,19 +5856,6 @@
       "action": "No Change"
     },
     {
-      "fundName": "Voya Balanced Income Portfolio",
-      "registrant": "Voya Investors Trust",
-      "manager": "Voya",
-      "cik": "837276",
-      "shares": 1191,
-      "value": 424222,
-      "reportDate": "2026-06-30",
-      "priorShares": 1345,
-      "change": -154,
-      "pctOut": 0.0022,
-      "action": "Sold"
-    },
-    {
       "fundName": "FlexShares Morningstar US Market Factor Tilt Index Fund",
       "registrant": "FlexShares Trust",
       "manager": "Northern Trust",
@@ -5977,11 +5964,11 @@
       "registrant": "Voya VARIABLE PORTFOLIOS INC",
       "manager": "Voya",
       "cik": "1015965",
-      "shares": 1080,
-      "value": 384685,
-      "reportDate": "2026-06-30",
-      "priorShares": 975,
-      "change": 105,
+      "shares": 1082,
+      "value": 328041,
+      "reportDate": "2026-09-30",
+      "priorShares": 1080,
+      "change": 2,
       "pctOut": 0.002,
       "action": "Bought"
     },
@@ -6030,8 +6017,8 @@
       "manager": "",
       "cik": "1406305",
       "shares": 1054,
-      "value": 375424,
-      "reportDate": "2026-06-30",
+      "value": 319552,
+      "reportDate": "2026-09-30",
       "priorShares": 1054,
       "change": 0,
       "pctOut": 0.0019000000000000002,
@@ -6152,6 +6139,19 @@
       "priorShares": 1049,
       "change": -157,
       "pctOut": 0.0015999999999999999,
+      "action": "Sold"
+    },
+    {
+      "fundName": "Voya Balanced Income Fund",
+      "registrant": "Voya Investors Trust",
+      "manager": "Voya",
+      "cik": "837276",
+      "shares": 847,
+      "value": 256793,
+      "reportDate": "2026-09-30",
+      "priorShares": 1191,
+      "change": -344,
+      "pctOut": 0.0015,
       "action": "Sold"
     },
     {
@@ -6337,6 +6337,19 @@
       "action": "No Change"
     },
     {
+      "fundName": "WisdomTree U.S. LargeCap Fund",
+      "registrant": "WisdomTree Trust",
+      "manager": "WisdomTree",
+      "cik": "1350487",
+      "shares": 704,
+      "value": 213439,
+      "reportDate": "2026-09-30",
+      "priorShares": 690,
+      "change": 14,
+      "pctOut": 0.0013,
+      "action": "Bought"
+    },
+    {
       "fundName": "Goldman Sachs Multi-Manager Global Equity Fund",
       "registrant": "Goldman Sachs Trust II",
       "manager": "Goldman Sachs",
@@ -6361,19 +6374,6 @@
       "change": -66,
       "pctOut": 0.0013,
       "action": "Sold"
-    },
-    {
-      "fundName": "WisdomTree U.S. LargeCap Fund",
-      "registrant": "WisdomTree Trust",
-      "manager": "WisdomTree",
-      "cik": "1350487",
-      "shares": 690,
-      "value": 245771,
-      "reportDate": "2026-06-30",
-      "priorShares": 666,
-      "change": 24,
-      "pctOut": 0.0012000000000000001,
-      "action": "Bought"
     },
     {
       "fundName": "Strive 500 ETF",
@@ -6465,6 +6465,19 @@
       "change": -36,
       "pctOut": 0.0011,
       "action": "Sold"
+    },
+    {
+      "fundName": "Truth Social America First ETF",
+      "registrant": "Yorkville America Investment Trust",
+      "manager": "",
+      "cik": "1040674",
+      "shares": 581,
+      "value": 176148,
+      "reportDate": "2026-09-30",
+      "priorShares": null,
+      "change": null,
+      "pctOut": 0.0011,
+      "action": "New"
     },
     {
       "fundName": "SA U.S. Core Market Fund",
@@ -6667,12 +6680,12 @@
       "manager": "WisdomTree",
       "cik": "1350487",
       "shares": 365,
-      "value": 130009,
-      "reportDate": "2026-06-30",
-      "priorShares": 188,
-      "change": 177,
+      "value": 110661,
+      "reportDate": "2026-09-30",
+      "priorShares": 365,
+      "change": 0,
       "pctOut": 0.0007,
-      "action": "Bought"
+      "action": "No Change"
     },
     {
       "fundName": "iShares U.S. Manufacturing ETF",
@@ -6718,11 +6731,24 @@
       "registrant": "WisdomTree Trust",
       "manager": "WisdomTree",
       "cik": "1350487",
+      "shares": 325,
+      "value": 98534,
+      "reportDate": "2026-09-30",
+      "priorShares": 323,
+      "change": 2,
+      "pctOut": 0.0006000000000000001,
+      "action": "Bought"
+    },
+    {
+      "fundName": "WisdomTree Global Defense Fund",
+      "registrant": "WisdomTree Trust",
+      "manager": "WisdomTree",
+      "cik": "1350487",
       "shares": 323,
-      "value": 115049,
-      "reportDate": "2026-06-30",
-      "priorShares": 322,
-      "change": 1,
+      "value": 97927,
+      "reportDate": "2026-09-30",
+      "priorShares": 305,
+      "change": 18,
       "pctOut": 0.0006000000000000001,
       "action": "Bought"
     },
@@ -6738,19 +6764,6 @@
       "change": null,
       "pctOut": 0.0006000000000000001,
       "action": "New"
-    },
-    {
-      "fundName": "WisdomTree Global Defense Fund",
-      "registrant": "WisdomTree Trust",
-      "manager": "WisdomTree",
-      "cik": "1350487",
-      "shares": 305,
-      "value": 108638,
-      "reportDate": "2026-06-30",
-      "priorShares": 567,
-      "change": -262,
-      "pctOut": 0.0006000000000000001,
-      "action": "Sold"
     },
     {
       "fundName": "Wilmington Global Alpha Equities Fund",
@@ -7005,8 +7018,8 @@
       "manager": "",
       "cik": "1724826",
       "shares": 159,
-      "value": 56634,
-      "reportDate": "2026-06-30",
+      "value": 48206,
+      "reportDate": "2026-09-30",
       "priorShares": 159,
       "change": 0,
       "pctOut": 0.00030000000000000003,
@@ -7208,6 +7221,19 @@
       "action": "Bought"
     },
     {
+      "fundName": "WisdomTree Efficient U.S. Plus International Equity Fund",
+      "registrant": "WisdomTree Trust",
+      "manager": "WisdomTree",
+      "cik": "1350487",
+      "shares": 89,
+      "value": 26983,
+      "reportDate": "2026-09-30",
+      "priorShares": 67,
+      "change": 22,
+      "pctOut": 0.00019999999999999998,
+      "action": "Bought"
+    },
+    {
       "fundName": "Motley Fool Momentum Factor ETF",
       "registrant": "RBB Fund, Inc.",
       "manager": "",
@@ -7245,19 +7271,6 @@
       "change": -30,
       "pctOut": 0.00009999999999999999,
       "action": "Sold"
-    },
-    {
-      "fundName": "WisdomTree Efficient U.S. Plus International Equity Fund",
-      "registrant": "WisdomTree Trust",
-      "manager": "WisdomTree",
-      "cik": "1350487",
-      "shares": 67,
-      "value": 23865,
-      "reportDate": "2026-06-30",
-      "priorShares": 4,
-      "change": 63,
-      "pctOut": 0.00009999999999999999,
-      "action": "Bought"
     },
     {
       "fundName": "Virtus Global Allocation Fund",
@@ -7408,8 +7421,8 @@
       "manager": "WisdomTree",
       "cik": "1859001",
       "shares": 35,
-      "value": 12467,
-      "reportDate": "2026-06-30",
+      "value": 10611,
+      "reportDate": "2026-09-30",
       "priorShares": 35,
       "change": 0,
       "pctOut": 0.00009999999999999999,

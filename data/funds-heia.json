@@ -2,15 +2,15 @@
   "ticker": "HEIA",
   "cusip": "422806208",
   "sharesOutstanding": 84515758,
-  "lastUpdated": "2026-11-29T19:06:47.513Z",
+  "lastUpdated": "2026-12-01T00:01:01.030Z",
   "summary": {
-    "funds": 351,
-    "totalShares": 27794998,
-    "pctOut": 32.8874,
-    "newFunds": 15,
+    "funds": 352,
+    "totalShares": 27743503,
+    "pctOut": 32.8264,
+    "newFunds": 16,
     "sellouts": 32,
     "linkedManagers": 24,
-    "linkedShares": 23462242
+    "linkedShares": 23427309
   },
   "newHolders": [
     {
@@ -141,6 +141,19 @@
       "priorShares": null,
       "change": null,
       "pctOut": 0.0013,
+      "action": "New"
+    },
+    {
+      "fundName": "Truth Social America First ETF",
+      "registrant": "Yorkville America Investment Trust",
+      "manager": "",
+      "cik": "1040674",
+      "shares": 805,
+      "value": 183806,
+      "reportDate": "2026-09-30",
+      "priorShares": null,
+      "change": null,
+      "pctOut": 0.001,
       "action": "New"
     },
     {
@@ -875,11 +888,11 @@
     {
       "manager": "JPMorgan",
       "fundCount": 6,
-      "shares": 1203763,
+      "shares": 1168320,
       "funds": [
         {
           "fundName": "JPMorgan Mid Cap Growth Fund",
-          "shares": 820420
+          "shares": 789663
         },
         {
           "fundName": "JNL/JPMorgan MidCap Growth Fund",
@@ -887,7 +900,7 @@
         },
         {
           "fundName": "JPMorgan Mid Cap Equity Fund",
-          "shares": 116523
+          "shares": 111798
         },
         {
           "fundName": "SA JPMorgan Mid-Cap Growth Portfolio",
@@ -899,7 +912,7 @@
         },
         {
           "fundName": "JPMorgan Fundamental Data Science Mid Core ETF",
-          "shares": 232
+          "shares": 271
         }
       ]
     },
@@ -1249,15 +1262,15 @@
     {
       "manager": "Voya",
       "fundCount": 3,
-      "shares": 7384,
+      "shares": 7701,
       "funds": [
         {
           "fundName": "Voya RussellTM Mid Cap Index Portfolio",
-          "shares": 3895
+          "shares": 4209
         },
         {
           "fundName": "Voya VACS Index Series MC Portfolio",
-          "shares": 1911
+          "shares": 1914
         },
         {
           "fundName": "VOYA RUSSELLTM MID CAP GROWTH INDEX PORTFOLIO",
@@ -1268,15 +1281,15 @@
     {
       "manager": "WisdomTree",
       "fundCount": 2,
-      "shares": 5909,
+      "shares": 6102,
       "funds": [
         {
           "fundName": "WisdomTree U.S. LargeCap Dividend Fund",
-          "shares": 4700
+          "shares": 4656
         },
         {
           "fundName": "WisdomTree U.S. Total Dividend Fund",
-          "shares": 1209
+          "shares": 1446
         }
       ]
     },
@@ -1400,19 +1413,6 @@
       "action": "Bought"
     },
     {
-      "fundName": "JPMorgan Mid Cap Growth Fund",
-      "registrant": "JPMorgan Trust II",
-      "manager": "JPMorgan",
-      "cik": "763852",
-      "shares": 820420,
-      "value": 211594522,
-      "reportDate": "2026-06-30",
-      "priorShares": 681723,
-      "change": 138697,
-      "pctOut": 0.9707,
-      "action": "Bought"
-    },
-    {
       "fundName": "VANGUARD EXTENDED MARKET INDEX FUND",
       "registrant": "VANGUARD INDEX FUNDS",
       "manager": "Vanguard Group",
@@ -1423,6 +1423,19 @@
       "priorShares": 836178,
       "change": -38241,
       "pctOut": 0.9440999999999999,
+      "action": "Sold"
+    },
+    {
+      "fundName": "JPMorgan Mid Cap Growth Fund",
+      "registrant": "JPMorgan Trust II",
+      "manager": "JPMorgan",
+      "cik": "763852",
+      "shares": 789663,
+      "value": 180303753,
+      "reportDate": "2026-09-30",
+      "priorShares": 820420,
+      "change": -30757,
+      "pctOut": 0.9343,
       "action": "Sold"
     },
     {
@@ -1738,19 +1751,6 @@
       "action": "Bought"
     },
     {
-      "fundName": "FAM DIVIDEND FOCUS FUND",
-      "registrant": "Fenimore Asset Management Trust",
-      "manager": "",
-      "cik": "797136",
-      "shares": 166705,
-      "value": 42994887,
-      "reportDate": "2026-06-30",
-      "priorShares": 166705,
-      "change": 0,
-      "pctOut": 0.1972,
-      "action": "No Change"
-    },
-    {
       "fundName": "Weitz Multi Cap Equity Fund",
       "registrant": "Weitz Funds",
       "manager": "",
@@ -1762,6 +1762,19 @@
       "change": 0,
       "pctOut": 0.1892,
       "action": "No Change"
+    },
+    {
+      "fundName": "FAM DIVIDEND FOCUS FUND",
+      "registrant": "Fenimore Asset Management Trust",
+      "manager": "",
+      "cik": "797136",
+      "shares": 156180,
+      "value": 35660579,
+      "reportDate": "2026-09-30",
+      "priorShares": 166705,
+      "change": -10525,
+      "pctOut": 0.1848,
+      "action": "Sold"
     },
     {
       "fundName": "Fidelity Total Market Index Fund",
@@ -1859,13 +1872,13 @@
       "registrant": "JPMorgan Trust I",
       "manager": "JPMorgan",
       "cik": "1217286",
-      "shares": 116523,
-      "value": 30052447,
-      "reportDate": "2026-06-30",
-      "priorShares": 94521,
-      "change": 22002,
-      "pctOut": 0.1379,
-      "action": "Bought"
+      "shares": 111798,
+      "value": 25526837,
+      "reportDate": "2026-09-30",
+      "priorShares": 116523,
+      "change": -4725,
+      "pctOut": 0.1323,
+      "action": "Sold"
     },
     {
       "fundName": "MidCap Account",
@@ -2380,12 +2393,12 @@
       "manager": "",
       "cik": "1724826",
       "shares": 40380,
-      "value": 10414406,
-      "reportDate": "2026-06-30",
-      "priorShares": 16829,
-      "change": 23551,
+      "value": 9219965,
+      "reportDate": "2026-09-30",
+      "priorShares": 40380,
+      "change": 0,
       "pctOut": 0.0478,
-      "action": "Bought"
+      "action": "No Change"
     },
     {
       "fundName": "AVE MARIA VALUE FUND",
@@ -2466,19 +2479,6 @@
       "action": "No Change"
     },
     {
-      "fundName": "Six Circles U.S. Unconstrained Equity Fund",
-      "registrant": "SIX CIRCLES TRUST",
-      "manager": "",
-      "cik": "1724826",
-      "shares": 35024,
-      "value": 9033040,
-      "reportDate": "2026-06-30",
-      "priorShares": 10870,
-      "change": 24154,
-      "pctOut": 0.0414,
-      "action": "Bought"
-    },
-    {
       "fundName": "U.S. CORE EQUITY 1 PORTFOLIO",
       "registrant": "DFA INVESTMENT DIMENSIONS GROUP INC",
       "manager": "Dimensional",
@@ -2541,6 +2541,19 @@
       "priorShares": 33627,
       "change": -2525,
       "pctOut": 0.0368,
+      "action": "Sold"
+    },
+    {
+      "fundName": "Six Circles U.S. Unconstrained Equity Fund",
+      "registrant": "SIX CIRCLES TRUST",
+      "manager": "",
+      "cik": "1724826",
+      "shares": 30902,
+      "value": 7055854,
+      "reportDate": "2026-09-30",
+      "priorShares": 35024,
+      "change": -4122,
+      "pctOut": 0.0366,
       "action": "Sold"
     },
     {
@@ -3350,19 +3363,6 @@
       "action": "Sold"
     },
     {
-      "fundName": "PRAXIS VALUE INDEX FUND",
-      "registrant": "Praxis Mutual Funds",
-      "manager": "",
-      "cik": "912900",
-      "shares": 7929,
-      "value": 2044968,
-      "reportDate": "2026-06-30",
-      "priorShares": 11050,
-      "change": -3121,
-      "pctOut": 0.009399999999999999,
-      "action": "Sold"
-    },
-    {
       "fundName": "Pro-Blend Moderate Term Series",
       "registrant": "Manning & Napier Fund, Inc.",
       "manager": "",
@@ -3701,6 +3701,19 @@
       "action": "Sold"
     },
     {
+      "fundName": "PRAXIS VALUE INDEX FUND",
+      "registrant": "Praxis Mutual Funds",
+      "manager": "",
+      "cik": "912900",
+      "shares": 5209,
+      "value": 1189371,
+      "reportDate": "2026-09-30",
+      "priorShares": 7929,
+      "change": -2720,
+      "pctOut": 0.006200000000000001,
+      "action": "Sold"
+    },
+    {
       "fundName": "LargeCap Growth Account I",
       "registrant": "Principal Variable Contracts Funds, Inc",
       "manager": "Principal",
@@ -3744,13 +3757,13 @@
       "registrant": "WisdomTree Trust",
       "manager": "WisdomTree",
       "cik": "1350487",
-      "shares": 4700,
-      "value": 1212177,
-      "reportDate": "2026-06-30",
-      "priorShares": 4656,
-      "change": 44,
-      "pctOut": 0.0056,
-      "action": "Bought"
+      "shares": 4656,
+      "value": 1063104,
+      "reportDate": "2026-09-30",
+      "priorShares": 4700,
+      "change": -44,
+      "pctOut": 0.0055000000000000005,
+      "action": "Sold"
     },
     {
       "fundName": "AVIP BlackRock Advantage Large Cap Value Portfolio",
@@ -3792,6 +3805,19 @@
       "action": "No Change"
     },
     {
+      "fundName": "Voya RussellTM Mid Cap Index Portfolio",
+      "registrant": "Voya VARIABLE PORTFOLIOS INC",
+      "manager": "Voya",
+      "cik": "1015965",
+      "shares": 4209,
+      "value": 961041,
+      "reportDate": "2026-09-30",
+      "priorShares": 3895,
+      "change": 314,
+      "pctOut": 0.005,
+      "action": "Bought"
+    },
+    {
       "fundName": "Pro-Blend Conservative Term Series",
       "registrant": "Manning & Napier Fund, Inc.",
       "manager": "",
@@ -3816,19 +3842,6 @@
       "change": -236,
       "pctOut": 0.004699999999999999,
       "action": "Sold"
-    },
-    {
-      "fundName": "Voya RussellTM Mid Cap Index Portfolio",
-      "registrant": "Voya VARIABLE PORTFOLIOS INC",
-      "manager": "Voya",
-      "cik": "1015965",
-      "shares": 3895,
-      "value": 1004559,
-      "reportDate": "2026-06-30",
-      "priorShares": 3744,
-      "change": 151,
-      "pctOut": 0.0046,
-      "action": "Bought"
     },
     {
       "fundName": "T. Rowe Price Total Equity Market Index Fund",
@@ -4238,11 +4251,11 @@
       "registrant": "Voya VARIABLE PORTFOLIOS INC",
       "manager": "Voya",
       "cik": "1015965",
-      "shares": 1911,
-      "value": 492866,
-      "reportDate": "2026-06-30",
-      "priorShares": 1723,
-      "change": 188,
+      "shares": 1914,
+      "value": 437024,
+      "reportDate": "2026-09-30",
+      "priorShares": 1911,
+      "change": 3,
       "pctOut": 0.0023,
       "action": "Bought"
     },
@@ -4494,6 +4507,19 @@
       "action": "Bought"
     },
     {
+      "fundName": "WisdomTree U.S. Total Dividend Fund",
+      "registrant": "WisdomTree Trust",
+      "manager": "WisdomTree",
+      "cik": "1350487",
+      "shares": 1446,
+      "value": 330165,
+      "reportDate": "2026-09-30",
+      "priorShares": 1209,
+      "change": 237,
+      "pctOut": 0.0017,
+      "action": "Bought"
+    },
+    {
       "fundName": "Strive 500 ETF",
       "registrant": "EA Series Trust",
       "manager": "",
@@ -4676,19 +4702,6 @@
       "action": "Sold"
     },
     {
-      "fundName": "WisdomTree U.S. Total Dividend Fund",
-      "registrant": "WisdomTree Trust",
-      "manager": "WisdomTree",
-      "cik": "1350487",
-      "shares": 1209,
-      "value": 311813,
-      "reportDate": "2026-06-30",
-      "priorShares": 1206,
-      "change": 3,
-      "pctOut": 0.0014,
-      "action": "Bought"
-    },
-    {
       "fundName": "Dimensional US Large Cap Core Equity Market ETF",
       "registrant": "Dimensional ETF Trust",
       "manager": "Dimensional",
@@ -4830,6 +4843,19 @@
       "change": 0,
       "pctOut": 0.001,
       "action": "No Change"
+    },
+    {
+      "fundName": "Truth Social America First ETF",
+      "registrant": "Yorkville America Investment Trust",
+      "manager": "",
+      "cik": "1040674",
+      "shares": 805,
+      "value": 183806,
+      "reportDate": "2026-09-30",
+      "priorShares": null,
+      "change": null,
+      "pctOut": 0.001,
+      "action": "New"
     },
     {
       "fundName": "AZL DFA U.S. Core Equity Fund",
@@ -5331,8 +5357,8 @@
       "manager": "",
       "cik": "1724826",
       "shares": 280,
-      "value": 72215,
-      "reportDate": "2026-06-30",
+      "value": 63932,
+      "reportDate": "2026-09-30",
       "priorShares": 280,
       "change": 0,
       "pctOut": 0.00030000000000000003,
@@ -5378,6 +5404,19 @@
       "action": "Sold"
     },
     {
+      "fundName": "JPMorgan Fundamental Data Science Mid Core ETF",
+      "registrant": "J.P. Morgan Exchange-Traded Fund Trust",
+      "manager": "JPMorgan",
+      "cik": "1485894",
+      "shares": 271,
+      "value": 61877,
+      "reportDate": "2026-09-30",
+      "priorShares": 232,
+      "change": 39,
+      "pctOut": 0.00030000000000000003,
+      "action": "Bought"
+    },
+    {
       "fundName": "Xtrackers Russell US Multifactor ETF",
       "registrant": "DBX ETF Trust",
       "manager": "",
@@ -5412,19 +5451,6 @@
       "value": 61490,
       "reportDate": "2026-07-31",
       "priorShares": 239,
-      "change": 0,
-      "pctOut": 0.00030000000000000003,
-      "action": "No Change"
-    },
-    {
-      "fundName": "JPMorgan Fundamental Data Science Mid Core ETF",
-      "registrant": "J.P. Morgan Exchange-Traded Fund Trust",
-      "manager": "JPMorgan",
-      "cik": "1485894",
-      "shares": 232,
-      "value": 59835,
-      "reportDate": "2026-06-30",
-      "priorShares": 232,
       "change": 0,
       "pctOut": 0.00030000000000000003,
       "action": "No Change"
