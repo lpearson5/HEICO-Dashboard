@@ -3,7 +3,7 @@
   "cusip": "422806208",
   "currentPeriod": "2026-09-30",
   "priorPeriod": "2026-06-30",
-  "lastUpdated": "2026-12-01T00:01:01.030Z",
+  "lastUpdated": "2026-12-02T08:38:43.457Z",
   "holdings": [
     {
       "filerName": "PRINCIPAL FINANCIAL GROUP INC  (PFG)",
@@ -231,7 +231,7 @@
       "currentValue": 155013680,
       "action": "Sold",
       "firstSeen": "2026-11-25",
-      "newThisWeek": true
+      "newThisWeek": false
     },
     {
       "filerName": "ARROWSTREET CAPITAL, LIMITED PARTNERSHIP",
@@ -290,8 +290,8 @@
       "pctChange": 1.6,
       "currentValue": 120882577,
       "action": "Bought",
-      "firstSeen": "2026-11-12",
-      "newThisWeek": false
+      "firstSeen": "2026-12-01",
+      "newThisWeek": true
     },
     {
       "filerName": "Capital International Investors",
@@ -531,7 +531,7 @@
       "currentValue": 60892643,
       "action": "Sold",
       "firstSeen": "2026-11-25",
-      "newThisWeek": true
+      "newThisWeek": false
     },
     {
       "filerName": "Fiera Capital Corp",
@@ -7686,6 +7686,18 @@
       "newThisWeek": false
     },
     {
+      "filerName": "Principia Wealth Advisory, LLC",
+      "filerCik": "2041436",
+      "currentShares": 11,
+      "priorShares": 2,
+      "change": 9,
+      "pctChange": 450,
+      "currentValue": 2512,
+      "action": "Bought",
+      "firstSeen": "2026-11-12",
+      "newThisWeek": false
+    },
+    {
       "filerName": "HANTZ FINANCIAL SERVICES, INC.",
       "filerCik": "1071061",
       "currentShares": 11,
@@ -7719,18 +7731,6 @@
       "currentValue": 2512,
       "action": "No Change",
       "firstSeen": "2026-10-30",
-      "newThisWeek": false
-    },
-    {
-      "filerName": "Principia Wealth Advisory, LLC",
-      "filerCik": "2041436",
-      "currentShares": 11,
-      "priorShares": 2,
-      "change": 9,
-      "pctChange": 450,
-      "currentValue": 2512,
-      "action": "Bought",
-      "firstSeen": "2026-11-12",
       "newThisWeek": false
     },
     {
@@ -8187,7 +8187,7 @@
       "currentValue": 229,
       "action": "New Position",
       "firstSeen": "2026-11-25",
-      "newThisWeek": true
+      "newThisWeek": false
     },
     {
       "filerName": "MARINO, STRAM & ASSOCIATES LLC",

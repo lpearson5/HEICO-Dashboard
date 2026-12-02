@@ -3,7 +3,7 @@
   "cusip": "422806109",
   "currentPeriod": "2026-09-30",
   "priorPeriod": "2026-06-30",
-  "lastUpdated": "2026-12-01T00:01:01.030Z",
+  "lastUpdated": "2026-12-02T08:38:43.457Z",
   "holdings": [
     {
       "filerName": "PRICE T ROWE ASSOCIATES INC /MD/",
@@ -123,7 +123,7 @@
       "currentValue": 318469807,
       "action": "Sold",
       "firstSeen": "2026-11-25",
-      "newThisWeek": true
+      "newThisWeek": false
     },
     {
       "filerName": "TWO SIGMA INVESTMENTS, LP",
@@ -674,8 +674,8 @@
       "pctChange": 1.5,
       "currentValue": 37400803,
       "action": "Bought",
-      "firstSeen": "2026-11-12",
-      "newThisWeek": false
+      "firstSeen": "2026-12-01",
+      "newThisWeek": true
     },
     {
       "filerName": "GAMCO INVESTORS, INC. ET AL",
@@ -2907,7 +2907,7 @@
       "currentValue": 3104260,
       "action": "Sold",
       "firstSeen": "2026-11-25",
-      "newThisWeek": true
+      "newThisWeek": false
     },
     {
       "filerName": "EDMOND DE ROTHSCHILD HOLDING S.A.",
@@ -3027,7 +3027,7 @@
       "currentValue": 2869902,
       "action": "Sold",
       "firstSeen": "2026-11-25",
-      "newThisWeek": true
+      "newThisWeek": false
     },
     {
       "filerName": "DZ BANK AG Deutsche Zentral Genossenschafts Bank, Frankfurt am Main",
@@ -9006,18 +9006,6 @@
       "newThisWeek": false
     },
     {
-      "filerName": "Ares Financial Consulting, LLC",
-      "filerCik": "2106717",
-      "currentShares": 7,
-      "priorShares": 7,
-      "change": 0,
-      "pctChange": 0,
-      "currentValue": 2122,
-      "action": "No Change",
-      "firstSeen": "2026-10-19",
-      "newThisWeek": false
-    },
-    {
       "filerName": "Principia Wealth Advisory, LLC",
       "filerCik": "2041436",
       "currentShares": 7,
@@ -9027,6 +9015,18 @@
       "currentValue": 2122,
       "action": "Bought",
       "firstSeen": "2026-11-12",
+      "newThisWeek": false
+    },
+    {
+      "filerName": "Ares Financial Consulting, LLC",
+      "filerCik": "2106717",
+      "currentShares": 7,
+      "priorShares": 7,
+      "change": 0,
+      "pctChange": 0,
+      "currentValue": 2122,
+      "action": "No Change",
+      "firstSeen": "2026-10-19",
       "newThisWeek": false
     },
     {
