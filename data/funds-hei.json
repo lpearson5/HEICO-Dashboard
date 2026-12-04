@@ -2,17 +2,30 @@
   "ticker": "HEI",
   "cusip": "422806109",
   "sharesOutstanding": 55241647,
-  "lastUpdated": "2026-12-03T13:14:36.620Z",
+  "lastUpdated": "2026-12-04T19:43:06.539Z",
   "summary": {
     "funds": 442,
     "totalShares": 19724014,
     "pctOut": 35.705,
-    "newFunds": 23,
-    "sellouts": 48,
+    "newFunds": 24,
+    "sellouts": 47,
     "linkedManagers": 25,
     "linkedShares": 16905864
   },
   "newHolders": [
+    {
+      "fundName": "T. Rowe Price Blue Chip Growth Fund, Inc.",
+      "registrant": "T. ROWE PRICE BLUE CHIP GROWTH FUND, INC.",
+      "manager": "T. Rowe Price",
+      "cik": "902259",
+      "shares": 426418,
+      "value": 129281409,
+      "reportDate": "2026-09-30",
+      "priorShares": null,
+      "change": null,
+      "pctOut": 0.7719,
+      "action": "New"
+    },
     {
       "fundName": "Bridge Builder Tax Managed Large Cap Fund",
       "registrant": "Bridge Builder Trust",
@@ -467,13 +480,6 @@
       "manager": "First Trust",
       "lastShares": 3440,
       "lastReport": "2026-03-31"
-    },
-    {
-      "fundName": "Inspire Fidelis Multi Factor ETF",
-      "registrant": "Northern Lights Fund Trust IV",
-      "manager": "",
-      "lastShares": 2975,
-      "lastReport": "2025-08-31"
     },
     {
       "fundName": "Motley Fool Next Index ETF",
@@ -2041,10 +2047,10 @@
       "shares": 426418,
       "value": 129281409,
       "reportDate": "2026-09-30",
-      "priorShares": 428723,
-      "change": -2305,
+      "priorShares": null,
+      "change": null,
       "pctOut": 0.7719,
-      "action": "Sold"
+      "action": "New"
     },
     {
       "fundName": "BlackRock Mid-Cap Growth Equity Portfolio",
