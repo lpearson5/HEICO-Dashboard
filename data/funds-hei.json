@@ -2,30 +2,17 @@
   "ticker": "HEI",
   "cusip": "422806109",
   "sharesOutstanding": 55241647,
-  "lastUpdated": "2026-12-04T19:43:06.539Z",
+  "lastUpdated": "2026-12-05T19:11:41.393Z",
   "summary": {
     "funds": 442,
     "totalShares": 19724014,
     "pctOut": 35.705,
-    "newFunds": 24,
+    "newFunds": 23,
     "sellouts": 47,
     "linkedManagers": 25,
     "linkedShares": 16905864
   },
   "newHolders": [
-    {
-      "fundName": "T. Rowe Price Blue Chip Growth Fund, Inc.",
-      "registrant": "T. ROWE PRICE BLUE CHIP GROWTH FUND, INC.",
-      "manager": "T. Rowe Price",
-      "cik": "902259",
-      "shares": 426418,
-      "value": 129281409,
-      "reportDate": "2026-09-30",
-      "priorShares": null,
-      "change": null,
-      "pctOut": 0.7719,
-      "action": "New"
-    },
     {
       "fundName": "Bridge Builder Tax Managed Large Cap Fund",
       "registrant": "Bridge Builder Trust",
@@ -2047,10 +2034,10 @@
       "shares": 426418,
       "value": 129281409,
       "reportDate": "2026-09-30",
-      "priorShares": null,
-      "change": null,
+      "priorShares": 428723,
+      "change": -2305,
       "pctOut": 0.7719,
-      "action": "New"
+      "action": "Sold"
     },
     {
       "fundName": "BlackRock Mid-Cap Growth Equity Portfolio",
