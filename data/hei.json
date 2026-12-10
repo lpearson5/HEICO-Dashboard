@@ -3,7 +3,7 @@
   "cusip": "422806109",
   "currentPeriod": "2026-09-30",
   "priorPeriod": "2026-06-30",
-  "lastUpdated": "2026-12-08T22:18:34.296Z",
+  "lastUpdated": "2026-12-10T01:24:14.697Z",
   "holdings": [
     {
       "filerName": "PRICE T ROWE ASSOCIATES INC /MD/",
@@ -5922,6 +5922,18 @@
       "newThisWeek": false
     },
     {
+      "filerName": "World Investment Advisors",
+      "filerCik": "1652594",
+      "currentShares": 1225,
+      "priorShares": 1689,
+      "change": -464,
+      "pctChange": -27.5,
+      "currentValue": 371537,
+      "action": "Sold",
+      "firstSeen": "2026-12-09",
+      "newThisWeek": true
+    },
+    {
       "filerName": "Siemens Fonds Invest GmbH",
       "filerCik": "1856637",
       "currentShares": 1224,
@@ -10059,18 +10071,6 @@
       "currentValue": null,
       "action": "Sell Out",
       "firstSeen": "2026-11-10",
-      "newThisWeek": false
-    },
-    {
-      "filerName": "World Investment Advisors",
-      "filerCik": "1652594",
-      "currentShares": null,
-      "priorShares": 1689,
-      "change": null,
-      "pctChange": null,
-      "currentValue": null,
-      "action": "Not Filed Yet",
-      "firstSeen": null,
       "newThisWeek": false
     },
     {
