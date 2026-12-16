@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T05:00:49.500Z",
+  "lastUpdated": "2026-12-16T20:15:09.107Z",
   "peers": [
     {
       "name": "RTX Corp.",
@@ -144,12 +144,6 @@
           "value": 2165195478
         },
         {
-          "fund": "CAPITAL INCOME BUILDER",
-          "manager": "Capital Group (American Funds)",
-          "shares": 9491160,
-          "value": 2042687455
-        },
-        {
           "fund": "AMERICAN MUTUAL FUND",
           "manager": "",
           "shares": 9431257,
@@ -222,10 +216,16 @@
           "value": 568307734
         },
         {
-          "fund": "AMERICAN BALANCED FUND",
-          "manager": "",
-          "shares": 2964651,
-          "value": 550387458
+          "fund": "JPMORGAN TRUST II",
+          "manager": "JPMorgan",
+          "shares": 2959919,
+          "value": 549508962
+        },
+        {
+          "fund": "AMERICAN FUNDS FUNDAMENTAL INVESTORS",
+          "manager": "Capital Group (American Funds)",
+          "shares": 2651014,
+          "value": 492160749
         }
       ]
     },
@@ -564,12 +564,6 @@
       ],
       "topFunds": [
         {
-          "fund": "SPDR S&P 500 ETF TRUST  (SPY)",
-          "manager": "State Street",
-          "shares": 4886116,
-          "value": 1105141717
-        },
-        {
           "fund": "JANUS INVESTMENT FUND",
           "manager": "Janus Henderson",
           "shares": 3169674,
@@ -600,22 +594,10 @@
           "value": 506382414
         },
         {
-          "fund": "VANGUARD INSTITUTIONAL INDEX FUNDS",
-          "manager": "Vanguard Group",
-          "shares": 2109535,
-          "value": 477134626
-        },
-        {
           "fund": "MFS SERIES TRUST II",
           "manager": "MFS",
           "shares": 1848937,
           "value": 452897118
-        },
-        {
-          "fund": "NEW PERSPECTIVE FUND",
-          "manager": "Capital Group (American Funds)",
-          "shares": 2160849,
-          "value": 424023399
         },
         {
           "fund": "AIM COUNSELOR SERIES TRUST (INVESCO COUNSELOR SERIES TRUST)",
@@ -642,28 +624,10 @@
           "value": 351894237
         },
         {
-          "fund": "Fidelity Rutland Square Trust II",
-          "manager": "FMR (Fidelity)",
-          "shares": 1328836,
-          "value": 325498378
-        },
-        {
           "fund": "AMERICAN CENTURY MUTUAL FUNDS, INC.",
           "manager": "American Century",
           "shares": 1104000,
           "value": 311615040
-        },
-        {
-          "fund": "VARIABLE INSURANCE PRODUCTS FUND II",
-          "manager": "",
-          "shares": 1185000,
-          "value": 268023300
-        },
-        {
-          "fund": "FIDELITY CONTRAFUND",
-          "manager": "FMR (Fidelity)",
-          "shares": 1175183,
-          "value": 265802891
         },
         {
           "fund": "T. Rowe Price Dividend Growth Fund, Inc.",
@@ -682,6 +646,42 @@
           "manager": "MFS",
           "shares": 726074,
           "value": 177851826
+        },
+        {
+          "fund": "FIDELITY SELECT PORTFOLIOS",
+          "manager": "FMR (Fidelity)",
+          "shares": 722500,
+          "value": 176976375
+        },
+        {
+          "fund": "BLACKROCK FUNDS",
+          "manager": "BlackRock",
+          "shares": 696896,
+          "value": 170704675
+        },
+        {
+          "fund": "NYLIM FUNDS",
+          "manager": "",
+          "shares": 583112,
+          "value": 164589193
+        },
+        {
+          "fund": "SPDR SERIES TRUST",
+          "manager": "State Street",
+          "shares": 717803,
+          "value": 162352683
+        },
+        {
+          "fund": "JP MORGAN MUTUAL FUND INVESTMENT TRUST",
+          "manager": "JPMorgan",
+          "shares": 618436,
+          "value": 139877854
+        },
+        {
+          "fund": "Federated Hermes Equity Funds",
+          "manager": "",
+          "shares": 461969,
+          "value": 130395370
         }
       ]
     },
