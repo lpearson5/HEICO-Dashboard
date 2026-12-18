@@ -7,15 +7,15 @@
     "2026-03-31",
     "2025-12-31"
   ],
-  "sharesOutstanding": 84515758,
-  "lastUpdated": "2026-12-17T17:11:43.781Z",
+  "sharesOutstanding": 84548178,
+  "lastUpdated": "2026-12-18T16:43:00.625Z",
   "summary": {
     "institutions": 684,
     "totalShares": 68239262,
-    "pctOut": 80.74,
-    "newHolders": 80,
+    "pctOut": 80.71000000000001,
+    "newHolders": 79,
     "sellouts": 75,
-    "bought": 250,
+    "bought": 251,
     "sold": 234,
     "held": 120
   },
@@ -433,24 +433,6 @@
       "action": "New",
       "discretion": "DFND",
       "voteSole": 20000,
-      "voteShared": 0,
-      "voteNone": 0
-    },
-    {
-      "filerName": "Wilshire Advisors LLC",
-      "filerCik": "1616628",
-      "shares": [
-        18975,
-        null,
-        null,
-        null
-      ],
-      "netChg": 18975,
-      "currentValue": 4332562,
-      "pctOut": 0.02,
-      "action": "New",
-      "discretion": "SOLE",
-      "voteSole": 18975,
       "voteShared": 0,
       "voteNone": 0
     },
@@ -3277,7 +3259,7 @@
       ],
       "netChg": -16891,
       "currentValue": 174698708,
-      "pctOut": 0.91,
+      "pctOut": 0.8999999999999999,
       "action": "Sold",
       "discretion": "SOLE",
       "voteSole": 765115,
@@ -6691,14 +6673,14 @@
       "filerCik": "1616628",
       "shares": [
         18975,
-        null,
-        null,
-        null
+        10799,
+        6805,
+        3023
       ],
-      "netChg": 18975,
+      "netChg": 8176,
       "currentValue": 4332562,
       "pctOut": 0.02,
-      "action": "New",
+      "action": "Bought",
       "discretion": "SOLE",
       "voteSole": 18975,
       "voteShared": 0,

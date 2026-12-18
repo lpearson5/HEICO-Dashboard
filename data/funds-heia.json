@@ -1,16 +1,16 @@
 {
   "ticker": "HEIA",
   "cusip": "422806208",
-  "sharesOutstanding": 84515758,
-  "lastUpdated": "2026-12-17T17:11:43.781Z",
+  "sharesOutstanding": 84548178,
+  "lastUpdated": "2026-12-18T16:43:00.625Z",
   "summary": {
-    "funds": 352,
-    "totalShares": 27743503,
-    "pctOut": 32.8264,
-    "newFunds": 16,
+    "funds": 335,
+    "totalShares": 22900631,
+    "pctOut": 27.085900000000002,
+    "newFunds": 18,
     "sellouts": 31,
     "linkedManagers": 24,
-    "linkedShares": 23427309
+    "linkedShares": 18701403
   },
   "newHolders": [
     {
@@ -170,6 +170,19 @@
       "action": "New"
     },
     {
+      "fundName": "Knights of Columbus U.S. ALL CAP INDEX FUND",
+      "registrant": "ADVISORS' INNER CIRCLE III",
+      "manager": "",
+      "cik": "1593547",
+      "shares": 426,
+      "value": 109601,
+      "reportDate": "2026-07-31",
+      "priorShares": null,
+      "change": null,
+      "pctOut": 0.0005,
+      "action": "New"
+    },
+    {
       "fundName": "AVIP BlackRock Advantage Large Cap Growth Portfolio",
       "registrant": "AuguStar Variable Insurance Products Fund Inc",
       "manager": "FMR (Fidelity)",
@@ -180,6 +193,19 @@
       "priorShares": null,
       "change": null,
       "pctOut": 0.00039999999999999996,
+      "action": "New"
+    },
+    {
+      "fundName": "BlackRock Balanced Fund, Inc.",
+      "registrant": "BlackRock Balanced Fund, Inc.",
+      "manager": "BlackRock",
+      "cik": "110055",
+      "shares": 208,
+      "value": 54040,
+      "reportDate": "2026-05-29",
+      "priorShares": null,
+      "change": null,
+      "pctOut": 0.00019999999999999998,
       "action": "New"
     },
     {
@@ -280,6 +306,13 @@
       "lastReport": "2025-12-31"
     },
     {
+      "fundName": "VANGUARD RUSSELL 3000 INDEX FUND",
+      "registrant": "VANGUARD SCOTTSDALE FUNDS",
+      "manager": "Vanguard Group",
+      "lastShares": 5996,
+      "lastReport": "2025-11-30"
+    },
+    {
       "fundName": "VANGUARD U.S. MOMENTUM FACTOR ETF",
       "registrant": "VANGUARD WELLINGTON FUND",
       "manager": "Vanguard Group",
@@ -371,13 +404,6 @@
       "lastReport": "2026-03-31"
     },
     {
-      "fundName": "AB All Market Total Return Portfolio",
-      "registrant": "AB PORTFOLIOS",
-      "manager": "",
-      "lastShares": 1247,
-      "lastReport": "2026-02-28"
-    },
-    {
       "fundName": "Brown Advisory Mid-Cap Growth Fund",
       "registrant": "Brown Advisory Funds",
       "manager": "",
@@ -392,18 +418,18 @@
       "lastReport": "2025-09-30"
     },
     {
-      "fundName": "Global Multi-Strategy Fund",
-      "registrant": "Principal Funds, Inc",
-      "manager": "Principal",
-      "lastShares": 465,
-      "lastReport": "2026-02-28"
-    },
-    {
       "fundName": "Sofi Next 500 ETF",
       "registrant": "Tidal Trust I",
       "manager": "",
       "lastShares": 452,
       "lastReport": "2025-11-30"
+    },
+    {
+      "fundName": "Destinations Small-Mid Cap Equity Fund",
+      "registrant": "Brinker Capital Destinations Trust",
+      "manager": "",
+      "lastShares": 411,
+      "lastReport": "2026-02-28"
     },
     {
       "fundName": "First Trust Multi-Manager Small Cap Opportunities ETF",
@@ -443,85 +469,6 @@
   ],
   "managers": [
     {
-      "manager": "Vanguard Group",
-      "fundCount": 18,
-      "shares": 8348128,
-      "funds": [
-        {
-          "fundName": "VANGUARD MORNINGSTAR TOTAL STOCK MARKET INDEX FUND",
-          "shares": 3100634
-        },
-        {
-          "fundName": "VANGUARD MORNINGSTAR MID-CAP INDEX FUND",
-          "shares": 1627826
-        },
-        {
-          "fundName": "VANGUARD MORNINGSTAR GROWTH INDEX FUND",
-          "shares": 1026161
-        },
-        {
-          "fundName": "VANGUARD EXTENDED MARKET INDEX FUND",
-          "shares": 797937
-        },
-        {
-          "fundName": "VANGUARD MORNINGSTAR MID-CAP GROWTH INDEX FUND",
-          "shares": 597281
-        },
-        {
-          "fundName": "VANGUARD DIVIDEND APPRECIATION INDEX FUND",
-          "shares": 439066
-        },
-        {
-          "fundName": "VANGUARD EXPLORER FUND",
-          "shares": 229254
-        },
-        {
-          "fundName": "VANGUARD RUSSELL 1000 GROWTH INDEX FUND",
-          "shares": 123560
-        },
-        {
-          "fundName": "VANGUARD INDUSTRIALS INDEX FUND",
-          "shares": 93164
-        },
-        {
-          "fundName": "VANGUARD MORNINGSTAR LARGE-CAP INDEX FUND",
-          "shares": 90139
-        },
-        {
-          "fundName": "VANGUARD TOTAL WORLD STOCK INDEX FUND",
-          "shares": 64391
-        },
-        {
-          "fundName": "VANGUARD MORNINGSTAR INSTITUTIONAL TOTAL STOCK MARKET INDEX FUND",
-          "shares": 49533
-        },
-        {
-          "fundName": "VANGUARD BALANCED INDEX FUND",
-          "shares": 48175
-        },
-        {
-          "fundName": "MORNINGSTAR MID-CAP INDEX PORTFOLIO",
-          "shares": 25656
-        },
-        {
-          "fundName": "VANGUARD TAX-MANAGED BALANCED FUND",
-          "shares": 13818
-        },
-        {
-          "fundName": "VANGUARD RUSSELL 1000 INDEX FUND",
-          "shares": 12565
-        },
-        {
-          "fundName": "VANGUARD RUSSELL 3000 INDEX FUND",
-          "shares": 6302
-        },
-        {
-          "fundName": "VANGUARD TAX-MANAGED CAPITAL APPRECIATION FUND",
-          "shares": 2666
-        }
-      ]
-    },
-    {
       "manager": "Principal",
       "fundCount": 7,
       "shares": 5498585,
@@ -557,9 +504,60 @@
       ]
     },
     {
+      "manager": "Vanguard Group",
+      "fundCount": 11,
+      "shares": 4267338,
+      "funds": [
+        {
+          "fundName": "VANGUARD MORNINGSTAR MID-CAP INDEX FUND",
+          "shares": 1627826
+        },
+        {
+          "fundName": "VANGUARD MORNINGSTAR GROWTH INDEX FUND",
+          "shares": 1026161
+        },
+        {
+          "fundName": "VANGUARD MORNINGSTAR MID-CAP GROWTH INDEX FUND",
+          "shares": 597281
+        },
+        {
+          "fundName": "VANGUARD DIVIDEND APPRECIATION INDEX FUND",
+          "shares": 439066
+        },
+        {
+          "fundName": "VANGUARD EXPLORER FUND",
+          "shares": 229254
+        },
+        {
+          "fundName": "VANGUARD RUSSELL 1000 GROWTH INDEX FUND",
+          "shares": 123560
+        },
+        {
+          "fundName": "VANGUARD INDUSTRIALS INDEX FUND",
+          "shares": 93164
+        },
+        {
+          "fundName": "VANGUARD MORNINGSTAR LARGE-CAP INDEX FUND",
+          "shares": 90139
+        },
+        {
+          "fundName": "MORNINGSTAR MID-CAP INDEX PORTFOLIO",
+          "shares": 25656
+        },
+        {
+          "fundName": "VANGUARD RUSSELL 1000 INDEX FUND",
+          "shares": 12565
+        },
+        {
+          "fundName": "VANGUARD TAX-MANAGED CAPITAL APPRECIATION FUND",
+          "shares": 2666
+        }
+      ]
+    },
+    {
       "manager": "FMR (Fidelity)",
-      "fundCount": 39,
-      "shares": 4510119,
+      "fundCount": 35,
+      "shares": 3868031,
       "funds": [
         {
           "fundName": "Fidelity Magellan Fund",
@@ -570,24 +568,12 @@
           "shares": 675100
         },
         {
-          "fundName": "Fidelity Extended Market Index Fund",
-          "shares": 371241
-        },
-        {
           "fundName": "Strategic Advisers Fidelity U.S. Total Stock Fund",
           "shares": 345764
         },
         {
           "fundName": "Fidelity Mid Cap Index Fund",
           "shares": 285586
-        },
-        {
-          "fundName": "Fidelity Total Market Index Fund",
-          "shares": 138476
-        },
-        {
-          "fundName": "Fidelity Series Total Market Index Fund",
-          "shares": 118924
         },
         {
           "fundName": "Fidelity Large Cap Growth Index Fund",
@@ -644,10 +630,6 @@
         {
           "fundName": "Fidelity Magellan K6 Fund",
           "shares": 15922
-        },
-        {
-          "fundName": "Strategic Advisers U.S. Total Stock Fund",
-          "shares": 13447
         },
         {
           "fundName": "Fidelity Magellan ETF",
@@ -1112,8 +1094,8 @@
     },
     {
       "manager": "Goldman Sachs",
-      "fundCount": 4,
-      "shares": 48105,
+      "fundCount": 3,
+      "shares": 46770,
       "funds": [
         {
           "fundName": "Goldman Sachs U.S. Tax-Managed Equity Fund",
@@ -1122,10 +1104,6 @@
         {
           "fundName": "Goldman Sachs MarketBeta U.S. 1000 Equity ETF",
           "shares": 2572
-        },
-        {
-          "fundName": "Goldman Sachs Absolute Return Tracker Fund",
-          "shares": 1335
         },
         {
           "fundName": "Goldman Sachs MarketBeta(R) Russell 1000 Growth Equity ETF",
@@ -1204,8 +1182,8 @@
     },
     {
       "manager": "John Hancock",
-      "fundCount": 3,
-      "shares": 30107,
+      "fundCount": 2,
+      "shares": 28765,
       "funds": [
         {
           "fundName": "John Hancock Multifactor Mid Cap ETF",
@@ -1214,17 +1192,13 @@
         {
           "fundName": "John Hancock Multifactor Large Cap ETF",
           "shares": 2299
-        },
-        {
-          "fundName": "Total Stock Market Index Trust",
-          "shares": 1342
         }
       ]
     },
     {
       "manager": "State Street",
-      "fundCount": 6,
-      "shares": 27094,
+      "fundCount": 5,
+      "shares": 26743,
       "funds": [
         {
           "fundName": "STATE STREET SMALL/MID CAP EQUITY INDEX PORTFOLIO",
@@ -1233,10 +1207,6 @@
         {
           "fundName": "State Street Balanced Index Fund",
           "shares": 371
-        },
-        {
-          "fundName": "State Street Total Return V.I.S. Fund",
-          "shares": 351
         },
         {
           "fundName": "State Street(R) SPDR(R) MSCI USA StrategicFactors(SM) ETF",
@@ -1350,20 +1320,7 @@
       "reportDate": "2026-07-31",
       "priorShares": 6152962,
       "change": -1409940,
-      "pctOut": 5.612,
-      "action": "Sold"
-    },
-    {
-      "fundName": "VANGUARD MORNINGSTAR TOTAL STOCK MARKET INDEX FUND",
-      "registrant": "VANGUARD INDEX FUNDS",
-      "manager": "Vanguard Group",
-      "cik": "36405",
-      "shares": 3100634,
-      "value": 707967761,
-      "reportDate": "2026-09-30",
-      "priorShares": 3100763,
-      "change": -129,
-      "pctOut": 3.6687,
+      "pctOut": 5.6098,
       "action": "Sold"
     },
     {
@@ -1376,7 +1333,7 @@
       "reportDate": "2026-09-30",
       "priorShares": 1909407,
       "change": -69900,
-      "pctOut": 2.1765,
+      "pctOut": 2.1757,
       "action": "Sold"
     },
     {
@@ -1389,7 +1346,7 @@
       "reportDate": "2026-09-30",
       "priorShares": 1646213,
       "change": -18387,
-      "pctOut": 1.9261,
+      "pctOut": 1.9253,
       "action": "Sold"
     },
     {
@@ -1402,21 +1359,8 @@
       "reportDate": "2026-09-30",
       "priorShares": 945552,
       "change": 80609,
-      "pctOut": 1.2142,
+      "pctOut": 1.2137,
       "action": "Bought"
-    },
-    {
-      "fundName": "VANGUARD EXTENDED MARKET INDEX FUND",
-      "registrant": "VANGUARD INDEX FUNDS",
-      "manager": "Vanguard Group",
-      "cik": "36405",
-      "shares": 797937,
-      "value": 182192955,
-      "reportDate": "2026-09-30",
-      "priorShares": 836178,
-      "change": -38241,
-      "pctOut": 0.9440999999999999,
-      "action": "Sold"
     },
     {
       "fundName": "JPMorgan Mid Cap Growth Fund",
@@ -1428,7 +1372,7 @@
       "reportDate": "2026-09-30",
       "priorShares": 820420,
       "change": -30757,
-      "pctOut": 0.9343,
+      "pctOut": 0.9339999999999999,
       "action": "Sold"
     },
     {
@@ -1441,7 +1385,7 @@
       "reportDate": "2026-09-30",
       "priorShares": 786435,
       "change": -77585,
-      "pctOut": 0.8387,
+      "pctOut": 0.8384,
       "action": "Sold"
     },
     {
@@ -1454,7 +1398,7 @@
       "reportDate": "2026-08-31",
       "priorShares": 690700,
       "change": -15600,
-      "pctOut": 0.7988000000000001,
+      "pctOut": 0.7985000000000001,
       "action": "Sold"
     },
     {
@@ -1467,7 +1411,7 @@
       "reportDate": "2026-09-30",
       "priorShares": 580893,
       "change": 16388,
-      "pctOut": 0.7067,
+      "pctOut": 0.7064,
       "action": "Bought"
     },
     {
@@ -1480,7 +1424,7 @@
       "reportDate": "2026-08-31",
       "priorShares": 624385,
       "change": -52201,
-      "pctOut": 0.677,
+      "pctOut": 0.6768,
       "action": "Sold"
     },
     {
@@ -1493,7 +1437,7 @@
       "reportDate": "2026-07-31",
       "priorShares": 435566,
       "change": 3500,
-      "pctOut": 0.5195,
+      "pctOut": 0.5193,
       "action": "Bought"
     },
     {
@@ -1506,20 +1450,7 @@
       "reportDate": "2026-09-30",
       "priorShares": 445253,
       "change": -20775,
-      "pctOut": 0.5022000000000001,
-      "action": "Sold"
-    },
-    {
-      "fundName": "Fidelity Extended Market Index Fund",
-      "registrant": "Fidelity Concord Street Trust",
-      "manager": "FMR (Fidelity)",
-      "cik": "819118",
-      "shares": 371241,
-      "value": 90645915,
-      "reportDate": "2026-08-31",
-      "priorShares": 397125,
-      "change": -25884,
-      "pctOut": 0.4393,
+      "pctOut": 0.5021,
       "action": "Sold"
     },
     {
@@ -1532,7 +1463,7 @@
       "reportDate": "2026-08-31",
       "priorShares": 351064,
       "change": -5300,
-      "pctOut": 0.4091,
+      "pctOut": 0.409,
       "action": "Sold"
     },
     {
@@ -1545,7 +1476,7 @@
       "reportDate": "2026-07-31",
       "priorShares": 343395,
       "change": 0,
-      "pctOut": 0.4063,
+      "pctOut": 0.40619999999999995,
       "action": "No Change"
     },
     {
@@ -1558,7 +1489,7 @@
       "reportDate": "2026-09-30",
       "priorShares": 309519,
       "change": 1044,
-      "pctOut": 0.3675,
+      "pctOut": 0.3673,
       "action": "Bought"
     },
     {
@@ -1571,7 +1502,7 @@
       "reportDate": "2026-08-31",
       "priorShares": 303153,
       "change": 0,
-      "pctOut": 0.3587,
+      "pctOut": 0.35860000000000003,
       "action": "No Change"
     },
     {
@@ -1584,7 +1515,7 @@
       "reportDate": "2026-09-30",
       "priorShares": 283075,
       "change": 4820,
-      "pctOut": 0.3406,
+      "pctOut": 0.3405,
       "action": "Bought"
     },
     {
@@ -1597,7 +1528,7 @@
       "reportDate": "2026-07-31",
       "priorShares": 277757,
       "change": 7829,
-      "pctOut": 0.3379,
+      "pctOut": 0.3378,
       "action": "Bought"
     },
     {
@@ -1610,7 +1541,7 @@
       "reportDate": "2026-09-30",
       "priorShares": 287843,
       "change": -4872,
-      "pctOut": 0.3348,
+      "pctOut": 0.3347,
       "action": "Sold"
     },
     {
@@ -1623,7 +1554,7 @@
       "reportDate": "2026-09-30",
       "priorShares": 278590,
       "change": 0,
-      "pctOut": 0.3296,
+      "pctOut": 0.3295,
       "action": "No Change"
     },
     {
@@ -1636,7 +1567,7 @@
       "reportDate": "2026-07-31",
       "priorShares": 227208,
       "change": 31874,
-      "pctOut": 0.3065,
+      "pctOut": 0.3064,
       "action": "Bought"
     },
     {
@@ -1649,7 +1580,7 @@
       "reportDate": "2026-09-30",
       "priorShares": 57329,
       "change": 193720,
-      "pctOut": 0.297,
+      "pctOut": 0.2969,
       "action": "Bought"
     },
     {
@@ -1662,7 +1593,7 @@
       "reportDate": "2026-09-30",
       "priorShares": 286103,
       "change": -40330,
-      "pctOut": 0.2908,
+      "pctOut": 0.29069999999999996,
       "action": "Sold"
     },
     {
@@ -1675,7 +1606,7 @@
       "reportDate": "2026-07-31",
       "priorShares": 229254,
       "change": 0,
-      "pctOut": 0.2713,
+      "pctOut": 0.2712,
       "action": "No Change"
     },
     {
@@ -1688,7 +1619,7 @@
       "reportDate": "2026-07-31",
       "priorShares": 233173,
       "change": -9232,
-      "pctOut": 0.265,
+      "pctOut": 0.26489999999999997,
       "action": "Sold"
     },
     {
@@ -1701,7 +1632,7 @@
       "reportDate": "2026-09-30",
       "priorShares": 222022,
       "change": -9163,
-      "pctOut": 0.2519,
+      "pctOut": 0.25179999999999997,
       "action": "Sold"
     },
     {
@@ -1714,7 +1645,7 @@
       "reportDate": "2026-09-30",
       "priorShares": 193136,
       "change": -16680,
-      "pctOut": 0.2088,
+      "pctOut": 0.2087,
       "action": "Sold"
     },
     {
@@ -1753,7 +1684,7 @@
       "reportDate": "2026-09-30",
       "priorShares": 159880,
       "change": 0,
-      "pctOut": 0.1892,
+      "pctOut": 0.18910000000000002,
       "action": "No Change"
     },
     {
@@ -1766,21 +1697,8 @@
       "reportDate": "2026-09-30",
       "priorShares": 166705,
       "change": -10525,
-      "pctOut": 0.1848,
+      "pctOut": 0.1847,
       "action": "Sold"
-    },
-    {
-      "fundName": "Fidelity Total Market Index Fund",
-      "registrant": "Fidelity Concord Street Trust",
-      "manager": "FMR (Fidelity)",
-      "cik": "819118",
-      "shares": 138476,
-      "value": 33811685,
-      "reportDate": "2026-08-31",
-      "priorShares": 137068,
-      "change": 1408,
-      "pctOut": 0.1638,
-      "action": "Bought"
     },
     {
       "fundName": "AVE MARIA RISING DIVIDEND FUND",
@@ -1792,7 +1710,7 @@
       "reportDate": "2026-09-30",
       "priorShares": 125000,
       "change": 0,
-      "pctOut": 0.1479,
+      "pctOut": 0.1478,
       "action": "No Change"
     },
     {
@@ -1805,7 +1723,7 @@
       "reportDate": "2026-08-31",
       "priorShares": 124124,
       "change": -564,
-      "pctOut": 0.1462,
+      "pctOut": 0.1461,
       "action": "Sold"
     },
     {
@@ -1818,7 +1736,7 @@
       "reportDate": "2026-07-31",
       "priorShares": 122045,
       "change": 0,
-      "pctOut": 0.1444,
+      "pctOut": 0.1443,
       "action": "No Change"
     },
     {
@@ -1835,19 +1753,6 @@
       "action": "No Change"
     },
     {
-      "fundName": "Fidelity Series Total Market Index Fund",
-      "registrant": "Fidelity Concord Street Trust",
-      "manager": "FMR (Fidelity)",
-      "cik": "819118",
-      "shares": 118924,
-      "value": 29037673,
-      "reportDate": "2026-08-31",
-      "priorShares": 116929,
-      "change": 1995,
-      "pctOut": 0.1407,
-      "action": "Bought"
-    },
-    {
       "fundName": "Baron Partners Fund",
       "registrant": "BARON SELECT FUNDS",
       "manager": "Baron Capital",
@@ -1857,7 +1762,7 @@
       "reportDate": "2026-09-30",
       "priorShares": 116875,
       "change": 0,
-      "pctOut": 0.13829999999999998,
+      "pctOut": 0.1382,
       "action": "No Change"
     },
     {
@@ -1870,7 +1775,7 @@
       "reportDate": "2026-09-30",
       "priorShares": 116523,
       "change": -4725,
-      "pctOut": 0.1323,
+      "pctOut": 0.1322,
       "action": "Sold"
     },
     {
@@ -1883,7 +1788,7 @@
       "reportDate": "2026-09-30",
       "priorShares": 105117,
       "change": 1848,
-      "pctOut": 0.1266,
+      "pctOut": 0.1265,
       "action": "Bought"
     },
     {
@@ -1896,7 +1801,7 @@
       "reportDate": "2026-09-30",
       "priorShares": 105900,
       "change": 747,
-      "pctOut": 0.1262,
+      "pctOut": 0.1261,
       "action": "Bought"
     },
     {
@@ -1948,7 +1853,7 @@
       "reportDate": "2026-09-30",
       "priorShares": 89095,
       "change": 1044,
-      "pctOut": 0.1067,
+      "pctOut": 0.10660000000000001,
       "action": "Bought"
     },
     {
@@ -2004,19 +1909,6 @@
       "action": "Sold"
     },
     {
-      "fundName": "Blackstone Alternative Multi-Strategy Fund",
-      "registrant": "Blackstone Alternative Investment Funds",
-      "manager": "",
-      "cik": "1557794",
-      "shares": 73044,
-      "value": 16678137,
-      "reportDate": "2026-09-30",
-      "priorShares": 73044,
-      "change": 0,
-      "pctOut": 0.08639999999999999,
-      "action": "No Change"
-    },
-    {
       "fundName": "BBH Select Mid Cap ETF",
       "registrant": "BBH Trust",
       "manager": "",
@@ -2026,7 +1918,7 @@
       "reportDate": "2026-07-31",
       "priorShares": 83294,
       "change": -10982,
-      "pctOut": 0.0856,
+      "pctOut": 0.08549999999999999,
       "action": "Sold"
     },
     {
@@ -2039,7 +1931,7 @@
       "reportDate": "2026-07-31",
       "priorShares": 69694,
       "change": 0,
-      "pctOut": 0.0825,
+      "pctOut": 0.0824,
       "action": "No Change"
     },
     {
@@ -2069,19 +1961,6 @@
       "action": "Sold"
     },
     {
-      "fundName": "VANGUARD TOTAL WORLD STOCK INDEX FUND",
-      "registrant": "VANGUARD INTERNATIONAL EQUITY INDEX FUNDS",
-      "manager": "Vanguard Group",
-      "cik": "857489",
-      "shares": 64391,
-      "value": 16566516,
-      "reportDate": "2026-07-31",
-      "priorShares": 51081,
-      "change": 13310,
-      "pctOut": 0.0762,
-      "action": "Bought"
-    },
-    {
       "fundName": "Allspring Opportunity Fund",
       "registrant": "ALLSPRING FUNDS TRUST",
       "manager": "",
@@ -2091,7 +1970,7 @@
       "reportDate": "2026-09-30",
       "priorShares": 136683,
       "change": -72808,
-      "pctOut": 0.0756,
+      "pctOut": 0.0755,
       "action": "Sold"
     },
     {
@@ -2186,32 +2065,6 @@
       "action": "Sold"
     },
     {
-      "fundName": "VANGUARD MORNINGSTAR INSTITUTIONAL TOTAL STOCK MARKET INDEX FUND",
-      "registrant": "VANGUARD INSTITUTIONAL INDEX FUNDS",
-      "manager": "Vanguard Group",
-      "cik": "862084",
-      "shares": 49533,
-      "value": 11309870,
-      "reportDate": "2026-09-30",
-      "priorShares": 50192,
-      "change": -659,
-      "pctOut": 0.058600000000000006,
-      "action": "Sold"
-    },
-    {
-      "fundName": "VANGUARD BALANCED INDEX FUND",
-      "registrant": "VANGUARD VALLEY FORGE FUNDS",
-      "manager": "Vanguard Group",
-      "cik": "889519",
-      "shares": 48175,
-      "value": 10999798,
-      "reportDate": "2026-09-30",
-      "priorShares": 48175,
-      "change": 0,
-      "pctOut": 0.056999999999999995,
-      "action": "No Change"
-    },
-    {
       "fundName": "HARTFORD MIDCAP HLS FUND",
       "registrant": "HARTFORD SERIES FUND INC",
       "manager": "Hartford",
@@ -2221,7 +2074,7 @@
       "reportDate": "2026-09-30",
       "priorShares": 47203,
       "change": 0,
-      "pctOut": 0.055900000000000005,
+      "pctOut": 0.0558,
       "action": "No Change"
     },
     {
@@ -2277,19 +2130,6 @@
       "action": "Bought"
     },
     {
-      "fundName": "College Retirement Equities Fund - Total Global Stock Account",
-      "registrant": "College Retirement Equities Fund",
-      "manager": "",
-      "cik": "777535",
-      "shares": 43466,
-      "value": 9924592,
-      "reportDate": "2026-09-30",
-      "priorShares": 43226,
-      "change": 240,
-      "pctOut": 0.0514,
-      "action": "Bought"
-    },
-    {
       "fundName": "SA JPMorgan Mid-Cap Growth Portfolio",
       "registrant": "SUNAMERICA SERIES TRUST",
       "manager": "JPMorgan",
@@ -2338,7 +2178,7 @@
       "reportDate": "2026-09-30",
       "priorShares": 51780,
       "change": -9640,
-      "pctOut": 0.0499,
+      "pctOut": 0.0498,
       "action": "Sold"
     },
     {
@@ -2377,7 +2217,7 @@
       "reportDate": "2026-07-31",
       "priorShares": 39481,
       "change": 1056,
-      "pctOut": 0.048,
+      "pctOut": 0.0479,
       "action": "Bought"
     },
     {
@@ -2429,7 +2269,7 @@
       "reportDate": "2026-09-30",
       "priorShares": 41619,
       "change": -4635,
-      "pctOut": 0.043800000000000006,
+      "pctOut": 0.0437,
       "action": "Sold"
     },
     {
@@ -2507,7 +2347,7 @@
       "reportDate": "2026-09-30",
       "priorShares": 32500,
       "change": 0,
-      "pctOut": 0.0385,
+      "pctOut": 0.038400000000000004,
       "action": "No Change"
     },
     {
@@ -2546,7 +2386,7 @@
       "reportDate": "2026-09-30",
       "priorShares": 35024,
       "change": -4122,
-      "pctOut": 0.0366,
+      "pctOut": 0.0365,
       "action": "Sold"
     },
     {
@@ -2650,7 +2490,7 @@
       "reportDate": "2026-09-30",
       "priorShares": 26002,
       "change": -346,
-      "pctOut": 0.030400000000000003,
+      "pctOut": 0.0303,
       "action": "Sold"
     },
     {
@@ -2715,7 +2555,7 @@
       "reportDate": "2026-09-30",
       "priorShares": 24263,
       "change": -302,
-      "pctOut": 0.0284,
+      "pctOut": 0.0283,
       "action": "Sold"
     },
     {
@@ -2754,7 +2594,7 @@
       "reportDate": "2026-07-31",
       "priorShares": 23029,
       "change": 7,
-      "pctOut": 0.0273,
+      "pctOut": 0.0272,
       "action": "Bought"
     },
     {
@@ -2793,7 +2633,7 @@
       "reportDate": "2026-09-30",
       "priorShares": 22707,
       "change": -1279,
-      "pctOut": 0.0254,
+      "pctOut": 0.025300000000000003,
       "action": "Sold"
     },
     {
@@ -3005,19 +2845,6 @@
       "action": "Bought"
     },
     {
-      "fundName": "VANGUARD TAX-MANAGED BALANCED FUND",
-      "registrant": "VANGUARD TAX-MANAGED FUNDS",
-      "manager": "Vanguard Group",
-      "cik": "923202",
-      "shares": 13818,
-      "value": 3155064,
-      "reportDate": "2026-09-30",
-      "priorShares": 13818,
-      "change": 0,
-      "pctOut": 0.016300000000000002,
-      "action": "No Change"
-    },
-    {
       "fundName": "Azzad Ethical Fund",
       "registrant": "AZZAD FUNDS",
       "manager": "",
@@ -3028,19 +2855,6 @@
       "priorShares": 13683,
       "change": -136,
       "pctOut": 0.016,
-      "action": "Sold"
-    },
-    {
-      "fundName": "Strategic Advisers U.S. Total Stock Fund",
-      "registrant": "Fidelity Rutland Square Trust II",
-      "manager": "FMR (Fidelity)",
-      "cik": "1364924",
-      "shares": 13447,
-      "value": 3283354,
-      "reportDate": "2026-08-31",
-      "priorShares": 57157,
-      "change": -43710,
-      "pctOut": 0.015899999999999997,
       "action": "Sold"
     },
     {
@@ -3339,7 +3153,7 @@
       "reportDate": "2026-07-31",
       "priorShares": 6595,
       "change": 1477,
-      "pctOut": 0.009600000000000001,
+      "pctOut": 0.0095,
       "action": "Bought"
     },
     {
@@ -3522,19 +3336,6 @@
       "priorShares": 5968,
       "change": 519,
       "pctOut": 0.0077,
-      "action": "Bought"
-    },
-    {
-      "fundName": "VANGUARD RUSSELL 3000 INDEX FUND",
-      "registrant": "VANGUARD SCOTTSDALE FUNDS",
-      "manager": "Vanguard Group",
-      "cik": "1021882",
-      "shares": 6302,
-      "value": 1538759,
-      "reportDate": "2026-08-31",
-      "priorShares": 6177,
-      "change": 125,
-      "pctOut": 0.0075,
       "action": "Bought"
     },
     {
@@ -4539,19 +4340,6 @@
       "action": "No Change"
     },
     {
-      "fundName": "Total Stock Market Index Trust",
-      "registrant": "John Hancock Variable Insurance Trust",
-      "manager": "John Hancock",
-      "cik": "756913",
-      "shares": 1342,
-      "value": 306419,
-      "reportDate": "2026-09-30",
-      "priorShares": 1335,
-      "change": 7,
-      "pctOut": 0.0015999999999999999,
-      "action": "Bought"
-    },
-    {
       "fundName": "SIMT LARGE CAP INDEX FUND",
       "registrant": "SEI INSTITUTIONAL MANAGED TRUST",
       "manager": "",
@@ -4576,19 +4364,6 @@
       "change": 0,
       "pctOut": 0.0015999999999999999,
       "action": "No Change"
-    },
-    {
-      "fundName": "Goldman Sachs Absolute Return Tracker Fund",
-      "registrant": "GOLDMAN SACHS TRUST",
-      "manager": "Goldman Sachs",
-      "cik": "822977",
-      "shares": 1335,
-      "value": 325967,
-      "reportDate": "2026-08-31",
-      "priorShares": 2755,
-      "change": -1420,
-      "pctOut": 0.0015999999999999999,
-      "action": "Sold"
     },
     {
       "fundName": "TCW Transform 500 ETF",
@@ -4860,7 +4635,7 @@
       "reportDate": "2026-09-30",
       "priorShares": 803,
       "change": 0,
-      "pctOut": 0.001,
+      "pctOut": 0.0009,
       "action": "No Change"
     },
     {
@@ -5085,19 +4860,6 @@
       "action": "Bought"
     },
     {
-      "fundName": "Destinations Small-Mid Cap Equity Fund",
-      "registrant": "Brinker Capital Destinations Trust",
-      "manager": "",
-      "cik": "1688680",
-      "shares": 456,
-      "value": 111342,
-      "reportDate": "2026-08-31",
-      "priorShares": 411,
-      "change": 45,
-      "pctOut": 0.0005,
-      "action": "Bought"
-    },
-    {
       "fundName": "SA U.S. Core Market Fund",
       "registrant": "SA FUNDS INVESTMENT TRUST",
       "manager": "",
@@ -5144,10 +4906,10 @@
       "shares": 426,
       "value": 109601,
       "reportDate": "2026-07-31",
-      "priorShares": 415,
-      "change": 11,
+      "priorShares": null,
+      "change": null,
       "pctOut": 0.0005,
-      "action": "Bought"
+      "action": "New"
     },
     {
       "fundName": "THRIVENT AGGRESSIVE ALLOCATION PORTFOLIO",
@@ -5213,19 +4975,6 @@
       "change": 0,
       "pctOut": 0.00039999999999999996,
       "action": "No Change"
-    },
-    {
-      "fundName": "State Street Total Return V.I.S. Fund",
-      "registrant": "STATE STREET VARIABLE INSURANCE SERIES FUNDS INC",
-      "manager": "State Street",
-      "cik": "746687",
-      "shares": 351,
-      "value": 80144,
-      "reportDate": "2026-09-30",
-      "priorShares": 451,
-      "change": -100,
-      "pctOut": 0.00039999999999999996,
-      "action": "Sold"
     },
     {
       "fundName": "AVIP BlackRock Advantage Large Cap Growth Portfolio",
@@ -5467,12 +5216,12 @@
       "manager": "BlackRock",
       "cik": "110055",
       "shares": 208,
-      "value": 50787,
-      "reportDate": "2026-08-31",
-      "priorShares": 208,
-      "change": 0,
+      "value": 54040,
+      "reportDate": "2026-05-29",
+      "priorShares": null,
+      "change": null,
       "pctOut": 0.00019999999999999998,
-      "action": "No Change"
+      "action": "New"
     },
     {
       "fundName": "E*TRADE No Fee Large Cap Index Fund",
