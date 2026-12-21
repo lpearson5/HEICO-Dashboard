@@ -2,12 +2,12 @@
   "ticker": "HEIA",
   "cusip": "422806208",
   "sharesOutstanding": 84548178,
-  "lastUpdated": "2026-12-20T16:02:25.523Z",
+  "lastUpdated": "2026-12-21T20:10:32.162Z",
   "summary": {
     "funds": 352,
-    "totalShares": 27743503,
-    "pctOut": 32.8138,
-    "newFunds": 16,
+    "totalShares": 27741789,
+    "pctOut": 32.811800000000005,
+    "newFunds": 15,
     "sellouts": 31,
     "linkedManagers": 24,
     "linkedShares": 23427309
@@ -206,19 +206,6 @@
       "priorShares": null,
       "change": null,
       "pctOut": 0.00009999999999999999,
-      "action": "New"
-    },
-    {
-      "fundName": "BNY Mellon US Large Cap Equity Growth ETF",
-      "registrant": "BNY Mellon ETF Trust",
-      "manager": "",
-      "cik": "1493580",
-      "shares": 18,
-      "value": 4631,
-      "reportDate": "2026-07-31",
-      "priorShares": null,
-      "change": null,
-      "pctOut": 0,
       "action": "New"
     }
   ],
@@ -2684,13 +2671,13 @@
       "registrant": "Manning & Napier Fund, Inc.",
       "manager": "",
       "cik": "751173",
-      "shares": 24751,
-      "value": 6367937,
-      "reportDate": "2026-07-31",
-      "priorShares": 20438,
-      "change": 4313,
-      "pctOut": 0.029300000000000003,
-      "action": "Bought"
+      "shares": 24607,
+      "value": 5874183,
+      "reportDate": "2026-10-30",
+      "priorShares": 24751,
+      "change": -144,
+      "pctOut": 0.0291,
+      "action": "Sold"
     },
     {
       "fundName": "iShares MSCI USA Quality GARP ETF",
@@ -2957,13 +2944,13 @@
       "registrant": "Manning & Napier Fund, Inc.",
       "manager": "",
       "cik": "751173",
-      "shares": 15361,
-      "value": 3952078,
-      "reportDate": "2026-07-31",
-      "priorShares": 12942,
-      "change": 2419,
-      "pctOut": 0.0182,
-      "action": "Bought"
+      "shares": 14834,
+      "value": 3541172,
+      "reportDate": "2026-10-30",
+      "priorShares": 15361,
+      "change": -527,
+      "pctOut": 0.017499999999999998,
+      "action": "Sold"
     },
     {
       "fundName": "BlackRock Sustainable Aware Advantage Large Cap Core Fund",
@@ -3361,12 +3348,12 @@
       "manager": "",
       "cik": "751173",
       "shares": 7922,
-      "value": 2038172,
-      "reportDate": "2026-07-31",
-      "priorShares": 6683,
-      "change": 1239,
+      "value": 1891140,
+      "reportDate": "2026-10-30",
+      "priorShares": 7922,
+      "change": 0,
       "pctOut": 0.009399999999999999,
-      "action": "Bought"
+      "action": "No Change"
     },
     {
       "fundName": "Empower T. Rowe Price Mid Cap Growth Fund",
@@ -3538,30 +3525,17 @@
       "action": "Bought"
     },
     {
-      "fundName": "BNY Mellon US Large Cap Core Equity ETF",
-      "registrant": "BNY Mellon ETF Trust",
-      "manager": "",
-      "cik": "1493580",
-      "shares": 6293,
-      "value": 1619063,
-      "reportDate": "2026-07-31",
-      "priorShares": 6287,
-      "change": 6,
-      "pctOut": 0.0073999999999999995,
-      "action": "Bought"
-    },
-    {
       "fundName": "Equity Series",
       "registrant": "Manning & Napier Fund, Inc.",
       "manager": "",
       "cik": "751173",
       "shares": 6161,
-      "value": 1585102,
-      "reportDate": "2026-07-31",
-      "priorShares": 5275,
-      "change": 886,
+      "value": 1470754,
+      "reportDate": "2026-10-30",
+      "priorShares": 6161,
+      "change": 0,
       "pctOut": 0.0073,
-      "action": "Bought"
+      "action": "No Change"
     },
     {
       "fundName": "EQ/Large Cap Growth Index Portfolio",
@@ -3694,6 +3668,19 @@
       "action": "Sold"
     },
     {
+      "fundName": "BNY Mellon US Large Cap Core Equity ETF",
+      "registrant": "BNY Mellon ETF Trust",
+      "manager": "",
+      "cik": "1493580",
+      "shares": 5220,
+      "value": 1246118,
+      "reportDate": "2026-10-30",
+      "priorShares": 6293,
+      "change": -1073,
+      "pctOut": 0.006200000000000001,
+      "action": "Sold"
+    },
+    {
       "fundName": "PRAXIS VALUE INDEX FUND",
       "registrant": "Praxis Mutual Funds",
       "manager": "",
@@ -3816,12 +3803,12 @@
       "manager": "",
       "cik": "751173",
       "shares": 4146,
-      "value": 1066683,
-      "reportDate": "2026-07-31",
-      "priorShares": 3374,
-      "change": 772,
+      "value": 989733,
+      "reportDate": "2026-10-30",
+      "priorShares": 4146,
+      "change": 0,
       "pctOut": 0.0049,
-      "action": "Bought"
+      "action": "No Change"
     },
     {
       "fundName": "Large Company Growth Portfolio",
@@ -4621,10 +4608,10 @@
       "registrant": "Harbor ETF Trust",
       "manager": "",
       "cik": "1860434",
-      "shares": 1297,
-      "value": 333692,
-      "reportDate": "2026-07-31",
-      "priorShares": 1295,
+      "shares": 1299,
+      "value": 310097,
+      "reportDate": "2026-10-31",
+      "priorShares": 1297,
       "change": 2,
       "pctOut": 0.0015,
       "action": "Bought"
@@ -5761,6 +5748,19 @@
       "action": "No Change"
     },
     {
+      "fundName": "BNY Mellon US Large Cap Equity Growth ETF",
+      "registrant": "BNY Mellon ETF Trust",
+      "manager": "",
+      "cik": "1493580",
+      "shares": 46,
+      "value": 10981,
+      "reportDate": "2026-10-30",
+      "priorShares": 18,
+      "change": 28,
+      "pctOut": 0.00009999999999999999,
+      "action": "Bought"
+    },
+    {
       "fundName": "Fidelity Enhanced Mid Cap Growth ETF",
       "registrant": "Fidelity Covington Trust",
       "manager": "FMR (Fidelity)",
@@ -5824,19 +5824,6 @@
       "change": 0,
       "pctOut": 0,
       "action": "No Change"
-    },
-    {
-      "fundName": "BNY Mellon US Large Cap Equity Growth ETF",
-      "registrant": "BNY Mellon ETF Trust",
-      "manager": "",
-      "cik": "1493580",
-      "shares": 18,
-      "value": 4631,
-      "reportDate": "2026-07-31",
-      "priorShares": null,
-      "change": null,
-      "pctOut": 0,
-      "action": "New"
     },
     {
       "fundName": "Permanence Portfolio",

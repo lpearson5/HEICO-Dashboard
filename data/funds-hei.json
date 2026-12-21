@@ -2,15 +2,15 @@
   "ticker": "HEI",
   "cusip": "422806109",
   "sharesOutstanding": 55309782,
-  "lastUpdated": "2026-12-20T16:02:25.523Z",
+  "lastUpdated": "2026-12-21T20:10:32.162Z",
   "summary": {
     "funds": 442,
-    "totalShares": 19724361,
-    "pctOut": 35.6616,
+    "totalShares": 19722961,
+    "pctOut": 35.6591,
     "newFunds": 22,
     "sellouts": 47,
     "linkedManagers": 25,
-    "linkedShares": 16906211
+    "linkedShares": 16900125
   },
   "newHolders": [
     {
@@ -274,6 +274,19 @@
       "action": "New"
     },
     {
+      "fundName": "Harbor AlphaEdge Mid Cap Growth ETF",
+      "registrant": "Harbor ETF Trust",
+      "manager": "",
+      "cik": "1860434",
+      "shares": 32,
+      "value": 10284,
+      "reportDate": "2026-10-31",
+      "priorShares": null,
+      "change": null,
+      "pctOut": 0.00009999999999999999,
+      "action": "New"
+    },
+    {
       "fundName": "Cambria Global EW 2 ETF",
       "registrant": "EA Series Trust",
       "manager": "",
@@ -281,19 +294,6 @@
       "shares": 24,
       "value": 7948,
       "reportDate": "2026-08-31",
-      "priorShares": null,
-      "change": null,
-      "pctOut": 0,
-      "action": "New"
-    },
-    {
-      "fundName": "BNY Mellon US Large Cap Equity Growth ETF",
-      "registrant": "BNY Mellon ETF Trust",
-      "manager": "",
-      "cik": "1493580",
-      "shares": 12,
-      "value": 4276,
-      "reportDate": "2026-07-31",
       "priorShares": null,
       "change": null,
       "pctOut": 0,
@@ -1527,7 +1527,7 @@
     {
       "manager": "First Trust",
       "fundCount": 8,
-      "shares": 146603,
+      "shares": 140517,
       "funds": [
         {
           "fundName": "First Trust Indxx Aerospace &amp; Defense ETF",
@@ -1539,7 +1539,7 @@
         },
         {
           "fundName": "First Trust Long/Short Equity ETF",
-          "shares": 17680
+          "shares": 11594
         },
         {
           "fundName": "First Trust Industrials/Producer Durables AlphaDEX Fund",
@@ -3470,19 +3470,6 @@
       "action": "Sold"
     },
     {
-      "fundName": "First Trust Long/Short Equity ETF",
-      "registrant": "First Trust Exchange-Traded Fund III",
-      "manager": "First Trust",
-      "cik": "1424212",
-      "shares": 17680,
-      "value": 6300445,
-      "reportDate": "2026-07-31",
-      "priorShares": -5251,
-      "change": 22931,
-      "pctOut": 0.032,
-      "action": "Bought"
-    },
-    {
       "fundName": "Franklin U.S. Mid Cap Multifactor Index ETF",
       "registrant": "Franklin Templeton ETF Trust",
       "manager": "Franklin Resources",
@@ -3782,6 +3769,19 @@
       "action": "Sold"
     },
     {
+      "fundName": "Harbor PanAgora Dynamic Large Cap Core ETF",
+      "registrant": "Harbor ETF Trust",
+      "manager": "",
+      "cik": "1860434",
+      "shares": 13469,
+      "value": 4328398,
+      "reportDate": "2026-10-31",
+      "priorShares": 12192,
+      "change": 1277,
+      "pctOut": 0.024399999999999998,
+      "action": "Bought"
+    },
+    {
       "fundName": "Schwab Fundamental U.S. Small Company Index Fund",
       "registrant": "SCHWAB CAPITAL TRUST",
       "manager": "Charles Schwab",
@@ -3847,19 +3847,6 @@
       "action": "New"
     },
     {
-      "fundName": "Harbor PanAgora Dynamic Large Cap Core ETF",
-      "registrant": "Harbor ETF Trust",
-      "manager": "",
-      "cik": "1860434",
-      "shares": 12192,
-      "value": 4344741,
-      "reportDate": "2026-07-31",
-      "priorShares": 18503,
-      "change": -6311,
-      "pctOut": 0.022000000000000002,
-      "action": "Sold"
-    },
-    {
       "fundName": "Mid-Cap Growth Portfolio",
       "registrant": "PACIFIC SELECT FUND",
       "manager": "",
@@ -3884,6 +3871,19 @@
       "change": 324,
       "pctOut": 0.0211,
       "action": "Bought"
+    },
+    {
+      "fundName": "First Trust Long/Short Equity ETF",
+      "registrant": "First Trust Exchange-Traded Fund III",
+      "manager": "First Trust",
+      "cik": "1424212",
+      "shares": 11594,
+      "value": 3725848,
+      "reportDate": "2026-10-31",
+      "priorShares": 17680,
+      "change": -6086,
+      "pctOut": 0.021,
+      "action": "Sold"
     },
     {
       "fundName": "Fidelity ZERO Large Cap Index Fund",
@@ -4445,6 +4445,19 @@
       "action": "No Change"
     },
     {
+      "fundName": "BNY Mellon US Large Cap Core Equity ETF",
+      "registrant": "BNY Mellon ETF Trust",
+      "manager": "",
+      "cik": "1493580",
+      "shares": 6791,
+      "value": 2182356,
+      "reportDate": "2026-10-30",
+      "priorShares": 3402,
+      "change": 3389,
+      "pctOut": 0.0123,
+      "action": "Bought"
+    },
+    {
       "fundName": "Optimum Large Cap Growth Fund",
       "registrant": "Optimum Fund Trust",
       "manager": "",
@@ -4944,12 +4957,12 @@
       "manager": "",
       "cik": "926243",
       "shares": 3815,
-      "value": 1359513,
-      "reportDate": "2026-07-31",
-      "priorShares": 4955,
-      "change": -1140,
+      "value": 1225988,
+      "reportDate": "2026-10-31",
+      "priorShares": 3815,
+      "change": 0,
       "pctOut": 0.0069,
-      "action": "Sold"
+      "action": "No Change"
     },
     {
       "fundName": "Venerable US Large Cap Core Equity Fund",
@@ -5013,19 +5026,6 @@
       "reportDate": "2026-08-31",
       "priorShares": 1084,
       "change": 2323,
-      "pctOut": 0.006200000000000001,
-      "action": "Bought"
-    },
-    {
-      "fundName": "BNY Mellon US Large Cap Core Equity ETF",
-      "registrant": "BNY Mellon ETF Trust",
-      "manager": "",
-      "cik": "1493580",
-      "shares": 3402,
-      "value": 1212337,
-      "reportDate": "2026-07-31",
-      "priorShares": 3398,
-      "change": 4,
       "pctOut": 0.006200000000000001,
       "action": "Bought"
     },
@@ -7409,6 +7409,19 @@
       "action": "No Change"
     },
     {
+      "fundName": "Harbor AlphaEdge Mid Cap Growth ETF",
+      "registrant": "Harbor ETF Trust",
+      "manager": "",
+      "cik": "1860434",
+      "shares": 32,
+      "value": 10284,
+      "reportDate": "2026-10-31",
+      "priorShares": null,
+      "change": null,
+      "pctOut": 0.00009999999999999999,
+      "action": "New"
+    },
+    {
       "fundName": "Cambria Global EW 2 ETF",
       "registrant": "EA Series Trust",
       "manager": "",
@@ -7472,19 +7485,6 @@
       "change": -1599,
       "pctOut": 0,
       "action": "Sold"
-    },
-    {
-      "fundName": "BNY Mellon US Large Cap Equity Growth ETF",
-      "registrant": "BNY Mellon ETF Trust",
-      "manager": "",
-      "cik": "1493580",
-      "shares": 12,
-      "value": 4276,
-      "reportDate": "2026-07-31",
-      "priorShares": null,
-      "change": null,
-      "pctOut": 0,
-      "action": "New"
     },
     {
       "fundName": "State Street(R) SPDR(R) Russell 1000 Momentum Focus ETF",
