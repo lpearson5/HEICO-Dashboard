@@ -376,6 +376,74 @@ async function findCurrentFiling(cik, period, cache) {
   return null;
 }
 
+// 13F-NT ("notice") filers report no holdings themselves: another manager files
+// them in its own 13F-HR (e.g. Jupiter Topco -> Janus Henderson Group Ltd.,
+// Caisse des Depots -> LBP AM SA, Q3-2026). Without this the notice filer shows
+// as "Not Filed Yet" forever and the reporting manager as a phantom "New Position".
+// Returns { accession, fileDate, otherManagers: [cik,...] } or null. Cached once found.
+async function findNoticeFiling(cik, period, cache) {
+  if (!cache._notice) cache._notice = {};
+  const key = `${cik}|${period}`;
+  if (cache._notice[key]) return cache._notice[key];
+  const sub = await getRetry(
+    `https://data.sec.gov/submissions/CIK${String(cik).padStart(10, "0")}.json`,
+    { json: true }
+  );
+  const f = sub?.filings?.recent;
+  if (!f) return null;
+  for (let i = 0; i < f.form.length; i++) {   // newest first
+    if (!f.form[i].startsWith("13F-NT") || f.reportDate[i] !== period) continue;
+    const noD = f.accessionNumber[i].replace(/-/g, "");
+    const xml = await getRetry(`https://www.sec.gov/Archives/edgar/data/${cik}/${noD}/primary_doc.xml`);
+    if (!xml) return null;   // retry next run
+    const otherManagers = [...xml.matchAll(/<(?:\w+:)?otherManager(?:\s[^>]*)?>([\s\S]*?)<\/(?:\w+:)?otherManager>/gi)]
+      .map(m => (m[1].match(/<(?:\w+:)?cik>\s*0*(\d+)\s*</i) || [])[1])
+      .filter(Boolean);
+    const found = { accession: f.accessionNumber[i], fileDate: f.filingDate[i], otherManagers };
+    cache._notice[key] = found;
+    return found;
+  }
+  return null;
+}
+
+// Pick which reporting manager carries a notice filer's position: the listed
+// manager with the largest current position in this class, or null if none of
+// them reports one. `hasPos(cik)` returns that manager's current shares (or null).
+function noticeSuccessor(notice, hasPos) {
+  let best = null, bestSh = 0;
+  for (const m of notice?.otherManagers ?? []) {
+    const sh = hasPos(m);
+    if (sh != null && sh > bestSh) { best = m; bestSh = sh; }
+  }
+  return best;
+}
+
+// 13F <value> is supposed to be whole dollars (since Jan 2023), but many filers
+// still report thousands — T. Rowe Price Associates' 3.67M HEI shares came in at
+// $1.1M instead of ~$1.1B (Q3-2026). Normalize against the median implied price
+// of all filers of this security in this period: a value implying a price ~1000x
+// too low is scaled up. Mutates the given {shares, value} objects (pass copies).
+function fixValueUnits(positions) {
+  const prices = positions
+    .filter(p => p && p.shares > 0 && p.value > 0)
+    .map(p => p.value / p.shares)
+    .sort((a, b) => a - b);
+  if (prices.length < 5) return 0;
+  const ref = prices[Math.floor(prices.length / 2)];
+  let fixed = 0;
+  for (const p of positions) {
+    if (!p || !(p.shares > 0) || !(p.value > 0)) continue;
+    const implied = p.value / p.shares;
+    const scaled  = implied * 1000;
+    if (implied < ref / 20 && scaled > ref / 4 && scaled < ref * 4) {
+      p.value *= 1000;
+      p.valueScaled = true;   // reported in $ thousands, normalized to dollars
+      fixed++;
+    }
+  }
+  return fixed;
+}
+
 // Name of the information-table XML inside a 13F filing (not the cover page).
 async function infoTableDoc(cik, accession) {
   const noD = accession.replace(/-/g, "");
@@ -493,9 +561,14 @@ async function main() {
   // (2026-11-13: Norges Bank's Q3 filing was minutes old → false 1.38M "exit" alert.)
   console.log(`\nChecking filing status of ${priorOnly.length} prior-only filers…`);
   const confidentialSet = new Set();
+  const noticeByCik = new Map();   // cik -> 13F-NT record (holdings reported by another manager)
   let pc = 0;
   for (const cik of priorOnly) {
     const cf = await findCurrentFiling(cik, current, cache);
+    if (!cf) {
+      const nt = await findNoticeFiling(cik, current, cache);
+      if (nt) noticeByCik.set(cik, nt);
+    }
     if (cf) {
       const doc = cache[cf.accession]?.ok ? "(cached)" : await infoTableDoc(cik, cf.accession);
       if (doc) {
@@ -525,10 +598,51 @@ async function main() {
       // A filing that lists the CUSIP with 0 shares is not a holder (Vickers omits
       // these too) — skip so they don't surface as phantom "New Position" rows.
       if (!pos || !(pos.shares > 0)) continue;
-      if (h.period === current) curByCik.set(h.cik, pos);
-      else if (h.period === prior) priByCik.set(h.cik, pos);
+      // Copies: value normalization below must not touch the scan-cache records.
+      if (h.period === current) curByCik.set(h.cik, { ...pos });
+      else if (h.period === prior) priByCik.set(h.cik, { ...pos });
     }
+    const scaled = fixValueUnits([...curByCik.values()]);
+    if (scaled) console.log(`  ${ticker}: normalized ${scaled} value(s) reported in $ thousands`);
+
+    // 13F-NT filers: fold last quarter's position into the manager now reporting it,
+    // so the pair reads as one continuing holder (Bought/Sold) instead of a
+    // "Not Filed Yet" plus a phantom "New Position".
+    const mergedInto = new Map();   // successor cik -> [{ name, cik, priorShares }]
+    const noticeVia  = new Map();   // notice cik with no successor holding -> reporting manager names
+    for (const [ncik, nt] of noticeByCik) {
+      const pri = priByCik.get(ncik);
+      if (!pri || curByCik.has(ncik)) continue;
+      const succ = noticeSuccessor(nt, m => curByCik.get(m)?.shares ?? null);
+      if (succ) {
+        const sp = priByCik.get(succ);
+        priByCik.set(succ, { ...(sp ?? {}), shares: (sp?.shares ?? 0) + pri.shares });
+        priByCik.delete(ncik);
+        if (!mergedInto.has(succ)) mergedInto.set(succ, []);
+        mergedInto.get(succ).push({ name: nameByCik.get(ncik) ?? "Unknown", cik: ncik, priorShares: pri.shares });
+        console.log(`  ${ticker}: 13F-NT ${nameByCik.get(ncik)} -> reported by ${nameByCik.get(succ)} (prior ${pri.shares.toLocaleString()})`);
+      } else {
+        // No reporting manager lists HEICO. If they have all filed this quarter,
+        // the position is gone (Sell Out); otherwise it is still pending.
+        let allFiled = nt.otherManagers.length > 0;
+        for (const m of nt.otherManagers) {
+          if (filedSet.has(m)) continue;
+          if (!(await findCurrentFiling(m, current, cache))) { allFiled = false; break; }
+        }
+        noticeVia.set(ncik, { names: nt.otherManagers.map(m => nameByCik.get(m) ?? `CIK ${m}`), exited: allFiled });
+      }
+    }
+
     const holdings = buildHoldings(ticker, curByCik, priByCik, nameByCik, filedSet, confidentialSet);
+    for (const h of holdings) {
+      if (mergedInto.has(h.filerCik)) h.mergedFrom = mergedInto.get(h.filerCik);
+      if (noticeVia.has(h.filerCik)) {
+        const nv = noticeVia.get(h.filerCik);
+        h.noticeReportedBy = nv.names;
+        if (nv.exited && h.action === "Not Filed Yet") h.action = "Sell Out";
+      }
+      if (curByCik.get(h.filerCik)?.valueScaled) h.valueScaled = true;
+    }
     annotateNewThisWeek(holdings, curFileDateByCik, today);
     const withPos  = holdings.filter(x => x.currentShares != null).length;
     const newCount = holdings.filter(x => x.newThisWeek).length;
@@ -656,7 +770,30 @@ async function buildMonthly(allHits, counts, cache, today) {
       const pos = cache[h.accession]?.positions?.[ticker];
       if (!pos) continue;
       if (!byCik.has(h.cik)) byCik.set(h.cik, {});
-      byCik.get(h.cik)[h.period] = pos;
+      byCik.get(h.cik)[h.period] = { ...pos };   // copy: normalized below, cache untouched
+    }
+    // Normalize values reported in $ thousands (see fixValueUnits), per quarter.
+    for (const q of quarters) fixValueUnits([...byCik.values()].map(b => b[q]).filter(Boolean));
+
+    // 13F-NT filers (holdings reported by another manager this quarter): fold
+    // their history into that manager's row instead of showing a false Sellout.
+    const mergedInto = new Map();
+    for (const [cik, byP] of [...byCik]) {
+      if (byP[quarters[0]] || !byP[quarters[1]]) continue;   // only "held last quarter, nothing now"
+      const key = `${cik}|${quarters[0]}`;
+      if (cache._filed?.[key] && typeof cache._filed[key] === "object") continue;   // filed a 13F-HR: real exit
+      const nt = cache._notice?.[key] ?? await findNoticeFiling(cik, quarters[0], cache);
+      if (!nt) continue;
+      const succ = noticeSuccessor(nt, m => byCik.get(m)?.[quarters[0]]?.shares ?? null);
+      if (!succ) continue;
+      const sb = byCik.get(succ);
+      for (const q of quarters.slice(1)) {
+        if (!byP[q]) continue;
+        sb[q] = { ...(sb[q] ?? {}), shares: (sb[q]?.shares ?? 0) + byP[q].shares };
+      }
+      byCik.delete(cik);
+      if (!mergedInto.has(succ)) mergedInto.set(succ, []);
+      mergedInto.get(succ).push({ name: nameByCik.get(cik) ?? "Unknown", cik, priorShares: byP[quarters[1]].shares });
     }
     // Filers whose current-quarter 13F was confidential (holdings omitted): no
     // current position is known, but they did NOT sell out.
@@ -682,6 +819,8 @@ async function buildMonthly(allHits, counts, cache, today) {
         voteSole: curPos?.voteSole ?? null,
         voteShared: curPos?.voteShared ?? null,
         voteNone: curPos?.voteNone ?? null,
+        ...(mergedInto.has(cik) ? { mergedFrom: mergedInto.get(cik) } : {}),
+        ...(curPos?.valueScaled ? { valueScaled: true } : {}),
       });
     }
     records.sort((a, b) => (b.shares[0] ?? -1) - (a.shares[0] ?? -1));
@@ -1064,9 +1203,12 @@ async function buildPeerReports(today) {
     const top13F = [];
     const posByCik = new Map();
     for (const h of targets13) {
-      const pos = await fetchParse(h, peer.cusip, false);
-      if (pos) { top13F.push({ filer: h.name, shares: pos.shares, value: pos.value }); posByCik.set(h.cik, pos); }
+      const raw = await fetchParse(h, peer.cusip, false);
+      const pos = raw ? { ...raw } : null;   // copy: normalized below, peer-cache untouched
+      if (pos) { top13F.push({ filer: h.name, pos }); posByCik.set(h.cik, pos); }
     }
+    fixValueUnits([...posByCik.values()]);   // $-thousands reporters (see fixValueUnits)
+    for (const r of top13F) { r.shares = r.pos.shares; r.value = r.pos.value; delete r.pos; }
     top13F.sort((a, b) => b.value - a.value);
 
     // Full holder list for the peer-overlap analysis. Fetched filers count only if a

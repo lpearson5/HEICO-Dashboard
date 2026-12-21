@@ -62,6 +62,33 @@ function structural() {
     // 6. staleness
     const age = (Date.now() - Date.parse(d.lastUpdated)) / 86_400_000;
     if (age > 2.5) add("WARN", "stale", `${t}.json is ${age.toFixed(1)} days old`);
+
+    // 6b. value units: a holder whose value implies a share price far from the
+    // median of all holders is mis-scaled (e.g. T. Rowe Price Q3-2026 reported in
+    // $ thousands → $1.1M for 3.67M shares). The pipeline normalizes the 1000x
+    // case, so anything left here is a new pattern worth a look.
+    const px = held.filter((h) => h.currentShares > 0 && h.currentValue > 0).map((h) => h.currentValue / h.currentShares).sort((a, b) => a - b);
+    if (px.length >= 5) {
+      const ref = px[Math.floor(px.length / 2)];
+      const off = held.filter((h) => h.currentShares >= 1_000 && h.currentValue > 0 && (h.currentValue / h.currentShares < ref / 5 || h.currentValue / h.currentShares > ref * 5));
+      for (const h of off.slice(0, 10)) add("WARN", "value-units", `${t}: ${h.filerName} value $${h.currentValue.toLocaleString()} for ${h.currentShares.toLocaleString()} sh implies $${(h.currentValue / h.currentShares).toFixed(2)}/sh vs median $${ref.toFixed(2)}`);
+      if (off.length > 10) add("WARN", "value-units", `${t}: +${off.length - 10} more holders with implausible value/share`);
+    }
+
+    // 6c. 13F-NT filers left as "Not Filed Yet": their holdings are reported by
+    // another manager, so this status is wrong (pipeline should have merged them).
+    for (const h of d.holdings.filter((x) => x.action === "Not Filed Yet" && x.noticeReportedBy?.length))
+      add("INFO", "notice-pending", `${t}: ${h.filerName} filed a 13F-NT (reported by ${h.noticeReportedBy.join(", ")}), but none of those managers lists HEICO yet`);
+
+    // 6d. Late filers: still "Not Filed Yet" more than 7 days past the 13F
+    // deadline (45 days after quarter end). Informational — real late filers exist.
+    if (d.currentPeriod) {
+      const deadline = Date.parse(d.currentPeriod) + 45 * 86_400_000;
+      const late = (Date.now() - deadline) / 86_400_000;
+      const nf = d.holdings.filter((h) => h.action === "Not Filed Yet");
+      if (late > 7 && nf.length)
+        add("INFO", "late-filers", `${t}: ${nf.length} holder(s) still unfiled ${Math.floor(late)} days past the ${d.currentPeriod} 13F deadline: ${nf.map((h) => h.filerName).join("; ")}`);
+    }
   }
 
   // 7. institutional ownership % sanity (monthly summary)

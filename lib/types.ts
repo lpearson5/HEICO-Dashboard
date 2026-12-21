@@ -7,11 +7,16 @@ export interface Holding {
   priorShares: number | null;
   change: number | null;
   pctChange: number | null;
-  currentValue: number | null; // USD thousands
+  currentValue: number | null; // USD (normalized: $-thousands reporters are scaled up)
   action: Action;
   fileDate: string;
   firstSeen?: string | null;   // date this holder first appeared (week-over-week tracking)
   newThisWeek?: boolean;       // new to the list or changed within the last 7 days
+  // 13F-NT filers whose prior-quarter position is now reported by this manager
+  // (folded into priorShares so the pair reads as one continuing holder).
+  mergedFrom?: { name: string; cik: string; priorShares: number }[];
+  noticeReportedBy?: string[]; // this filer filed a 13F-NT; holdings reported by these managers
+  valueScaled?: boolean;       // filer reported value in $ thousands; scaled to dollars
 }
 
 export interface TickerData {
@@ -31,8 +36,10 @@ export interface MonthlyHolding {
   filerCik: string;
   shares: (number | null)[];   // [current, -1q, -2q, -3q]
   netChg: number | null;       // current minus prior quarter
-  currentValue: number | null; // USD thousands
+  currentValue: number | null; // USD (normalized: $-thousands reporters are scaled up)
   pctOut: number | null;       // % of shares outstanding
+  mergedFrom?: { name: string; cik: string; priorShares: number }[]; // 13F-NT filers folded in
+  valueScaled?: boolean;       // filer reported value in $ thousands; scaled to dollars
   action: MonthlyAction;
   discretion?: string | null;  // investment discretion: SOLE / DFND / OTR
   voteSole?: number | null;    // voting authority — sole

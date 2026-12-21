@@ -549,6 +549,19 @@ export default function Dashboard({
                             {lm.dir === "up" ? "▲" : "▼"} 1M+
                           </span>
                         )}
+                        {h.mergedFrom?.length ? (
+                          <div
+                            className="text-[11px] font-normal text-gray-500 truncate"
+                            title={h.mergedFrom.map((m) => `${m.name} filed a 13F-NT; its ${m.priorShares.toLocaleString()} prior-quarter shares are now reported by ${h.filerName}`).join("\n")}
+                          >
+                            incl. {h.mergedFrom.map((m) => m.name).join(", ")} (13F-NT)
+                          </div>
+                        ) : null}
+                        {h.noticeReportedBy?.length ? (
+                          <div className="text-[11px] font-normal text-gray-500 truncate" title="Filed a 13F-NT: holdings are reported in these managers' 13Fs">
+                            13F-NT · reported by {h.noticeReportedBy.join(", ")}
+                          </div>
+                        ) : null}
                       </td>
                       <td className="px-4 py-3 text-center">
                         {hasFiled(h) ? (
@@ -579,7 +592,9 @@ export default function Dashboard({
                           (h.pctChange > 0 ? "+" : "") + fmt(h.pctChange, 1) + "%"}
                       </td>
                       <td className="px-4 py-3 text-right tabular-nums text-gray-600">
-                        {fmtValue(h.currentValue)}
+                        <span title={h.valueScaled ? "Filer reported value in $ thousands; shown converted to dollars" : undefined}>
+                          {fmtValue(h.currentValue)}
+                        </span>
                       </td>
                       <td className="px-4 py-3 text-center">
                         <span className={`inline-block px-2.5 py-0.5 text-xs font-semibold rounded-full border ${ACTION_COLORS[h.action]}`}>

@@ -8,14 +8,14 @@
     "2025-12-31"
   ],
   "sharesOutstanding": 55309782,
-  "lastUpdated": "2026-12-21T20:10:32.162Z",
+  "lastUpdated": "2026-12-21T21:33:39.827Z",
   "summary": {
     "institutions": 777,
     "totalShares": 43463654,
     "pctOut": 78.58000000000001,
-    "newHolders": 76,
-    "sellouts": 83,
-    "bought": 275,
+    "newHolders": 74,
+    "sellouts": 81,
+    "bought": 277,
     "sold": 277,
     "held": 149
   },
@@ -30,13 +30,14 @@
         337064
       ],
       "netChg": 467824,
-      "currentValue": 1112522,
+      "currentValue": 1112522000,
       "pctOut": 6.63,
       "action": "Bought",
       "discretion": "SOLE",
       "voteSole": 3609694,
       "voteShared": 0,
-      "voteNone": 59815
+      "voteNone": 59815,
+      "valueScaled": true
     },
     {
       "filerName": "BlackRock, Inc.  (BLK)",
@@ -356,13 +357,14 @@
         null
       ],
       "netChg": 13928,
-      "currentValue": 4223,
+      "currentValue": 4223000,
       "pctOut": 0.03,
       "action": "New",
       "discretion": "SOLE",
       "voteSole": 13928,
       "voteShared": 0,
-      "voteNone": 0
+      "voteNone": 0,
+      "valueScaled": true
     },
     {
       "filerName": "Graham Capital Management, L.P.",
@@ -435,42 +437,6 @@
       "voteSole": 0,
       "voteShared": 8457,
       "voteNone": 0
-    },
-    {
-      "filerName": "LBP AM SA",
-      "filerCik": "1970075",
-      "shares": [
-        4429,
-        null,
-        null,
-        null
-      ],
-      "netChg": 4429,
-      "currentValue": 1342784,
-      "pctOut": 0.01,
-      "action": "New",
-      "discretion": "DFND",
-      "voteSole": 4429,
-      "voteShared": 0,
-      "voteNone": 0
-    },
-    {
-      "filerName": "Janus Henderson Group Ltd.",
-      "filerCik": "1274173",
-      "shares": [
-        4398,
-        null,
-        3911,
-        4337
-      ],
-      "netChg": 4398,
-      "currentValue": 1333030,
-      "pctOut": 0.01,
-      "action": "New",
-      "discretion": "DFND",
-      "voteSole": 0,
-      "voteShared": 3038,
-      "voteNone": 1360
     },
     {
       "filerName": "Andra AP-fonden",
@@ -698,13 +664,14 @@
         null
       ],
       "netChg": 1326,
-      "currentValue": 402,
+      "currentValue": 402000,
       "pctOut": 0,
       "action": "New",
       "discretion": "SOLE",
       "voteSole": 0,
       "voteShared": 0,
-      "voteNone": 1326
+      "voteNone": 1326,
+      "valueScaled": true
     },
     {
       "filerName": "AXS Investments LLC",
@@ -1256,13 +1223,14 @@
         680
       ],
       "netChg": 32,
-      "currentValue": 10,
+      "currentValue": 10000,
       "pctOut": 0,
       "action": "New",
       "discretion": "SOLE",
       "voteSole": 32,
       "voteShared": 0,
-      "voteNone": 0
+      "voteNone": 0,
+      "valueScaled": true
     },
     {
       "filerName": "Ascentis Independent Advisors",
@@ -1816,42 +1784,6 @@
         null
       ],
       "netChg": -4376,
-      "currentValue": null,
-      "pctOut": null,
-      "action": "Sellout",
-      "discretion": null,
-      "voteSole": null,
-      "voteShared": null,
-      "voteNone": null
-    },
-    {
-      "filerName": "Jupiter Topco LLC",
-      "filerCik": "2146052",
-      "shares": [
-        null,
-        4180,
-        null,
-        null
-      ],
-      "netChg": -4180,
-      "currentValue": null,
-      "pctOut": null,
-      "action": "Sellout",
-      "discretion": null,
-      "voteSole": null,
-      "voteShared": null,
-      "voteNone": null
-    },
-    {
-      "filerName": "CAISSE DES DEPOTS ET CONSIGNATIONS",
-      "filerCik": "1056947",
-      "shares": [
-        null,
-        4085,
-        2628,
-        null
-      ],
-      "netChg": -4085,
       "currentValue": null,
       "pctOut": null,
       "action": "Sellout",
@@ -3078,13 +3010,14 @@
         337064
       ],
       "netChg": 467824,
-      "currentValue": 1112522,
+      "currentValue": 1112522000,
       "pctOut": 6.63,
       "action": "Bought",
       "discretion": "SOLE",
       "voteSole": 3609694,
       "voteShared": 0,
-      "voteNone": 59815
+      "voteNone": 59815,
+      "valueScaled": true
     },
     {
       "filerName": "BlackRock, Inc.  (BLK)",
@@ -3312,13 +3245,14 @@
         null
       ],
       "netChg": 177526,
-      "currentValue": 192505,
+      "currentValue": 192505000,
       "pctOut": 1.15,
       "action": "Bought",
       "discretion": "SOLE",
       "voteSole": 632484,
       "voteShared": 0,
-      "voteNone": 2467
+      "voteNone": 2467,
+      "valueScaled": true
     },
     {
       "filerName": "CITADEL ADVISORS LLC",
@@ -3834,13 +3768,14 @@
         null
       ],
       "netChg": 26630,
-      "currentValue": 47429,
+      "currentValue": 47429000,
       "pctOut": 0.27999999999999997,
       "action": "Bought",
       "discretion": "DFND",
       "voteSole": 156439,
       "voteShared": 0,
-      "voteNone": 0
+      "voteNone": 0,
+      "valueScaled": true
     },
     {
       "filerName": "BROWN ADVISORY INC",
@@ -4392,13 +4327,14 @@
         127838
       ],
       "netChg": -36841,
-      "currentValue": 25731,
+      "currentValue": 25731000,
       "pctOut": 0.15,
       "action": "Sold",
       "discretion": "DFND",
       "voteSole": 0,
       "voteShared": 84872,
-      "voteNone": 0
+      "voteNone": 0,
+      "valueScaled": true
     },
     {
       "filerName": "D. E. Shaw & Co., Inc.",
@@ -5238,13 +5174,14 @@
         7392
       ],
       "netChg": 31960,
-      "currentValue": 12137,
+      "currentValue": 12137000,
       "pctOut": 0.06999999999999999,
       "action": "Bought",
       "discretion": "DFND",
       "voteSole": 39352,
       "voteShared": 0,
-      "voteNone": 0
+      "voteNone": 0,
+      "valueScaled": true
     },
     {
       "filerName": "CARDEROCK CAPITAL MANAGEMENT INC",
@@ -5598,13 +5535,14 @@
         2347
       ],
       "netChg": -27326,
-      "currentValue": 9641,
+      "currentValue": 9641000,
       "pctOut": 0.06,
       "action": "Sold",
       "discretion": "DFND",
       "voteSole": 31803,
       "voteShared": 0,
-      "voteNone": 0
+      "voteNone": 0,
+      "valueScaled": true
     },
     {
       "filerName": "Stratos Wealth Partners, LTD.",
@@ -6210,13 +6148,14 @@
         33975
       ],
       "netChg": -3090,
-      "currentValue": 6721,
+      "currentValue": 6721000,
       "pctOut": 0.04,
       "action": "Sold",
       "discretion": "SOLE",
       "voteSole": 22168,
       "voteShared": 0,
-      "voteNone": 0
+      "voteNone": 0,
+      "valueScaled": true
     },
     {
       "filerName": "AXIOM INVESTORS LLC /DE",
@@ -6552,13 +6491,14 @@
         17785
       ],
       "netChg": -950,
-      "currentValue": 5215,
+      "currentValue": 5215000,
       "pctOut": 0.03,
       "action": "Sold",
       "discretion": "SOLE",
       "voteSole": 17201,
       "voteShared": 0,
-      "voteNone": 0
+      "voteNone": 0,
+      "valueScaled": true
     },
     {
       "filerName": "Mitsubishi UFJ Trust & Banking Corp",
@@ -6840,13 +6780,14 @@
         26760
       ],
       "netChg": -7821,
-      "currentValue": 4303,
+      "currentValue": 4303000,
       "pctOut": 0.03,
       "action": "Sold",
       "discretion": "DFND",
       "voteSole": 14194,
       "voteShared": 0,
-      "voteNone": 0
+      "voteNone": 0,
+      "valueScaled": true
     },
     {
       "filerName": "Aviso Financial Inc.",
@@ -6876,13 +6817,14 @@
         6594
       ],
       "netChg": 2985,
-      "currentValue": 4270,
+      "currentValue": 4270000,
       "pctOut": 0.03,
       "action": "Bought",
       "discretion": "OTR",
       "voteSole": 0,
       "voteShared": 0,
-      "voteNone": 14084
+      "voteNone": 14084,
+      "valueScaled": true
     },
     {
       "filerName": "PDT Partners, LLC",
@@ -6948,13 +6890,14 @@
         null
       ],
       "netChg": 13928,
-      "currentValue": 4223,
+      "currentValue": 4223000,
       "pctOut": 0.03,
       "action": "New",
       "discretion": "SOLE",
       "voteSole": 13928,
       "voteShared": 0,
-      "voteNone": 0
+      "voteNone": 0,
+      "valueScaled": true
     },
     {
       "filerName": "FIFTH THIRD BANCORP  (FITB, FITB-PA, FITB-PI, FITB-PK, FITB-PM)",
@@ -7002,13 +6945,14 @@
         11805
       ],
       "netChg": -1120,
-      "currentValue": 4032,
+      "currentValue": 4032000,
       "pctOut": 0.02,
       "action": "Sold",
       "discretion": "SOLE",
       "voteSole": 13322,
       "voteShared": 0,
-      "voteNone": 0
+      "voteNone": 0,
+      "valueScaled": true
     },
     {
       "filerName": "US BANCORP \\DE\\  (USB, USB-PA, USB-PH, USB-PP, USB-PQ, USB-PR, USB-PS)",
@@ -7182,13 +7126,14 @@
         17135
       ],
       "netChg": 0,
-      "currentValue": 3800,
+      "currentValue": 3800000,
       "pctOut": 0.02,
       "action": "No Change",
       "discretion": "SOLE",
       "voteSole": 12535,
       "voteShared": 0,
-      "voteNone": 0
+      "voteNone": 0,
+      "valueScaled": true
     },
     {
       "filerName": "Graham Capital Management, L.P.",
@@ -7398,13 +7343,14 @@
         17538
       ],
       "netChg": -1374,
-      "currentValue": 3176,
+      "currentValue": 3176000,
       "pctOut": 0.02,
       "action": "Sold",
       "discretion": "SOLE",
       "voteSole": 0,
       "voteShared": 0,
-      "voteNone": 3176
+      "voteNone": 3176,
+      "valueScaled": true
     },
     {
       "filerName": "Baader Bank Aktiengesellschaft",
@@ -7740,13 +7686,14 @@
         8218
       ],
       "netChg": 0,
-      "currentValue": 2492,
+      "currentValue": 2492000,
       "pctOut": 0.01,
       "action": "No Change",
       "discretion": "SOLE",
       "voteSole": 8218,
       "voteShared": 0,
-      "voteNone": 0
+      "voteNone": 0,
+      "valueScaled": true
     },
     {
       "filerName": "Swiss Life Asset Management Ltd",
@@ -8226,13 +8173,14 @@
         6265
       ],
       "netChg": -56,
-      "currentValue": 1852,
+      "currentValue": 1852000,
       "pctOut": 0.01,
       "action": "Sold",
       "discretion": "SOLE",
       "voteSole": 0,
       "voteShared": 0,
-      "voteNone": 6111
+      "voteNone": 6111,
+      "valueScaled": true
     },
     {
       "filerName": "Police & Firemen's Retirement System of New Jersey",
@@ -8802,49 +8750,64 @@
         5000
       ],
       "netChg": 0,
-      "currentValue": 1356,
+      "currentValue": 1356000,
       "pctOut": 0.01,
       "action": "No Change",
       "discretion": "SOLE",
       "voteSole": 4474,
       "voteShared": 0,
-      "voteNone": 0
+      "voteNone": 0,
+      "valueScaled": true
     },
     {
       "filerName": "LBP AM SA",
       "filerCik": "1970075",
       "shares": [
         4429,
-        null,
-        null,
+        4085,
+        2628,
         null
       ],
-      "netChg": 4429,
+      "netChg": 344,
       "currentValue": 1342784,
       "pctOut": 0.01,
-      "action": "New",
+      "action": "Bought",
       "discretion": "DFND",
       "voteSole": 4429,
       "voteShared": 0,
-      "voteNone": 0
+      "voteNone": 0,
+      "mergedFrom": [
+        {
+          "name": "CAISSE DES DEPOTS ET CONSIGNATIONS",
+          "cik": "1056947",
+          "priorShares": 4085
+        }
+      ]
     },
     {
       "filerName": "Janus Henderson Group Ltd.",
       "filerCik": "1274173",
       "shares": [
         4398,
-        null,
+        4180,
         3911,
         4337
       ],
-      "netChg": 4398,
+      "netChg": 218,
       "currentValue": 1333030,
       "pctOut": 0.01,
-      "action": "New",
+      "action": "Bought",
       "discretion": "DFND",
       "voteSole": 0,
       "voteShared": 3038,
-      "voteNone": 1360
+      "voteNone": 1360,
+      "mergedFrom": [
+        {
+          "name": "Jupiter Topco LLC",
+          "cik": "2146052",
+          "priorShares": 4180
+        }
+      ]
     },
     {
       "filerName": "EQUITABLE TRUST CO",
@@ -9072,13 +9035,14 @@
         5730
       ],
       "netChg": 49,
-      "currentValue": 1228,
+      "currentValue": 1228000,
       "pctOut": 0.01,
       "action": "Bought",
       "discretion": "SOLE",
       "voteSole": 0,
       "voteShared": 0,
-      "voteNone": 0
+      "voteNone": 0,
+      "valueScaled": true
     },
     {
       "filerName": "Cypress Capital Management LLC (WY)",
@@ -9306,13 +9270,14 @@
         6430
       ],
       "netChg": -1041,
-      "currentValue": 1083,
+      "currentValue": 1083000,
       "pctOut": 0.01,
       "action": "Sold",
       "discretion": "SOLE",
       "voteSole": 0,
       "voteShared": 0,
-      "voteNone": 0
+      "voteNone": 0,
+      "valueScaled": true
     },
     {
       "filerName": "Allianz Asset Management GmbH",
@@ -9468,13 +9433,14 @@
         2871
       ],
       "netChg": 0,
-      "currentValue": 1021,
+      "currentValue": 1021000,
       "pctOut": 0.01,
       "action": "No Change",
       "discretion": "SOLE",
       "voteSole": 3369,
       "voteShared": 0,
-      "voteNone": 0
+      "voteNone": 0,
+      "valueScaled": true
     },
     {
       "filerName": "Maridea Wealth Management LLC",
@@ -9522,13 +9488,14 @@
         3507
       ],
       "netChg": -17,
-      "currentValue": 997,
+      "currentValue": 997000,
       "pctOut": 0.01,
       "action": "Sold",
       "discretion": "SOLE",
       "voteSole": 3290,
       "voteShared": 0,
-      "voteNone": 0
+      "voteNone": 0,
+      "valueScaled": true
     },
     {
       "filerName": "Regal Investment Advisors LLC",
@@ -9738,13 +9705,14 @@
         3053
       ],
       "netChg": 0,
-      "currentValue": 926,
+      "currentValue": 926000,
       "pctOut": 0.01,
       "action": "No Change",
       "discretion": "SOLE",
       "voteSole": 3053,
       "voteShared": 0,
-      "voteNone": 0
+      "voteNone": 0,
+      "valueScaled": true
     },
     {
       "filerName": "GAMMA Investing LLC",
@@ -10692,13 +10660,14 @@
         1606
       ],
       "netChg": -1033,
-      "currentValue": 598,
+      "currentValue": 598000,
       "pctOut": 0,
       "action": "Sold",
       "discretion": "SOLE",
       "voteSole": 1971,
       "voteShared": 0,
-      "voteNone": 0
+      "voteNone": 0,
+      "valueScaled": true
     },
     {
       "filerName": "Baron Wealth Management LLC",
@@ -10746,13 +10715,14 @@
         1218
       ],
       "netChg": 391,
-      "currentValue": 583,
+      "currentValue": 583000,
       "pctOut": 0,
       "action": "Bought",
       "discretion": "SOLE",
       "voteSole": 45,
       "voteShared": 0,
-      "voteNone": 1879
+      "voteNone": 1879,
+      "valueScaled": true
     },
     {
       "filerName": "AG2R LA MONDIALE GESTION D'ACTIFS",
@@ -11736,13 +11706,14 @@
         null
       ],
       "netChg": 1326,
-      "currentValue": 402,
+      "currentValue": 402000,
       "pctOut": 0,
       "action": "New",
       "discretion": "SOLE",
       "voteSole": 0,
       "voteShared": 0,
-      "voteNone": 1326
+      "voteNone": 1326,
+      "valueScaled": true
     },
     {
       "filerName": "AXS Investments LLC",
@@ -12780,13 +12751,14 @@
         808
       ],
       "netChg": 106,
-      "currentValue": 276,
+      "currentValue": 276000,
       "pctOut": 0,
       "action": "Bought",
       "discretion": "SOLE",
       "voteSole": 0,
       "voteShared": 0,
-      "voteNone": 938
+      "voteNone": 938,
+      "valueScaled": true
     },
     {
       "filerName": "Crestwood Advisors Group, LLC",
@@ -13428,13 +13400,14 @@
         1003
       ],
       "netChg": -215,
-      "currentValue": 239,
+      "currentValue": 239000,
       "pctOut": 0,
       "action": "Sold",
       "discretion": "SOLE",
       "voteSole": 788,
       "voteShared": 0,
-      "voteNone": 0
+      "voteNone": 0,
+      "valueScaled": true
     },
     {
       "filerName": "SAGESPRING WEALTH PARTNERS, LLC",
@@ -13626,13 +13599,14 @@
         881
       ],
       "netChg": -45,
-      "currentValue": 223,
+      "currentValue": 223000,
       "pctOut": 0,
       "action": "Sold",
       "discretion": "SOLE",
       "voteSole": 0,
       "voteShared": 0,
-      "voteNone": 0
+      "voteNone": 0,
+      "valueScaled": true
     },
     {
       "filerName": "BFC Planning, Inc.",
@@ -14094,13 +14068,14 @@
         519
       ],
       "netChg": -20,
-      "currentValue": 149,
+      "currentValue": 149000,
       "pctOut": 0,
       "action": "Sold",
       "discretion": "SOLE",
       "voteSole": 0,
       "voteShared": 0,
-      "voteNone": 493
+      "voteNone": 493,
+      "valueScaled": true
     },
     {
       "filerName": "PITTENGER & ANDERSON INC",
@@ -14256,13 +14231,14 @@
         null
       ],
       "netChg": 0,
-      "currentValue": 110,
+      "currentValue": 110000,
       "pctOut": 0,
       "action": "No Change",
       "discretion": "SOLE",
       "voteSole": 0,
       "voteShared": 0,
-      "voteNone": 364
+      "voteNone": 364,
+      "valueScaled": true
     },
     {
       "filerName": "PALLADIEM, LLC",
@@ -14508,13 +14484,14 @@
         1629
       ],
       "netChg": 0,
-      "currentValue": 68,
+      "currentValue": 68000,
       "pctOut": 0,
       "action": "No Change",
       "discretion": "SOLE",
       "voteSole": 68,
       "voteShared": 0,
-      "voteNone": 0
+      "voteNone": 0,
+      "valueScaled": true
     },
     {
       "filerName": "Miller Capital Partners, Inc.",
@@ -14778,13 +14755,14 @@
         378
       ],
       "netChg": -24,
-      "currentValue": 44,
+      "currentValue": 44000,
       "pctOut": 0,
       "action": "Sold",
       "discretion": "DFND",
       "voteSole": 145,
       "voteShared": 0,
-      "voteNone": 0
+      "voteNone": 0,
+      "valueScaled": true
     },
     {
       "filerName": "Covestor Ltd",
@@ -14796,13 +14774,14 @@
         308
       ],
       "netChg": -48,
-      "currentValue": 43,
+      "currentValue": 43000,
       "pctOut": 0,
       "action": "Sold",
       "discretion": "SOLE",
       "voteSole": 143,
       "voteShared": 0,
-      "voteNone": 0
+      "voteNone": 0,
+      "valueScaled": true
     },
     {
       "filerName": "TD PRIVATE CLIENT WEALTH LLC",
@@ -15048,13 +15027,14 @@
         119
       ],
       "netChg": 0,
-      "currentValue": 28,
+      "currentValue": 28000,
       "pctOut": 0,
       "action": "No Change",
       "discretion": "SOLE",
       "voteSole": 0,
       "voteShared": 0,
-      "voteNone": 90
+      "voteNone": 90,
+      "valueScaled": true
     },
     {
       "filerName": "ELEVATION WEALTH PARTNERS, LLC",
@@ -15714,13 +15694,14 @@
         680
       ],
       "netChg": 32,
-      "currentValue": 10,
+      "currentValue": 10000,
       "pctOut": 0,
       "action": "New",
       "discretion": "SOLE",
       "voteSole": 32,
       "voteShared": 0,
-      "voteNone": 0
+      "voteNone": 0,
+      "valueScaled": true
     },
     {
       "filerName": "Transamerica Financial Advisors, LLC",
@@ -15930,13 +15911,14 @@
         20
       ],
       "netChg": -5,
-      "currentValue": 7,
+      "currentValue": 7000,
       "pctOut": 0,
       "action": "Sold",
       "discretion": "SOLE",
       "voteSole": 0,
       "voteShared": 0,
-      "voteNone": 26
+      "voteNone": 26,
+      "valueScaled": true
     },
     {
       "filerName": "JFS WEALTH ADVISORS, LLC",
@@ -15966,13 +15948,14 @@
         13
       ],
       "netChg": 12,
-      "currentValue": 8,
+      "currentValue": 8000,
       "pctOut": 0,
       "action": "Bought",
       "discretion": "SOLE",
       "voteSole": 0,
       "voteShared": 0,
-      "voteNone": 25
+      "voteNone": 25,
+      "valueScaled": true
     },
     {
       "filerName": "Investment Research & Advisory Group, Inc.",
@@ -17703,24 +17686,6 @@
       "voteNone": null
     },
     {
-      "filerName": "CAISSE DES DEPOTS ET CONSIGNATIONS",
-      "filerCik": "1056947",
-      "shares": [
-        null,
-        4085,
-        2628,
-        null
-      ],
-      "netChg": -4085,
-      "currentValue": null,
-      "pctOut": null,
-      "action": "Sellout",
-      "discretion": null,
-      "voteSole": null,
-      "voteShared": null,
-      "voteNone": null
-    },
-    {
       "filerName": "Oak Harvest Investment Services",
       "filerCik": "1839430",
       "shares": [
@@ -18687,24 +18652,6 @@
       "currentValue": null,
       "pctOut": null,
       "action": "Sellout",
-      "discretion": null,
-      "voteSole": null,
-      "voteShared": null,
-      "voteNone": null
-    },
-    {
-      "filerName": "FineMark National Bank & Trust",
-      "filerCik": "1537720",
-      "shares": [
-        null,
-        null,
-        null,
-        1396
-      ],
-      "netChg": null,
-      "currentValue": null,
-      "pctOut": null,
-      "action": "No Change",
       "discretion": null,
       "voteSole": null,
       "voteShared": null,
@@ -20313,24 +20260,6 @@
       "voteNone": null
     },
     {
-      "filerName": "BROWN BROTHERS HARRIMAN & CO",
-      "filerCik": "14661",
-      "shares": [
-        null,
-        6,
-        6,
-        6
-      ],
-      "netChg": -6,
-      "currentValue": null,
-      "pctOut": null,
-      "action": "Sellout",
-      "discretion": null,
-      "voteSole": null,
-      "voteShared": null,
-      "voteNone": null
-    },
-    {
       "filerName": "Virtu Financial LLC",
       "filerCik": "1533964",
       "shares": [
@@ -20343,6 +20272,24 @@
       "currentValue": null,
       "pctOut": null,
       "action": "No Change",
+      "discretion": null,
+      "voteSole": null,
+      "voteShared": null,
+      "voteNone": null
+    },
+    {
+      "filerName": "BROWN BROTHERS HARRIMAN & CO",
+      "filerCik": "14661",
+      "shares": [
+        null,
+        6,
+        6,
+        6
+      ],
+      "netChg": -6,
+      "currentValue": null,
+      "pctOut": null,
+      "action": "Sellout",
       "discretion": null,
       "voteSole": null,
       "voteShared": null,
@@ -20613,24 +20560,6 @@
       "currentValue": null,
       "pctOut": null,
       "action": "No Change",
-      "discretion": null,
-      "voteSole": null,
-      "voteShared": null,
-      "voteNone": null
-    },
-    {
-      "filerName": "Jupiter Topco LLC",
-      "filerCik": "2146052",
-      "shares": [
-        null,
-        4180,
-        null,
-        null
-      ],
-      "netChg": -4180,
-      "currentValue": null,
-      "pctOut": null,
-      "action": "Sellout",
       "discretion": null,
       "voteSole": null,
       "voteShared": null,
@@ -20932,6 +20861,24 @@
         null,
         49,
         35
+      ],
+      "netChg": null,
+      "currentValue": null,
+      "pctOut": null,
+      "action": "No Change",
+      "discretion": null,
+      "voteSole": null,
+      "voteShared": null,
+      "voteNone": null
+    },
+    {
+      "filerName": "FineMark National Bank & Trust",
+      "filerCik": "1537720",
+      "shares": [
+        null,
+        null,
+        null,
+        1396
       ],
       "netChg": null,
       "currentValue": null,
