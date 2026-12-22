@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-22T19:57:55.287Z",
-  "status": "WARN",
+  "asOf": "2026-12-22T20:25:36.428Z",
+  "status": "OK",
   "counts": {
     "hei": 776,
     "heia": 682
@@ -23,9 +23,9 @@
       "detail": "hei: 4 holder(s) still unfiled 38 days past the 2026-09-30 13F deadline: Silicon Valley Capital Partners; Summit Trail Advisors, LLC; CVA Family Office, LLC; SG Americas Securities, LLC"
     },
     {
-      "level": "WARN",
+      "level": "INFO",
       "check": "value-units",
-      "detail": "heia: ATLAS CAPITAL ADVISORS INC. value $64,781 for 3,662 sh implies $17.69/sh vs median $228.33"
+      "detail": "heia: ATLAS CAPITAL ADVISORS INC. value $64,781 for 3,662 sh implies $17.69/sh: known filer error, shown as filed"
     },
     {
       "level": "INFO",

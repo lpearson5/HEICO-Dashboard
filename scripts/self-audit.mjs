@@ -13,6 +13,16 @@ const UA = { "User-Agent": "HEICO-Dashboard/1.0 lpearson@heico.com", "Accept-Enc
 const CUSIPS = { hei: "422806109", heia: "422806208" };
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
+// Value/share outliers that are the FILER's own error, verified against EDGAR and
+// shown as filed. Matched on the exact filing figures (ticker, CIK, period, shares,
+// value), so a new quarter or an amended filing from the same holder warns again.
+const KNOWN_FILER_ERRORS = [
+  // Atlas Capital Advisors Q3-2026: HEI.A value ~$17.69/sh, as filed (checked 2026-12-21).
+  { t: "heia", cik: "1434165", period: "2026-09-30", shares: 3662, value: 64781 },
+];
+const isKnownFilerError = (t, period, h) => KNOWN_FILER_ERRORS.some((k) =>
+  k.t === t && k.cik === String(h.filerCik) && k.period === period && k.shares === h.currentShares && k.value === h.currentValue);
+
 const load = (f) => { try { return JSON.parse(readFileSync(join(DATA_DIR, f), "utf8")); } catch { return null; } };
 const findings = [];
 const add = (level, check, detail) => findings.push({ level, check, detail });
@@ -70,7 +80,10 @@ function structural() {
     const px = held.filter((h) => h.currentShares > 0 && h.currentValue > 0).map((h) => h.currentValue / h.currentShares).sort((a, b) => a - b);
     if (px.length >= 5) {
       const ref = px[Math.floor(px.length / 2)];
-      const off = held.filter((h) => h.currentShares >= 1_000 && h.currentValue > 0 && (h.currentValue / h.currentShares < ref / 5 || h.currentValue / h.currentShares > ref * 5));
+      const outliers = held.filter((h) => h.currentShares >= 1_000 && h.currentValue > 0 && (h.currentValue / h.currentShares < ref / 5 || h.currentValue / h.currentShares > ref * 5));
+      const known = outliers.filter((h) => isKnownFilerError(t, d.currentPeriod, h));
+      for (const h of known) add("INFO", "value-units", `${t}: ${h.filerName} value $${h.currentValue.toLocaleString()} for ${h.currentShares.toLocaleString()} sh implies $${(h.currentValue / h.currentShares).toFixed(2)}/sh: known filer error, shown as filed`);
+      const off = outliers.filter((h) => !known.includes(h));
       for (const h of off.slice(0, 10)) add("WARN", "value-units", `${t}: ${h.filerName} value $${h.currentValue.toLocaleString()} for ${h.currentShares.toLocaleString()} sh implies $${(h.currentValue / h.currentShares).toFixed(2)}/sh vs median $${ref.toFixed(2)}`);
       if (off.length > 10) add("WARN", "value-units", `${t}: +${off.length - 10} more holders with implausible value/share`);
     }
