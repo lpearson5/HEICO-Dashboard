@@ -406,6 +406,84 @@ async function findNoticeFiling(cik, period, cache) {
   return null;
 }
 
+// 13F-HR/A RESTATEMENTs replace the original filing outright. The CUSIP search
+// only finds a restatement that still lists HEICO, so one that REMOVES HEICO is
+// invisible and the wrong original wins. (Sixth Street Q2-2026: the original
+// carried Schwab's info table — a phantom 601,492 HEI — and the same-day
+// restatement holds no HEICO. Also Curated Wealth Partners, Park Place Capital.)
+// List every 13F-HR/A in the window (no CUSIP filter), keep restatements by
+// HEICO filers for the periods we use, and record them in cache._restated.
+async function findRestatements(cikSet, periods, cache, windowDays = 430) {
+  if (!cache._amendType) cache._amendType = {};
+  if (!cache._restated) cache._restated = {};
+  const end = new Date(), start = new Date(end.getTime() - windowDays * 86_400_000);
+  const amends = [];
+  let from = 0, total = null, tries = 0;
+  while (true) {
+    const j = await getRetry(`https://efts.sec.gov/LATEST/search-index?forms=13F-HR/A`
+      + `&dateRange=custom&startdt=${ymd(start)}&enddt=${ymd(end)}&from=${from}`, { json: true });
+    if (!j) { if (++tries > 5) break; await sleep(3000); continue; }
+    if (total === null) total = j.hits?.total?.value ?? 0;
+    const page = j.hits?.hits ?? [];
+    if (!page.length) break;
+    for (const h of page) {
+      const s = h._source ?? {};
+      const cik = (s.ciks?.[0] ?? "").replace(/^0+/, "");
+      if (cikSet.has(cik) && periods.has(s.period_ending) && s.adsh)
+        amends.push({ accession: s.adsh, cik, period: s.period_ending, fileDate: s.file_date,
+                      name: (s.display_names?.[0] ?? "").replace(/\s*\(CIK.*$/i, "").trim() });
+    }
+    from += page.length;
+    if (from >= total || from >= 9900) break;
+    await sleep(800);
+  }
+  let found = 0;
+  for (const a of amends) {
+    let type = cache._amendType[a.accession];
+    if (!type) {
+      const xml = await getRetry(`https://www.sec.gov/Archives/edgar/data/${a.cik}/${a.accession.replace(/-/g, "")}/primary_doc.xml`);
+      if (!xml) continue;   // retry next run
+      type = ((xml.match(/<(?:\w+:)?amendmentType>\s*([^<]+?)\s*</i) || [])[1] || "UNKNOWN").toUpperCase();
+      cache._amendType[a.accession] = type;
+      await sleep(150);
+    }
+    if (type !== "RESTATEMENT") continue;
+    const key = `${a.cik}|${a.period}`;
+    const prev = cache._restated[key];
+    if (!prev || a.fileDate > prev.fileDate || (a.fileDate === prev.fileDate && a.accession > prev.accession)) {
+      cache._restated[key] = { accession: a.accession, fileDate: a.fileDate, name: a.name };
+      found++;
+    }
+  }
+  console.log(`  13F-HR/A scan: ${total ?? 0} amendments, ${amends.length} by HEICO filers, ${found} new restatement(s) recorded`);
+}
+
+// Make each (cik, period) use its latest RESTATEMENT when that is at least as new
+// as the filing chosen. A restatement with no HEICO rows yields empty positions,
+// so the filer correctly drops out for that period.
+async function applyRestatements(want, cache) {
+  let applied = 0;
+  for (const [key, r] of Object.entries(cache._restated ?? {})) {
+    const cur = want.get(key);
+    if (!cur || cur.accession === r.accession || (cur.fileDate ?? "") > r.fileDate) continue;
+    const [cik, period] = key.split("|");
+    if (!cache[r.accession]?.ok) {
+      const doc = await infoTableDoc(cik, r.accession);
+      if (doc) {
+        await fetchFiling({ accession: r.accession, cik, name: cur.name ?? r.name, period, fileDate: r.fileDate, doc }, cache);
+      } else {
+        // Restated to hold nothing reportable (no info table at all).
+        cache[r.accession] = { cik, name: cur.name ?? r.name, period, fileDate: r.fileDate, positions: {}, confidential: false, ok: true };
+      }
+      if (!cache[r.accession]?.ok) continue;   // couldn't read it; retry next run
+    }
+    want.set(key, { accession: r.accession, cik, name: cur.name ?? r.name, period, fileDate: r.fileDate, doc: null });
+    applied++;
+    console.log(`  restatement applied: ${cur.name ?? r.name} ${period} ${cur.accession} -> ${r.accession}`);
+  }
+  return applied;
+}
+
 // Pick which reporting manager carries a notice filer's position: the listed
 // manager with the largest current position in this class, or null if none of
 // them reports one. `hasPos(cik)` returns that manager's current shares (or null).
@@ -531,6 +609,19 @@ async function main() {
     if (accession.startsWith("_") || !rec || !rec.ok || rec.confidential) continue;
     consider({ accession, cik: rec.cik, name: rec.name, period: rec.period,
                fileDate: rec.fileDate ?? "", doc: null });
+  }
+  // Restatements that dropped HEICO (invisible to the CUSIP search). Scan once for
+  // every period the Tracker and Ownership Report use; both read cache._restated.
+  {
+    const periods = new Set([current, prior]);
+    let q = mostRecentCompleteQuarterEnd(today);
+    for (let i = 0; i < MONTHLY_QUARTERS; i++) { periods.add(q); q = priorQuarterEnd(q); }
+    const ciks = new Set(allHits.map(h => String(h.cik)));
+    for (const [a, r] of Object.entries(cache)) if (!a.startsWith("_") && r?.cik) ciks.add(String(r.cik));
+    console.log("\nScanning 13F-HR/A restatements…");
+    await findRestatements(ciks, periods, cache);
+    await applyRestatements(want, cache);
+    saveCache(cache);
   }
   const filings = [...want.values()];
   const toFetch = filings.filter(h => !cache[h.accession]);
@@ -750,6 +841,7 @@ async function buildMonthly(allHits, counts, cache, today) {
     if (accession.startsWith("_") || !rec || !rec.ok || rec.confidential) continue;
     consider({ accession, cik: rec.cik, name: rec.name, period: rec.period, fileDate: rec.fileDate ?? "", doc: null });
   }
+  await applyRestatements(want, cache);   // cache._restated filled by main()
   const filings = [...want.values()];
   const toFetch = filings.filter(h => !cache[h.accession]?.ok);
   console.log(`  monthly filings: ${filings.length} (${toFetch.length} to fetch)`);

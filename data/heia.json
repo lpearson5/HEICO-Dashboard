@@ -3,7 +3,7 @@
   "cusip": "422806208",
   "currentPeriod": "2026-09-30",
   "priorPeriod": "2026-06-30",
-  "lastUpdated": "2026-12-22T17:58:27.625Z",
+  "lastUpdated": "2026-12-22T19:15:35.955Z",
   "holdings": [
     {
       "filerName": "PRINCIPAL FINANCIAL GROUP INC  (PFG)",
@@ -4536,18 +4536,6 @@
       "newThisWeek": false
     },
     {
-      "filerName": "DIVERSIFY WEALTH MANAGEMENT, LLC",
-      "filerCik": "2030780",
-      "currentShares": 2760,
-      "priorShares": 2751,
-      "change": 9,
-      "pctChange": 0.3,
-      "currentValue": 638414,
-      "action": "Bought",
-      "firstSeen": "2026-10-20",
-      "newThisWeek": false
-    },
-    {
       "filerName": "Capital Analysts, LLC",
       "filerCik": "1624758",
       "currentShares": 2753,
@@ -6067,11 +6055,11 @@
       "filerName": "Curated Wealth Partners LLC",
       "filerCik": "1781284",
       "currentShares": 965,
-      "priorShares": 81636,
-      "change": -80671,
-      "pctChange": -98.8,
+      "priorShares": null,
+      "change": 965,
+      "pctChange": 100,
       "currentValue": 220338,
-      "action": "Sold",
+      "action": "New Position",
       "firstSeen": "2026-10-15",
       "newThisWeek": false
     },
@@ -8528,7 +8516,7 @@
       "pctChange": null,
       "currentValue": null,
       "action": "Sell Out",
-      "firstSeen": "2026-11-13",
+      "firstSeen": "2026-11-16",
       "newThisWeek": false
     },
     {
@@ -8580,18 +8568,6 @@
       "newThisWeek": false
     },
     {
-      "filerName": "Sixth Street Partners Management Company, L.P.",
-      "filerCik": "1812095",
-      "currentShares": null,
-      "priorShares": 20362,
-      "change": null,
-      "pctChange": null,
-      "currentValue": null,
-      "action": "Sell Out",
-      "firstSeen": "2026-11-13",
-      "newThisWeek": false
-    },
-    {
       "filerName": "Cornerstone Planning Group LLC",
       "filerCik": "1822587",
       "currentShares": null,
@@ -8637,18 +8613,6 @@
       "currentValue": null,
       "action": "Sell Out",
       "firstSeen": "2026-10-15",
-      "newThisWeek": false
-    },
-    {
-      "filerName": "Park Place Capital Corp",
-      "filerCik": "1965810",
-      "currentShares": null,
-      "priorShares": 19,
-      "change": null,
-      "pctChange": null,
-      "currentValue": null,
-      "action": "Sell Out",
-      "firstSeen": "2026-11-09",
       "newThisWeek": false
     },
     {
@@ -8984,7 +8948,7 @@
       "pctChange": null,
       "currentValue": null,
       "action": "Sell Out",
-      "firstSeen": "2026-10-13",
+      "firstSeen": "2026-12-17",
       "newThisWeek": false
     },
     {
@@ -9057,6 +9021,18 @@
       "currentValue": null,
       "action": "Sell Out",
       "firstSeen": "2026-11-10",
+      "newThisWeek": false
+    },
+    {
+      "filerName": "DIVERSIFY WEALTH MANAGEMENT, LLC",
+      "filerCik": "2030780",
+      "currentShares": null,
+      "priorShares": 2751,
+      "change": null,
+      "pctChange": null,
+      "currentValue": null,
+      "action": "Sell Out",
+      "firstSeen": "2026-11-17",
       "newThisWeek": false
     },
     {

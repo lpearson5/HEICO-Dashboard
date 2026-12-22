@@ -8,15 +8,15 @@
     "2025-12-31"
   ],
   "sharesOutstanding": 84548178,
-  "lastUpdated": "2026-12-22T17:58:27.625Z",
+  "lastUpdated": "2026-12-22T19:15:35.955Z",
   "summary": {
-    "institutions": 684,
-    "totalShares": 68239262,
+    "institutions": 683,
+    "totalShares": 68236502,
     "pctOut": 80.71000000000001,
-    "newHolders": 78,
-    "sellouts": 74,
-    "bought": 251,
-    "sold": 235,
+    "newHolders": 79,
+    "sellouts": 73,
+    "bought": 250,
+    "sold": 234,
     "held": 120
   },
   "top10": [
@@ -998,6 +998,24 @@
       "voteNone": 0
     },
     {
+      "filerName": "Curated Wealth Partners LLC",
+      "filerCik": "1781284",
+      "shares": [
+        965,
+        null,
+        null,
+        1761
+      ],
+      "netChg": 965,
+      "currentValue": 220338,
+      "pctOut": 0,
+      "action": "New",
+      "discretion": "OTR",
+      "voteSole": 5,
+      "voteShared": 0,
+      "voteNone": 960
+    },
+    {
       "filerName": "Rothschild Wealth LLC",
       "filerCik": "1811345",
       "shares": [
@@ -1702,24 +1720,6 @@
       "voteNone": null
     },
     {
-      "filerName": "Sixth Street Partners Management Company, L.P.",
-      "filerCik": "1812095",
-      "shares": [
-        null,
-        20362,
-        null,
-        null
-      ],
-      "netChg": -20362,
-      "currentValue": null,
-      "pctOut": null,
-      "action": "Sellout",
-      "discretion": null,
-      "voteSole": null,
-      "voteShared": null,
-      "voteNone": null
-    },
-    {
       "filerName": "ABC ARBITRAGE SA",
       "filerCik": "2049221",
       "shares": [
@@ -1909,6 +1909,24 @@
         3757
       ],
       "netChg": -2937,
+      "currentValue": null,
+      "pctOut": null,
+      "action": "Sellout",
+      "discretion": null,
+      "voteSole": null,
+      "voteShared": null,
+      "voteNone": null
+    },
+    {
+      "filerName": "DIVERSIFY WEALTH MANAGEMENT, LLC",
+      "filerCik": "2030780",
+      "shares": [
+        null,
+        2751,
+        2580,
+        null
+      ],
+      "netChg": -2751,
       "currentValue": null,
       "pctOut": null,
       "action": "Sellout",
@@ -2665,24 +2683,6 @@
         null
       ],
       "netChg": -21,
-      "currentValue": null,
-      "pctOut": null,
-      "action": "Sellout",
-      "discretion": null,
-      "voteSole": null,
-      "voteShared": null,
-      "voteNone": null
-    },
-    {
-      "filerName": "Park Place Capital Corp",
-      "filerCik": "1965810",
-      "shares": [
-        null,
-        19,
-        19,
-        19
-      ],
-      "netChg": -19,
       "currentValue": null,
       "pctOut": null,
       "action": "Sellout",
@@ -9726,24 +9726,6 @@
       "voteNone": 2799
     },
     {
-      "filerName": "DIVERSIFY WEALTH MANAGEMENT, LLC",
-      "filerCik": "2030780",
-      "shares": [
-        2760,
-        2751,
-        2580,
-        null
-      ],
-      "netChg": 9,
-      "currentValue": 638414,
-      "pctOut": 0,
-      "action": "Bought",
-      "discretion": "SOLE",
-      "voteSole": 0,
-      "voteShared": 0,
-      "voteNone": 2760
-    },
-    {
       "filerName": "Capital Analysts, LLC",
       "filerCik": "1624758",
       "shares": [
@@ -12020,14 +12002,14 @@
       "filerCik": "1781284",
       "shares": [
         965,
-        81636,
+        null,
         null,
         1761
       ],
-      "netChg": -80671,
+      "netChg": 965,
       "currentValue": 220338,
       "pctOut": 0,
-      "action": "Sold",
+      "action": "New",
       "discretion": "OTR",
       "voteSole": 5,
       "voteShared": 0,
@@ -14044,7 +14026,7 @@
       "shares": [
         34,
         34,
-        null,
+        34,
         34
       ],
       "netChg": 0,
@@ -15916,14 +15898,14 @@
       "filerCik": "1965810",
       "shares": [
         null,
-        19,
+        null,
         19,
         19
       ],
-      "netChg": -19,
+      "netChg": null,
       "currentValue": null,
       "pctOut": null,
-      "action": "Sellout",
+      "action": "No Change",
       "discretion": null,
       "voteSole": null,
       "voteShared": null,
@@ -16506,24 +16488,6 @@
       "voteNone": null
     },
     {
-      "filerName": "Sixth Street Partners Management Company, L.P.",
-      "filerCik": "1812095",
-      "shares": [
-        null,
-        20362,
-        null,
-        null
-      ],
-      "netChg": -20362,
-      "currentValue": null,
-      "pctOut": null,
-      "action": "Sellout",
-      "discretion": null,
-      "voteSole": null,
-      "voteShared": null,
-      "voteNone": null
-    },
-    {
       "filerName": "Quarry LP",
       "filerCik": "1965207",
       "shares": [
@@ -16657,24 +16621,6 @@
         null,
         null,
         49251
-      ],
-      "netChg": null,
-      "currentValue": null,
-      "pctOut": null,
-      "action": "No Change",
-      "discretion": null,
-      "voteSole": null,
-      "voteShared": null,
-      "voteNone": null
-    },
-    {
-      "filerName": "Western Wealth Management, LLC",
-      "filerCik": "1767902",
-      "shares": [
-        null,
-        null,
-        96,
-        null
       ],
       "netChg": null,
       "currentValue": null,
@@ -17177,7 +17123,7 @@
       "shares": [
         null,
         null,
-        26,
+        null,
         26
       ],
       "netChg": null,
@@ -17928,24 +17874,6 @@
       "voteNone": null
     },
     {
-      "filerName": "Wellington Grp LLC",
-      "filerCik": "2134013",
-      "shares": [
-        null,
-        null,
-        null,
-        39
-      ],
-      "netChg": null,
-      "currentValue": null,
-      "pctOut": null,
-      "action": "No Change",
-      "discretion": null,
-      "voteSole": null,
-      "voteShared": null,
-      "voteNone": null
-    },
-    {
       "filerName": "Turning Point Benefit Group, Inc.",
       "filerCik": "2008513",
       "shares": [
@@ -18045,6 +17973,24 @@
         null
       ],
       "netChg": -50,
+      "currentValue": null,
+      "pctOut": null,
+      "action": "Sellout",
+      "discretion": null,
+      "voteSole": null,
+      "voteShared": null,
+      "voteNone": null
+    },
+    {
+      "filerName": "DIVERSIFY WEALTH MANAGEMENT, LLC",
+      "filerCik": "2030780",
+      "shares": [
+        null,
+        2751,
+        2580,
+        null
+      ],
+      "netChg": -2751,
       "currentValue": null,
       "pctOut": null,
       "action": "Sellout",
