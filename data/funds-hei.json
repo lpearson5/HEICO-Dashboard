@@ -2,15 +2,15 @@
   "ticker": "HEI",
   "cusip": "422806109",
   "sharesOutstanding": 55309782,
-  "lastUpdated": "2026-12-21T21:33:39.827Z",
+  "lastUpdated": "2026-12-22T17:58:27.625Z",
   "summary": {
     "funds": 442,
-    "totalShares": 19722961,
-    "pctOut": 35.6591,
+    "totalShares": 19721964,
+    "pctOut": 35.6573,
     "newFunds": 22,
     "sellouts": 47,
     "linkedManagers": 25,
-    "linkedShares": 16900125
+    "linkedShares": 16899128
   },
   "newHolders": [
     {
@@ -1343,7 +1343,7 @@
     {
       "manager": "American Century",
       "fundCount": 8,
-      "shares": 414620,
+      "shares": 407047,
       "funds": [
         {
           "fundName": "Ultra Fund",
@@ -1351,27 +1351,27 @@
         },
         {
           "fundName": "Heritage Fund",
-          "shares": 200543
-        },
-        {
-          "fundName": "Strategic Allocation: Aggressive Fund",
-          "shares": 1604
+          "shares": 194256
         },
         {
           "fundName": "Avantis U.S. Mid Cap Equity ETF",
           "shares": 1508
         },
         {
-          "fundName": "Strategic Allocation: Moderate Fund",
-          "shares": 1338
+          "fundName": "Strategic Allocation: Aggressive Fund",
+          "shares": 1006
         },
         {
-          "fundName": "Strategic Allocation: Conservative Fund",
-          "shares": 341
+          "fundName": "Strategic Allocation: Moderate Fund",
+          "shares": 812
         },
         {
           "fundName": "Avantis U.S. Large Cap Equity ETF",
           "shares": 267
+        },
+        {
+          "fundName": "Strategic Allocation: Conservative Fund",
+          "shares": 179
         },
         {
           "fundName": "Avantis Total Equity Markets ETF",
@@ -1382,11 +1382,11 @@
     {
       "manager": "Morgan Stanley",
       "fundCount": 19,
-      "shares": 261113,
+      "shares": 267689,
       "funds": [
         {
           "fundName": "Eaton Vance Tax-Managed Diversified Equity Income Fund",
-          "shares": 75007
+          "shares": 81583
         },
         {
           "fundName": "Calvert Balanced Fund",
@@ -2149,8 +2149,8 @@
       "manager": "American Century",
       "cik": "100334",
       "shares": 209000,
-      "value": 74479240,
-      "reportDate": "2026-07-31",
+      "value": 67164240,
+      "reportDate": "2026-10-31",
       "priorShares": 209000,
       "change": 0,
       "pctOut": 0.37789999999999996,
@@ -2187,13 +2187,13 @@
       "registrant": "American Century Mutual Funds, Inc.",
       "manager": "American Century",
       "cik": "100334",
-      "shares": 200543,
-      "value": 71465503,
-      "reportDate": "2026-07-31",
+      "shares": 194256,
+      "value": 62426108,
+      "reportDate": "2026-10-31",
       "priorShares": 200543,
-      "change": 0,
-      "pctOut": 0.3626,
-      "action": "No Change"
+      "change": -6287,
+      "pctOut": 0.3512,
+      "action": "Sold"
     },
     {
       "fundName": "Federated Hermes Kaufmann Fund",
@@ -2482,6 +2482,19 @@
       "action": "Bought"
     },
     {
+      "fundName": "Eaton Vance Tax-Managed Diversified Equity Income Fund",
+      "registrant": "Eaton Vance Tax-Managed Diversified Equity Income Fund",
+      "manager": "Morgan Stanley",
+      "cik": "1340736",
+      "shares": 81583,
+      "value": 26217513,
+      "reportDate": "2026-10-31",
+      "priorShares": 75007,
+      "change": 6576,
+      "pctOut": 0.1475,
+      "action": "Bought"
+    },
+    {
       "fundName": "Neuberger Mid Cap Growth Fund",
       "registrant": "NEUBERGER BERMAN EQUITY FUNDS",
       "manager": "Neuberger Berman",
@@ -2506,19 +2519,6 @@
       "change": -32841,
       "pctOut": 0.1374,
       "action": "Sold"
-    },
-    {
-      "fundName": "Eaton Vance Tax-Managed Diversified Equity Income Fund",
-      "registrant": "Eaton Vance Tax-Managed Diversified Equity Income Fund",
-      "manager": "Morgan Stanley",
-      "cik": "1340736",
-      "shares": 75007,
-      "value": 26729495,
-      "reportDate": "2026-07-31",
-      "priorShares": 75007,
-      "change": 0,
-      "pctOut": 0.1356,
-      "action": "No Change"
     },
     {
       "fundName": "VANGUARD RUSSELL 1000 GROWTH INDEX FUND",
@@ -5589,19 +5589,6 @@
       "action": "Sold"
     },
     {
-      "fundName": "Strategic Allocation: Aggressive Fund",
-      "registrant": "American Century Strategic Asset Allocations Inc",
-      "manager": "American Century",
-      "cik": "924211",
-      "shares": 1604,
-      "value": 571601,
-      "reportDate": "2026-07-31",
-      "priorShares": 1543,
-      "change": 61,
-      "pctOut": 0.0029,
-      "action": "Bought"
-    },
-    {
       "fundName": "Morningstar U.S. Equity Fund",
       "registrant": "Morningstar Funds Trust",
       "manager": "",
@@ -5741,19 +5728,6 @@
       "reportDate": "2026-07-31",
       "priorShares": 45,
       "change": 1310,
-      "pctOut": 0.0024000000000000002,
-      "action": "Bought"
-    },
-    {
-      "fundName": "Strategic Allocation: Moderate Fund",
-      "registrant": "American Century Strategic Asset Allocations Inc",
-      "manager": "American Century",
-      "cik": "924211",
-      "shares": 1338,
-      "value": 476810,
-      "reportDate": "2026-07-31",
-      "priorShares": 1287,
-      "change": 51,
       "pctOut": 0.0024000000000000002,
       "action": "Bought"
     },
@@ -6070,6 +6044,19 @@
       "action": "No Change"
     },
     {
+      "fundName": "Strategic Allocation: Aggressive Fund",
+      "registrant": "American Century Strategic Asset Allocations Inc",
+      "manager": "American Century",
+      "cik": "924211",
+      "shares": 1006,
+      "value": 323288,
+      "reportDate": "2026-10-31",
+      "priorShares": 1604,
+      "change": -598,
+      "pctOut": 0.0018,
+      "action": "Sold"
+    },
+    {
       "fundName": "Optimize Strategy Index ETF",
       "registrant": "Advisor Managed Portfolios",
       "manager": "",
@@ -6209,6 +6196,19 @@
       "reportDate": "2026-08-31",
       "priorShares": 820,
       "change": -3,
+      "pctOut": 0.0015,
+      "action": "Sold"
+    },
+    {
+      "fundName": "Strategic Allocation: Moderate Fund",
+      "registrant": "American Century Strategic Asset Allocations Inc",
+      "manager": "American Century",
+      "cik": "924211",
+      "shares": 812,
+      "value": 260944,
+      "reportDate": "2026-10-31",
+      "priorShares": 1338,
+      "change": -526,
       "pctOut": 0.0015,
       "action": "Sold"
     },
@@ -6681,19 +6681,6 @@
       "action": "Bought"
     },
     {
-      "fundName": "Strategic Allocation: Conservative Fund",
-      "registrant": "American Century Strategic Asset Allocations Inc",
-      "manager": "American Century",
-      "cik": "924211",
-      "shares": 341,
-      "value": 121519,
-      "reportDate": "2026-07-31",
-      "priorShares": 341,
-      "change": 0,
-      "pctOut": 0.0006000000000000001,
-      "action": "No Change"
-    },
-    {
       "fundName": "BlackRock Managed Income Fund",
       "registrant": "BlackRock Funds II",
       "manager": "BlackRock",
@@ -6978,6 +6965,19 @@
       "change": null,
       "pctOut": 0.00030000000000000003,
       "action": "New"
+    },
+    {
+      "fundName": "Strategic Allocation: Conservative Fund",
+      "registrant": "American Century Strategic Asset Allocations Inc",
+      "manager": "American Century",
+      "cik": "924211",
+      "shares": 179,
+      "value": 57523,
+      "reportDate": "2026-10-31",
+      "priorShares": 341,
+      "change": -162,
+      "pctOut": 0.00030000000000000003,
+      "action": "Sold"
     },
     {
       "fundName": "State Street(R) SPDR(R) MSCI USA StrategicFactors(SM) ETF",
