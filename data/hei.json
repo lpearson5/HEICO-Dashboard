@@ -3,7 +3,7 @@
   "cusip": "422806109",
   "currentPeriod": "2026-09-30",
   "priorPeriod": "2026-06-30",
-  "lastUpdated": "2026-12-22T19:15:35.955Z",
+  "lastUpdated": "2026-12-23T17:51:45.437Z",
   "holdings": [
     {
       "filerName": "PRICE T ROWE ASSOCIATES INC /MD/",
@@ -4539,7 +4539,7 @@
       "currentValue": 885022,
       "action": "Sold",
       "firstSeen": "2026-12-16",
-      "newThisWeek": true
+      "newThisWeek": false
     },
     {
       "filerName": "OPPENHEIMER & CO INC",
@@ -9645,18 +9645,6 @@
       "newThisWeek": false
     },
     {
-      "filerName": "VARCOV Co.",
-      "filerCik": "2078837",
-      "currentShares": null,
-      "priorShares": 762,
-      "change": null,
-      "pctChange": null,
-      "currentValue": null,
-      "action": "Sell Out",
-      "firstSeen": "2026-11-16",
-      "newThisWeek": false
-    },
-    {
       "filerName": "Cardinal Point Capital Management ULC",
       "filerCik": "1950841",
       "currentShares": null,
@@ -9666,6 +9654,18 @@
       "currentValue": null,
       "action": "Sell Out",
       "firstSeen": "2026-10-21",
+      "newThisWeek": false
+    },
+    {
+      "filerName": "VARCOV Co.",
+      "filerCik": "2078837",
+      "currentShares": null,
+      "priorShares": 762,
+      "change": null,
+      "pctChange": null,
+      "currentValue": null,
+      "action": "Sell Out",
+      "firstSeen": "2026-11-16",
       "newThisWeek": false
     },
     {

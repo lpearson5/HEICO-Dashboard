@@ -2,15 +2,15 @@
   "ticker": "HEI",
   "cusip": "422806109",
   "sharesOutstanding": 55309782,
-  "lastUpdated": "2026-12-22T19:15:35.955Z",
+  "lastUpdated": "2026-12-23T17:51:45.437Z",
   "summary": {
-    "funds": 442,
-    "totalShares": 19721964,
-    "pctOut": 35.6573,
-    "newFunds": 22,
+    "funds": 444,
+    "totalShares": 19776533,
+    "pctOut": 35.755900000000004,
+    "newFunds": 24,
     "sellouts": 47,
     "linkedManagers": 25,
-    "linkedShares": 16899128
+    "linkedShares": 16938948
   },
   "newHolders": [
     {
@@ -50,6 +50,19 @@
       "priorShares": null,
       "change": null,
       "pctOut": 0.0362,
+      "action": "New"
+    },
+    {
+      "fundName": "Victory Growth Fund",
+      "registrant": "Victory Portfolios III",
+      "manager": "",
+      "cik": "908695",
+      "shares": 14818,
+      "value": 4761912,
+      "reportDate": "2026-10-31",
+      "priorShares": null,
+      "change": null,
+      "pctOut": 0.0268,
       "action": "New"
     },
     {
@@ -255,6 +268,19 @@
       "shares": 62,
       "value": 22094,
       "reportDate": "2026-07-31",
+      "priorShares": null,
+      "change": null,
+      "pctOut": 0.00009999999999999999,
+      "action": "New"
+    },
+    {
+      "fundName": "CG Flagship Equity ETF",
+      "registrant": "EA Series Trust",
+      "manager": "",
+      "cik": "1592900",
+      "shares": 45,
+      "value": 14461,
+      "reportDate": "2026-10-30",
       "priorShares": null,
       "change": null,
       "pctOut": 0.00009999999999999999,
@@ -1245,7 +1271,7 @@
     {
       "manager": "Charles Schwab",
       "fundCount": 12,
-      "shares": 602587,
+      "shares": 604991,
       "funds": [
         {
           "fundName": "Schwab U.S. Large-Cap Growth ETF",
@@ -1257,7 +1283,7 @@
         },
         {
           "fundName": "Schwab Total Stock Market Index Fund",
-          "shares": 59202
+          "shares": 59224
         },
         {
           "fundName": "Schwab U.S. Broad Market ETF",
@@ -1269,19 +1295,19 @@
         },
         {
           "fundName": "Schwab 1000 Index Fund",
-          "shares": 30869
+          "shares": 30492
         },
         {
           "fundName": "Schwab U.S. Mid-Cap Index Fund",
-          "shares": 19726
+          "shares": 20698
         },
         {
           "fundName": "Schwab U.S. Large-Cap Growth Index Fund",
-          "shares": 14296
+          "shares": 14713
         },
         {
           "fundName": "Schwab Fundamental U.S. Small Company Index Fund",
-          "shares": 13121
+          "shares": 14491
         },
         {
           "fundName": "Schwab Large Cap Growth Opportunities Fund",
@@ -1525,60 +1551,21 @@
       ]
     },
     {
-      "manager": "First Trust",
-      "fundCount": 8,
-      "shares": 140517,
-      "funds": [
-        {
-          "fundName": "First Trust Indxx Aerospace &amp; Defense ETF",
-          "shares": 84152
-        },
-        {
-          "fundName": "First Trust Large Cap Growth AlphaDEX Fund",
-          "shares": 21079
-        },
-        {
-          "fundName": "First Trust Long/Short Equity ETF",
-          "shares": 11594
-        },
-        {
-          "fundName": "First Trust Industrials/Producer Durables AlphaDEX Fund",
-          "shares": 9334
-        },
-        {
-          "fundName": "First Trust Large Cap Core AlphaDEX Fund",
-          "shares": 7912
-        },
-        {
-          "fundName": "First Trust Multi Cap Growth AlphaDEX Fund",
-          "shares": 4582
-        },
-        {
-          "fundName": "First Trust Lunt U.S. Factor Rotation ETF",
-          "shares": 1760
-        },
-        {
-          "fundName": "First Trust RBA Deglobalization ETF",
-          "shares": 104
-        }
-      ]
-    },
-    {
       "manager": "Dimensional",
       "fundCount": 13,
-      "shares": 124613,
+      "shares": 159656,
       "funds": [
+        {
+          "fundName": "U.S. CORE EQUITY 2 PORTFOLIO",
+          "shares": 56871
+        },
         {
           "fundName": "Dimensional U.S. Core Equity 2 ETF",
           "shares": 32173
         },
         {
           "fundName": "U.S. CORE EQUITY 1 PORTFOLIO",
-          "shares": 28002
-        },
-        {
-          "fundName": "U.S. CORE EQUITY 2 PORTFOLIO",
-          "shares": 24006
+          "shares": 30180
         },
         {
           "fundName": "Dimensional U.S. Equity Market ETF",
@@ -1619,6 +1606,45 @@
         {
           "fundName": "AZL DFA U.S. Core Equity Fund",
           "shares": 570
+        }
+      ]
+    },
+    {
+      "manager": "First Trust",
+      "fundCount": 8,
+      "shares": 140517,
+      "funds": [
+        {
+          "fundName": "First Trust Indxx Aerospace &amp; Defense ETF",
+          "shares": 84152
+        },
+        {
+          "fundName": "First Trust Large Cap Growth AlphaDEX Fund",
+          "shares": 21079
+        },
+        {
+          "fundName": "First Trust Long/Short Equity ETF",
+          "shares": 11594
+        },
+        {
+          "fundName": "First Trust Industrials/Producer Durables AlphaDEX Fund",
+          "shares": 9334
+        },
+        {
+          "fundName": "First Trust Large Cap Core AlphaDEX Fund",
+          "shares": 7912
+        },
+        {
+          "fundName": "First Trust Multi Cap Growth AlphaDEX Fund",
+          "shares": 4582
+        },
+        {
+          "fundName": "First Trust Lunt U.S. Factor Rotation ETF",
+          "shares": 1760
+        },
+        {
+          "fundName": "First Trust RBA Deglobalization ETF",
+          "shares": 104
         }
       ]
     },
@@ -1758,6 +1784,21 @@
       ]
     },
     {
+      "manager": "JPMorgan",
+      "fundCount": 2,
+      "shares": 24574,
+      "funds": [
+        {
+          "fundName": "JPMorgan U.S. Momentum Factor ETF",
+          "shares": 18414
+        },
+        {
+          "fundName": "JPMORGAN BETABUILDERS U.S. EQUITY ETF",
+          "shares": 6160
+        }
+      ]
+    },
+    {
       "manager": "Lord Abbett",
       "fundCount": 2,
       "shares": 24348,
@@ -1769,21 +1810,6 @@
         {
           "fundName": "Growth Opportunities Portfolio",
           "shares": 1022
-        }
-      ]
-    },
-    {
-      "manager": "JPMorgan",
-      "fundCount": 2,
-      "shares": 22194,
-      "funds": [
-        {
-          "fundName": "JPMorgan U.S. Momentum Factor ETF",
-          "shares": 16376
-        },
-        {
-          "fundName": "JPMORGAN BETABUILDERS U.S. EQUITY ETF",
-          "shares": 5818
         }
       ]
     },
@@ -1836,11 +1862,11 @@
     {
       "manager": "Northern Trust",
       "fundCount": 1,
-      "shares": 1169,
+      "shares": 1162,
       "funds": [
         {
-          "fundName": "FlexShares Morningstar US Market Factor Tilt Index Fund",
-          "shares": 1169
+          "fundName": "Northern Trust Morningstar US Market Factor Tilt ETF",
+          "shares": 1162
         }
       ]
     },
@@ -2162,8 +2188,8 @@
       "manager": "",
       "cik": "745968",
       "shares": 207938,
-      "value": 74100786,
-      "reportDate": "2026-07-31",
+      "value": 66822956,
+      "reportDate": "2026-10-31",
       "priorShares": 207938,
       "change": 0,
       "pctOut": 0.376,
@@ -2201,8 +2227,8 @@
       "manager": "",
       "cik": "745968",
       "shares": 186800,
-      "value": 66568048,
-      "reportDate": "2026-07-31",
+      "value": 60030048,
+      "reportDate": "2026-10-31",
       "priorShares": 186800,
       "change": 0,
       "pctOut": 0.3377,
@@ -2422,12 +2448,12 @@
       "manager": "",
       "cik": "745968",
       "shares": 92300,
-      "value": 32892028,
-      "reportDate": "2026-07-31",
-      "priorShares": 101300,
-      "change": -9000,
+      "value": 29661528,
+      "reportDate": "2026-10-31",
+      "priorShares": 92300,
+      "change": 0,
       "pctOut": 0.1669,
-      "action": "Sold"
+      "action": "No Change"
     },
     {
       "fundName": "Fidelity International Capital Appreciation K6 Fund",
@@ -2564,12 +2590,12 @@
       "registrant": "SCHWAB CAPITAL TRUST",
       "manager": "Charles Schwab",
       "cik": "904333",
-      "shares": 59202,
-      "value": 21097225,
-      "reportDate": "2026-07-31",
-      "priorShares": 58602,
-      "change": 600,
-      "pctOut": 0.107,
+      "shares": 59224,
+      "value": 19032225,
+      "reportDate": "2026-10-31",
+      "priorShares": 59202,
+      "change": 22,
+      "pctOut": 0.10709999999999999,
       "action": "Bought"
     },
     {
@@ -2584,6 +2610,19 @@
       "change": -1189,
       "pctOut": 0.1057,
       "action": "Sold"
+    },
+    {
+      "fundName": "U.S. CORE EQUITY 2 PORTFOLIO",
+      "registrant": "DFA INVESTMENT DIMENSIONS GROUP INC",
+      "manager": "Dimensional",
+      "cik": "355437",
+      "shares": 56871,
+      "value": 18276065,
+      "reportDate": "2026-10-31",
+      "priorShares": 24006,
+      "change": 32865,
+      "pctOut": 0.1028,
+      "action": "Bought"
     },
     {
       "fundName": "Fidelity Large Cap Growth Index Fund",
@@ -2993,12 +3032,12 @@
       "registrant": "SCHWAB INVESTMENTS",
       "manager": "Charles Schwab",
       "cik": "869365",
-      "shares": 30869,
-      "value": 11000477,
-      "reportDate": "2026-07-31",
-      "priorShares": 31740,
-      "change": -871,
-      "pctOut": 0.0558,
+      "shares": 30492,
+      "value": 9798909,
+      "reportDate": "2026-10-31",
+      "priorShares": 30869,
+      "change": -377,
+      "pctOut": 0.055099999999999996,
       "action": "Sold"
     },
     {
@@ -3015,6 +3054,19 @@
       "action": "Bought"
     },
     {
+      "fundName": "U.S. CORE EQUITY 1 PORTFOLIO",
+      "registrant": "DFA INVESTMENT DIMENSIONS GROUP INC",
+      "manager": "Dimensional",
+      "cik": "355437",
+      "shares": 30180,
+      "value": 9698645,
+      "reportDate": "2026-10-31",
+      "priorShares": 28002,
+      "change": 2178,
+      "pctOut": 0.0546,
+      "action": "Bought"
+    },
+    {
       "fundName": "iShares Russell 1000 ETF",
       "registrant": "iShares Trust",
       "manager": "BlackRock",
@@ -3026,19 +3078,6 @@
       "change": -312,
       "pctOut": 0.053,
       "action": "Sold"
-    },
-    {
-      "fundName": "U.S. CORE EQUITY 1 PORTFOLIO",
-      "registrant": "DFA INVESTMENT DIMENSIONS GROUP INC",
-      "manager": "Dimensional",
-      "cik": "355437",
-      "shares": 28002,
-      "value": 9978793,
-      "reportDate": "2026-07-31",
-      "priorShares": 28002,
-      "change": 0,
-      "pctOut": 0.050600000000000006,
-      "action": "No Change"
     },
     {
       "fundName": "Bridge Builder Tax Managed Large Cap Fund",
@@ -3197,19 +3236,6 @@
       "action": "Sold"
     },
     {
-      "fundName": "U.S. CORE EQUITY 2 PORTFOLIO",
-      "registrant": "DFA INVESTMENT DIMENSIONS GROUP INC",
-      "manager": "Dimensional",
-      "cik": "355437",
-      "shares": 24006,
-      "value": 8554778,
-      "reportDate": "2026-07-31",
-      "priorShares": 24006,
-      "change": 0,
-      "pctOut": 0.0434,
-      "action": "No Change"
-    },
-    {
       "fundName": "T.Rowe Price Large Cap Growth Portfolio",
       "registrant": "Brighthouse Funds Trust II",
       "manager": "",
@@ -3340,6 +3366,19 @@
       "action": "Bought"
     },
     {
+      "fundName": "Schwab U.S. Mid-Cap Index Fund",
+      "registrant": "SCHWAB CAPITAL TRUST",
+      "manager": "Charles Schwab",
+      "cik": "904333",
+      "shares": 20698,
+      "value": 6651509,
+      "reportDate": "2026-10-31",
+      "priorShares": 19726,
+      "change": 972,
+      "pctOut": 0.037399999999999996,
+      "action": "Bought"
+    },
+    {
       "fundName": "Allspring Common Stock Fund",
       "registrant": "ALLSPRING FUNDS TRUST",
       "manager": "",
@@ -3366,19 +3405,6 @@
       "action": "Sold"
     },
     {
-      "fundName": "Schwab U.S. Mid-Cap Index Fund",
-      "registrant": "SCHWAB CAPITAL TRUST",
-      "manager": "Charles Schwab",
-      "cik": "904333",
-      "shares": 19726,
-      "value": 7029557,
-      "reportDate": "2026-07-31",
-      "priorShares": 19210,
-      "change": 516,
-      "pctOut": 0.0357,
-      "action": "Bought"
-    },
-    {
       "fundName": "Harding Loevner Global Equity Portfolio",
       "registrant": "HARDING LOEVNER FUNDS INC",
       "manager": "",
@@ -3403,6 +3429,19 @@
       "change": -4674,
       "pctOut": 0.0343,
       "action": "Sold"
+    },
+    {
+      "fundName": "JPMorgan U.S. Momentum Factor ETF",
+      "registrant": "J.P. Morgan Exchange-Traded Fund Trust",
+      "manager": "JPMorgan",
+      "cik": "1485894",
+      "shares": 18414,
+      "value": 5917523,
+      "reportDate": "2026-10-31",
+      "priorShares": 16376,
+      "change": 2038,
+      "pctOut": 0.0333,
+      "action": "Bought"
     },
     {
       "fundName": "State Street(R) SPDR(R) US Large Cap Low Volatility Index ETF",
@@ -3574,19 +3613,6 @@
       "action": "No Change"
     },
     {
-      "fundName": "JPMorgan U.S. Momentum Factor ETF",
-      "registrant": "J.P. Morgan Exchange-Traded Fund Trust",
-      "manager": "JPMorgan",
-      "cik": "1485894",
-      "shares": 16376,
-      "value": 5835751,
-      "reportDate": "2026-07-31",
-      "priorShares": 14239,
-      "change": 2137,
-      "pctOut": 0.029599999999999998,
-      "action": "Bought"
-    },
-    {
       "fundName": "VANGUARD BALANCED INDEX FUND",
       "registrant": "VANGUARD VALLEY FORGE FUNDS",
       "manager": "Vanguard Group",
@@ -3665,6 +3691,19 @@
       "action": "Sold"
     },
     {
+      "fundName": "Victory Growth Fund",
+      "registrant": "Victory Portfolios III",
+      "manager": "",
+      "cik": "908695",
+      "shares": 14818,
+      "value": 4761912,
+      "reportDate": "2026-10-31",
+      "priorShares": null,
+      "change": null,
+      "pctOut": 0.0268,
+      "action": "New"
+    },
+    {
       "fundName": "Mid Cap Growth Portfolio",
       "registrant": "NEUBERGER BERMAN ADVISERS MANAGEMENT TRUST",
       "manager": "Neuberger Berman",
@@ -3676,6 +3715,19 @@
       "change": -738,
       "pctOut": 0.026699999999999998,
       "action": "Sold"
+    },
+    {
+      "fundName": "Schwab U.S. Large-Cap Growth Index Fund",
+      "registrant": "SCHWAB CAPITAL TRUST",
+      "manager": "Charles Schwab",
+      "cik": "904333",
+      "shares": 14713,
+      "value": 4728170,
+      "reportDate": "2026-10-31",
+      "priorShares": 14296,
+      "change": 417,
+      "pctOut": 0.026600000000000002,
+      "action": "Bought"
     },
     {
       "fundName": "AQR Style Premia Alternative Fund",
@@ -3704,17 +3756,17 @@
       "action": "Sold"
     },
     {
-      "fundName": "Schwab U.S. Large-Cap Growth Index Fund",
+      "fundName": "Schwab Fundamental U.S. Small Company Index Fund",
       "registrant": "SCHWAB CAPITAL TRUST",
       "manager": "Charles Schwab",
       "cik": "904333",
-      "shares": 14296,
-      "value": 5094523,
-      "reportDate": "2026-07-31",
-      "priorShares": 15159,
-      "change": -863,
-      "pctOut": 0.025799999999999997,
-      "action": "Sold"
+      "shares": 14491,
+      "value": 4656828,
+      "reportDate": "2026-10-31",
+      "priorShares": 13121,
+      "change": 1370,
+      "pctOut": 0.0262,
+      "action": "Bought"
     },
     {
       "fundName": "STATE STREET SMALL/MID CAP EQUITY INDEX PORTFOLIO",
@@ -3779,19 +3831,6 @@
       "priorShares": 12192,
       "change": 1277,
       "pctOut": 0.024399999999999998,
-      "action": "Bought"
-    },
-    {
-      "fundName": "Schwab Fundamental U.S. Small Company Index Fund",
-      "registrant": "SCHWAB CAPITAL TRUST",
-      "manager": "Charles Schwab",
-      "cik": "904333",
-      "shares": 13121,
-      "value": 4675800,
-      "reportDate": "2026-07-31",
-      "priorShares": 12173,
-      "change": 948,
-      "pctOut": 0.0237,
       "action": "Bought"
     },
     {
@@ -3990,19 +4029,6 @@
       "action": "Sold"
     },
     {
-      "fundName": "Victory 500 Index Fund",
-      "registrant": "Victory Portfolios III",
-      "manager": "",
-      "cik": "908695",
-      "shares": 9975,
-      "value": 3554691,
-      "reportDate": "2026-07-31",
-      "priorShares": 9849,
-      "change": 126,
-      "pctOut": 0.018000000000000002,
-      "action": "Bought"
-    },
-    {
       "fundName": "iShares U.S. Industrials ETF",
       "registrant": "iShares Trust",
       "manager": "BlackRock",
@@ -4027,6 +4053,19 @@
       "change": 0,
       "pctOut": 0.0179,
       "action": "No Change"
+    },
+    {
+      "fundName": "Victory 500 Index Fund",
+      "registrant": "Victory Portfolios III",
+      "manager": "",
+      "cik": "908695",
+      "shares": 9651,
+      "value": 3101445,
+      "reportDate": "2026-10-31",
+      "priorShares": 9975,
+      "change": -324,
+      "pctOut": 0.0174,
+      "action": "Sold"
     },
     {
       "fundName": "Dimensional US Core Equity Market ETF",
@@ -4437,8 +4476,8 @@
       "manager": "Dimensional",
       "cik": "355437",
       "shares": 6817,
-      "value": 2429306,
-      "reportDate": "2026-07-31",
+      "value": 2190711,
+      "reportDate": "2026-10-31",
       "priorShares": 6817,
       "change": 0,
       "pctOut": 0.0123,
@@ -4523,6 +4562,19 @@
       "action": "Bought"
     },
     {
+      "fundName": "JPMORGAN BETABUILDERS U.S. EQUITY ETF",
+      "registrant": "J.P. Morgan Exchange-Traded Fund Trust",
+      "manager": "JPMorgan",
+      "cik": "1485894",
+      "shares": 6160,
+      "value": 1979578,
+      "reportDate": "2026-10-31",
+      "priorShares": 5818,
+      "change": 342,
+      "pctOut": 0.0111,
+      "action": "Bought"
+    },
+    {
       "fundName": "State Street(R) SPDR(R) S&amp;P Kensho Future Security ETF",
       "registrant": "SPDR SERIES TRUST",
       "manager": "State Street",
@@ -4586,19 +4638,6 @@
       "change": 0,
       "pctOut": 0.0107,
       "action": "No Change"
-    },
-    {
-      "fundName": "JPMORGAN BETABUILDERS U.S. EQUITY ETF",
-      "registrant": "J.P. Morgan Exchange-Traded Fund Trust",
-      "manager": "JPMorgan",
-      "cik": "1485894",
-      "shares": 5818,
-      "value": 2073302,
-      "reportDate": "2026-07-31",
-      "priorShares": 5340,
-      "change": 478,
-      "pctOut": 0.0105,
-      "action": "Bought"
     },
     {
       "fundName": "Fidelity Flex 500 Index Fund",
@@ -5217,8 +5256,8 @@
       "manager": "Dimensional",
       "cik": "355437",
       "shares": 2731,
-      "value": 973219,
-      "reportDate": "2026-07-31",
+      "value": 877634,
+      "reportDate": "2026-10-31",
       "priorShares": 2731,
       "change": 0,
       "pctOut": 0.0049,
@@ -5347,8 +5386,8 @@
       "manager": "Dimensional",
       "cik": "355437",
       "shares": 2263,
-      "value": 806443,
-      "reportDate": "2026-07-31",
+      "value": 727238,
+      "reportDate": "2026-10-31",
       "priorShares": 2263,
       "change": 0,
       "pctOut": 0.0041,
@@ -5433,6 +5472,19 @@
       "action": "Sold"
     },
     {
+      "fundName": "DAC 3D Dividend Growth ETF",
+      "registrant": "EA Series Trust",
+      "manager": "",
+      "cik": "1592900",
+      "shares": 1922,
+      "value": 617654,
+      "reportDate": "2026-10-30",
+      "priorShares": 1730,
+      "change": 192,
+      "pctOut": 0.0034999999999999996,
+      "action": "Bought"
+    },
+    {
       "fundName": "WBI BullBear Quality 3000 ETF",
       "registrant": "Absolute Shares Trust",
       "manager": "",
@@ -5494,19 +5546,6 @@
       "reportDate": "2026-07-31",
       "priorShares": 1686,
       "change": 49,
-      "pctOut": 0.0031000000000000003,
-      "action": "Bought"
-    },
-    {
-      "fundName": "DAC 3D Dividend Growth ETF",
-      "registrant": "EA Series Trust",
-      "manager": "",
-      "cik": "1592900",
-      "shares": 1730,
-      "value": 616503,
-      "reportDate": "2026-07-31",
-      "priorShares": 1697,
-      "change": 33,
       "pctOut": 0.0031000000000000003,
       "action": "Bought"
     },
@@ -5810,19 +5849,6 @@
       "action": "No Change"
     },
     {
-      "fundName": "FlexShares Morningstar US Market Factor Tilt Index Fund",
-      "registrant": "FlexShares Trust",
-      "manager": "Northern Trust",
-      "cik": "1491978",
-      "shares": 1169,
-      "value": 416585,
-      "reportDate": "2026-07-31",
-      "priorShares": 1113,
-      "change": 56,
-      "pctOut": 0.0021,
-      "action": "Bought"
-    },
-    {
       "fundName": "iShares MSCI USA Size Factor ETF",
       "registrant": "iShares Trust",
       "manager": "BlackRock",
@@ -5834,6 +5860,19 @@
       "change": 208,
       "pctOut": 0.0021,
       "action": "Bought"
+    },
+    {
+      "fundName": "Northern Trust Morningstar US Market Factor Tilt ETF",
+      "registrant": "FlexShares Trust",
+      "manager": "Northern Trust",
+      "cik": "1491978",
+      "shares": 1162,
+      "value": 373420,
+      "reportDate": "2026-10-31",
+      "priorShares": 1169,
+      "change": -7,
+      "pctOut": 0.0021,
+      "action": "Sold"
     },
     {
       "fundName": "Calvert US Mid-Cap Core Responsible Index ETF",
@@ -6387,12 +6426,12 @@
       "manager": "T. Rowe Price",
       "cik": "1571768",
       "shares": 653,
-      "value": 232703,
-      "reportDate": "2026-07-31",
-      "priorShares": 17,
-      "change": 636,
+      "value": 209848,
+      "reportDate": "2026-10-31",
+      "priorShares": 653,
+      "change": 0,
       "pctOut": 0.0012000000000000001,
-      "action": "Bought"
+      "action": "No Change"
     },
     {
       "fundName": "Nuveen Life Stock Index Fund",
@@ -6551,6 +6590,19 @@
       "action": "No Change"
     },
     {
+      "fundName": "JLens 500 Jewish Advocacy U.S. ETF",
+      "registrant": "EA Series Trust",
+      "manager": "",
+      "cik": "1592900",
+      "shares": 445,
+      "value": 143005,
+      "reportDate": "2026-10-30",
+      "priorShares": 427,
+      "change": 18,
+      "pctOut": 0.0007999999999999999,
+      "action": "Bought"
+    },
+    {
       "fundName": "MoA Large Cap Growth Index Fund",
       "registrant": "MoA Funds Corp",
       "manager": "",
@@ -6575,19 +6627,6 @@
       "change": 0,
       "pctOut": 0.0007999999999999999,
       "action": "No Change"
-    },
-    {
-      "fundName": "JLens 500 Jewish Advocacy U.S. ETF",
-      "registrant": "EA Series Trust",
-      "manager": "",
-      "cik": "1592900",
-      "shares": 427,
-      "value": 152166,
-      "reportDate": "2026-07-31",
-      "priorShares": 384,
-      "change": 43,
-      "pctOut": 0.0007999999999999999,
-      "action": "Bought"
     },
     {
       "fundName": "Invesco Nasdaq Free Cash Flow Achievers ETF",
@@ -6621,8 +6660,8 @@
       "manager": "",
       "cik": "351601",
       "shares": 402,
-      "value": 143257,
-      "reportDate": "2026-07-31",
+      "value": 129187,
+      "reportDate": "2026-10-31",
       "priorShares": 402,
       "change": 0,
       "pctOut": 0.0007,
@@ -7342,6 +7381,19 @@
       "change": 0,
       "pctOut": 0.00009999999999999999,
       "action": "No Change"
+    },
+    {
+      "fundName": "CG Flagship Equity ETF",
+      "registrant": "EA Series Trust",
+      "manager": "",
+      "cik": "1592900",
+      "shares": 45,
+      "value": 14461,
+      "reportDate": "2026-10-30",
+      "priorShares": null,
+      "change": null,
+      "pctOut": 0.00009999999999999999,
+      "action": "New"
     },
     {
       "fundName": "Voya VACS Series LCC Fund",

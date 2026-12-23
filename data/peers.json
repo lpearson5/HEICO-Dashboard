@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22T19:15:35.955Z",
+  "lastUpdated": "2026-12-23T17:51:45.437Z",
   "peers": [
     {
       "name": "RTX Corp.",
@@ -636,12 +636,6 @@
           "value": 363207941
         },
         {
-          "fund": "JPMorgan Trust I",
-          "manager": "JPMorgan",
-          "shares": 1555815,
-          "value": 351894237
-        },
-        {
           "fund": "Fidelity Rutland Square Trust II",
           "manager": "FMR (Fidelity)",
           "shares": 1328836,
@@ -682,6 +676,12 @@
           "manager": "MFS",
           "shares": 726074,
           "value": 177851826
+        },
+        {
+          "fund": "FIDELITY SELECT PORTFOLIOS",
+          "manager": "FMR (Fidelity)",
+          "shares": 722500,
+          "value": 176976375
         }
       ]
     },
@@ -1136,8 +1136,8 @@
         {
           "fund": "SCHWAB CAPITAL TRUST",
           "manager": "Charles Schwab",
-          "shares": 103723,
-          "value": 67997687
+          "shares": 104251,
+          "value": 68621136
         }
       ]
     },
@@ -1284,12 +1284,6 @@
           "value": 68067697
         },
         {
-          "fund": "Federated Hermes Equity Funds",
-          "manager": "",
-          "shares": 924500,
-          "value": 63282025
-        },
-        {
           "fund": "T. Rowe Price Equity Funds, Inc.",
           "manager": "T. Rowe Price",
           "shares": 916906,
@@ -1330,6 +1324,12 @@
           "manager": "JPMorgan",
           "shares": 417599,
           "value": 25690690
+        },
+        {
+          "fund": "Federated Hermes Equity Funds",
+          "manager": "",
+          "shares": 405000,
+          "value": 25154550
         },
         {
           "fund": "BARON SELECT FUNDS",
@@ -1530,12 +1530,6 @@
           "value": 38444731
         },
         {
-          "fund": "Federated Hermes Equity Funds",
-          "manager": "",
-          "shares": 641700,
-          "value": 34844310
-        },
-        {
           "fund": "MFS SERIES TRUST IV",
           "manager": "MFS",
           "shares": 592781,
@@ -1566,12 +1560,6 @@
           "value": 25460100
         },
         {
-          "fund": "FRANKLIN STRATEGIC SERIES",
-          "manager": "Franklin Resources",
-          "shares": 431768,
-          "value": 23445002
-        },
-        {
           "fund": "AIM COUNSELOR SERIES TRUST (INVESCO COUNSELOR SERIES TRUST)",
           "manager": "Invesco",
           "shares": 475845,
@@ -1594,6 +1582,18 @@
           "manager": "",
           "shares": 309750,
           "value": 15298553
+        },
+        {
+          "fund": "JPMorgan Trust I",
+          "manager": "JPMorgan",
+          "shares": 304494,
+          "value": 15038959
+        },
+        {
+          "fund": "Federated Hermes Equity Funds",
+          "manager": "",
+          "shares": 274559,
+          "value": 13953088
         }
       ]
     },

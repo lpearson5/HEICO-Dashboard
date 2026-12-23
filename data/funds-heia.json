@@ -2,15 +2,15 @@
   "ticker": "HEIA",
   "cusip": "422806208",
   "sharesOutstanding": 84548178,
-  "lastUpdated": "2026-12-22T19:15:35.955Z",
+  "lastUpdated": "2026-12-23T17:51:45.437Z",
   "summary": {
     "funds": 352,
-    "totalShares": 27741789,
-    "pctOut": 32.811800000000005,
+    "totalShares": 27785528,
+    "pctOut": 32.8635,
     "newFunds": 15,
     "sellouts": 31,
     "linkedManagers": 24,
-    "linkedShares": 23427309
+    "linkedShares": 23475027
   },
   "newHolders": [
     {
@@ -868,7 +868,7 @@
     {
       "manager": "JPMorgan",
       "fundCount": 6,
-      "shares": 1168320,
+      "shares": 1168951,
       "funds": [
         {
           "fundName": "JPMorgan Mid Cap Growth Fund",
@@ -888,7 +888,7 @@
         },
         {
           "fundName": "JPMORGAN BETABUILDERS U.S. EQUITY ETF",
-          "shares": 10724
+          "shares": 11355
         },
         {
           "fundName": "JPMorgan Fundamental Data Science Mid Core ETF",
@@ -931,44 +931,21 @@
       ]
     },
     {
-      "manager": "Baron Capital",
-      "fundCount": 4,
-      "shares": 212068,
-      "funds": [
-        {
-          "fundName": "Baron Partners Fund",
-          "shares": 116875
-        },
-        {
-          "fundName": "Baron Durable Advantage Fund",
-          "shares": 63732
-        },
-        {
-          "fundName": "Baron First Principles ETF",
-          "shares": 30743
-        },
-        {
-          "fundName": "Baron Global Durable Advantage ETF",
-          "shares": 718
-        }
-      ]
-    },
-    {
       "manager": "Dimensional",
       "fundCount": 14,
-      "shares": 184049,
+      "shares": 231433,
       "funds": [
+        {
+          "fundName": "U.S. CORE EQUITY 2 PORTFOLIO",
+          "shares": 83777
+        },
         {
           "fundName": "Dimensional U.S. Core Equity 2 ETF",
           "shares": 44286
         },
         {
-          "fundName": "U.S. CORE EQUITY 2 PORTFOLIO",
-          "shares": 39491
-        },
-        {
           "fundName": "U.S. CORE EQUITY 1 PORTFOLIO",
-          "shares": 34159
+          "shares": 37257
         },
         {
           "fundName": "Dimensional U.S. Equity Market ETF",
@@ -1013,6 +990,29 @@
         {
           "fundName": "Dimensional US Large Cap Vector ETF",
           "shares": 126
+        }
+      ]
+    },
+    {
+      "manager": "Baron Capital",
+      "fundCount": 4,
+      "shares": 212068,
+      "funds": [
+        {
+          "fundName": "Baron Partners Fund",
+          "shares": 116875
+        },
+        {
+          "fundName": "Baron Durable Advantage Fund",
+          "shares": 63732
+        },
+        {
+          "fundName": "Baron First Principles ETF",
+          "shares": 30743
+        },
+        {
+          "fundName": "Baron Global Durable Advantage ETF",
+          "shares": 718
         }
       ]
     },
@@ -1306,11 +1306,11 @@
     {
       "manager": "Northern Trust",
       "fundCount": 1,
-      "shares": 1710,
+      "shares": 1413,
       "funds": [
         {
-          "fundName": "FlexShares Morningstar US Market Factor Tilt Index Fund",
-          "shares": 1710
+          "fundName": "Northern Trust Morningstar US Market Factor Tilt ETF",
+          "shares": 1413
         }
       ]
     },
@@ -1965,6 +1965,19 @@
       "action": "No Change"
     },
     {
+      "fundName": "U.S. CORE EQUITY 2 PORTFOLIO",
+      "registrant": "DFA INVESTMENT DIMENSIONS GROUP INC",
+      "manager": "Dimensional",
+      "cik": "355437",
+      "shares": 83777,
+      "value": 19999245,
+      "reportDate": "2026-10-31",
+      "priorShares": 39491,
+      "change": 44286,
+      "pctOut": 0.0991,
+      "action": "Bought"
+    },
+    {
       "fundName": "Bridge Builder Small/Mid Cap Growth Fund",
       "registrant": "Bridge Builder Trust",
       "manager": "",
@@ -2394,17 +2407,17 @@
       "action": "No Change"
     },
     {
-      "fundName": "U.S. CORE EQUITY 2 PORTFOLIO",
+      "fundName": "U.S. CORE EQUITY 1 PORTFOLIO",
       "registrant": "DFA INVESTMENT DIMENSIONS GROUP INC",
       "manager": "Dimensional",
       "cik": "355437",
-      "shares": 39491,
-      "value": 10160244,
-      "reportDate": "2026-07-31",
-      "priorShares": 39491,
-      "change": 0,
-      "pctOut": 0.046700000000000005,
-      "action": "No Change"
+      "shares": 37257,
+      "value": 8893991,
+      "reportDate": "2026-10-31",
+      "priorShares": 34159,
+      "change": 3098,
+      "pctOut": 0.0441,
+      "action": "Bought"
     },
     {
       "fundName": "DF DENT MIDCAP GROWTH FUND",
@@ -2417,32 +2430,6 @@
       "priorShares": 41619,
       "change": -4635,
       "pctOut": 0.0437,
-      "action": "Sold"
-    },
-    {
-      "fundName": "Victory Growth Fund",
-      "registrant": "Victory Portfolios III",
-      "manager": "",
-      "cik": "908695",
-      "shares": 36247,
-      "value": 9325628,
-      "reportDate": "2026-07-31",
-      "priorShares": 37701,
-      "change": -1454,
-      "pctOut": 0.0429,
-      "action": "Sold"
-    },
-    {
-      "fundName": "Victory Aggressive Growth Fund",
-      "registrant": "Victory Portfolios III",
-      "manager": "",
-      "cik": "908695",
-      "shares": 35422,
-      "value": 9113372,
-      "reportDate": "2026-07-31",
-      "priorShares": 35980,
-      "change": -558,
-      "pctOut": 0.0419,
       "action": "Sold"
     },
     {
@@ -2459,17 +2446,30 @@
       "action": "No Change"
     },
     {
-      "fundName": "U.S. CORE EQUITY 1 PORTFOLIO",
-      "registrant": "DFA INVESTMENT DIMENSIONS GROUP INC",
-      "manager": "Dimensional",
-      "cik": "355437",
-      "shares": 34159,
-      "value": 8788428,
-      "reportDate": "2026-07-31",
-      "priorShares": 34159,
-      "change": 0,
+      "fundName": "Victory Growth Fund",
+      "registrant": "Victory Portfolios III",
+      "manager": "",
+      "cik": "908695",
+      "shares": 34136,
+      "value": 8148946,
+      "reportDate": "2026-10-31",
+      "priorShares": 36247,
+      "change": -2111,
       "pctOut": 0.0404,
-      "action": "No Change"
+      "action": "Sold"
+    },
+    {
+      "fundName": "Victory Aggressive Growth Fund",
+      "registrant": "Victory Portfolios III",
+      "manager": "",
+      "cik": "908695",
+      "shares": 34037,
+      "value": 8125313,
+      "reportDate": "2026-10-31",
+      "priorShares": 35422,
+      "change": -1385,
+      "pctOut": 0.040299999999999996,
+      "action": "Sold"
     },
     {
       "fundName": "Morgan Stanley Pathway Large Cap Equity ETF",
@@ -2862,19 +2862,6 @@
       "action": "Bought"
     },
     {
-      "fundName": "Victory 500 Index Fund",
-      "registrant": "Victory Portfolios III",
-      "manager": "",
-      "cik": "908695",
-      "shares": 17969,
-      "value": 4623064,
-      "reportDate": "2026-07-31",
-      "priorShares": 17904,
-      "change": 65,
-      "pctOut": 0.0213,
-      "action": "Bought"
-    },
-    {
       "fundName": "iShares U.S. Industrials ETF",
       "registrant": "iShares Trust",
       "manager": "BlackRock",
@@ -2884,6 +2871,19 @@
       "reportDate": "2026-07-31",
       "priorShares": 18878,
       "change": -1378,
+      "pctOut": 0.0207,
+      "action": "Sold"
+    },
+    {
+      "fundName": "Victory 500 Index Fund",
+      "registrant": "Victory Portfolios III",
+      "manager": "",
+      "cik": "908695",
+      "shares": 17486,
+      "value": 4174258,
+      "reportDate": "2026-10-31",
+      "priorShares": 17969,
+      "change": -483,
       "pctOut": 0.0207,
       "action": "Sold"
     },
@@ -3135,13 +3135,26 @@
       "action": "Sold"
     },
     {
+      "fundName": "JPMORGAN BETABUILDERS U.S. EQUITY ETF",
+      "registrant": "J.P. Morgan Exchange-Traded Fund Trust",
+      "manager": "JPMorgan",
+      "cik": "1485894",
+      "shares": 11355,
+      "value": 2710666,
+      "reportDate": "2026-10-31",
+      "priorShares": 10724,
+      "change": 631,
+      "pctOut": 0.0134,
+      "action": "Bought"
+    },
+    {
       "fundName": "U.S. Sustainability Core 1 Portfolio",
       "registrant": "DFA INVESTMENT DIMENSIONS GROUP INC",
       "manager": "Dimensional",
       "cik": "355437",
       "shares": 11151,
-      "value": 2868929,
-      "reportDate": "2026-07-31",
+      "value": 2661967,
+      "reportDate": "2026-10-31",
       "priorShares": 11151,
       "change": 0,
       "pctOut": 0.013200000000000002,
@@ -3198,19 +3211,6 @@
       "change": -13,
       "pctOut": 0.0127,
       "action": "Sold"
-    },
-    {
-      "fundName": "JPMORGAN BETABUILDERS U.S. EQUITY ETF",
-      "registrant": "J.P. Morgan Exchange-Traded Fund Trust",
-      "manager": "JPMorgan",
-      "cik": "1485894",
-      "shares": 10724,
-      "value": 2759071,
-      "reportDate": "2026-07-31",
-      "priorShares": 9724,
-      "change": 1000,
-      "pctOut": 0.0127,
-      "action": "Bought"
     },
     {
       "fundName": "BlackRock Advantage Large Cap Growth Fund",
@@ -3777,8 +3777,8 @@
       "manager": "Dimensional",
       "cik": "355437",
       "shares": 4226,
-      "value": 1087265,
-      "reportDate": "2026-07-31",
+      "value": 1008831,
+      "reportDate": "2026-10-31",
       "priorShares": 4226,
       "change": 0,
       "pctOut": 0.005,
@@ -4063,8 +4063,8 @@
       "manager": "Dimensional",
       "cik": "355437",
       "shares": 2448,
-      "value": 629821,
-      "reportDate": "2026-07-31",
+      "value": 584387,
+      "reportDate": "2026-10-31",
       "priorShares": 2448,
       "change": 0,
       "pctOut": 0.0029,
@@ -4331,19 +4331,6 @@
       "action": "No Change"
     },
     {
-      "fundName": "FlexShares Morningstar US Market Factor Tilt Index Fund",
-      "registrant": "FlexShares Trust",
-      "manager": "Northern Trust",
-      "cik": "1491978",
-      "shares": 1710,
-      "value": 439949,
-      "reportDate": "2026-07-31",
-      "priorShares": 1630,
-      "change": 80,
-      "pctOut": 0.002,
-      "action": "Bought"
-    },
-    {
       "fundName": "LVIP Dimensional U.S. Core Equity 1 Fund",
       "registrant": "LINCOLN VARIABLE INSURANCE PRODUCTS TRUST",
       "manager": "FMR (Fidelity)",
@@ -4498,6 +4485,19 @@
       "change": 237,
       "pctOut": 0.0017,
       "action": "Bought"
+    },
+    {
+      "fundName": "Northern Trust Morningstar US Market Factor Tilt ETF",
+      "registrant": "FlexShares Trust",
+      "manager": "Northern Trust",
+      "cik": "1491978",
+      "shares": 1413,
+      "value": 337311,
+      "reportDate": "2026-10-31",
+      "priorShares": 1710,
+      "change": -297,
+      "pctOut": 0.0017,
+      "action": "Sold"
     },
     {
       "fundName": "Strive 500 ETF",
@@ -4960,8 +4960,8 @@
       "manager": "",
       "cik": "351601",
       "shares": 621,
-      "value": 159771,
-      "reportDate": "2026-07-31",
+      "value": 148245,
+      "reportDate": "2026-10-31",
       "priorShares": 621,
       "change": 0,
       "pctOut": 0.0007,
@@ -5441,8 +5441,8 @@
       "manager": "",
       "cik": "351601",
       "shares": 218,
-      "value": 56087,
-      "reportDate": "2026-07-31",
+      "value": 52041,
+      "reportDate": "2026-10-31",
       "priorShares": 218,
       "change": 0,
       "pctOut": 0.00030000000000000003,
