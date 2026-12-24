@@ -2,15 +2,15 @@
   "ticker": "HEIA",
   "cusip": "422806208",
   "sharesOutstanding": 84548178,
-  "lastUpdated": "2026-12-23T17:51:45.437Z",
+  "lastUpdated": "2026-12-24T17:41:49.644Z",
   "summary": {
-    "funds": 352,
-    "totalShares": 27785528,
-    "pctOut": 32.8635,
-    "newFunds": 15,
+    "funds": 353,
+    "totalShares": 27556302,
+    "pctOut": 32.5924,
+    "newFunds": 16,
     "sellouts": 31,
     "linkedManagers": 24,
-    "linkedShares": 23475027
+    "linkedShares": 23247623
   },
   "newHolders": [
     {
@@ -24,6 +24,19 @@
       "priorShares": null,
       "change": null,
       "pctOut": 0.1048,
+      "action": "New"
+    },
+    {
+      "fundName": "iShares ESG Optimized MSCI USA ETF",
+      "registrant": "iShares Trust",
+      "manager": "BlackRock",
+      "cik": "1100663",
+      "shares": 15559,
+      "value": 3714244,
+      "reportDate": "2026-10-31",
+      "priorShares": null,
+      "change": null,
+      "pctOut": 0.0184,
       "action": "New"
     },
     {
@@ -432,7 +445,7 @@
     {
       "manager": "Vanguard Group",
       "fundCount": 18,
-      "shares": 8348128,
+      "shares": 8342768,
       "funds": [
         {
           "fundName": "VANGUARD MORNINGSTAR TOTAL STOCK MARKET INDEX FUND",
@@ -456,7 +469,7 @@
         },
         {
           "fundName": "VANGUARD DIVIDEND APPRECIATION INDEX FUND",
-          "shares": 439066
+          "shares": 428875
         },
         {
           "fundName": "VANGUARD EXPLORER FUND",
@@ -476,7 +489,7 @@
         },
         {
           "fundName": "VANGUARD TOTAL WORLD STOCK INDEX FUND",
-          "shares": 64391
+          "shares": 69222
         },
         {
           "fundName": "VANGUARD MORNINGSTAR INSTITUTIONAL TOTAL STOCK MARKET INDEX FUND",
@@ -511,11 +524,11 @@
     {
       "manager": "Principal",
       "fundCount": 7,
-      "shares": 5498585,
+      "shares": 5247929,
       "funds": [
         {
           "fundName": "MidCap Fund",
-          "shares": 4743022
+          "shares": 4472178
         },
         {
           "fundName": "Blue Chip Fund",
@@ -527,7 +540,7 @@
         },
         {
           "fundName": "LargeCap Growth Fund I",
-          "shares": 43476
+          "shares": 63664
         },
         {
           "fundName": "Principal Focused Blue Chip ETF",
@@ -546,7 +559,7 @@
     {
       "manager": "FMR (Fidelity)",
       "fundCount": 39,
-      "shares": 4510119,
+      "shares": 4530165,
       "funds": [
         {
           "fundName": "Fidelity Magellan Fund",
@@ -566,7 +579,7 @@
         },
         {
           "fundName": "Fidelity Mid Cap Index Fund",
-          "shares": 285586
+          "shares": 284892
         },
         {
           "fundName": "Fidelity Total Market Index Fund",
@@ -578,15 +591,15 @@
         },
         {
           "fundName": "Fidelity Large Cap Growth Index Fund",
-          "shares": 99238
+          "shares": 114804
+        },
+        {
+          "fundName": "Fidelity Advisor Industrials Fund",
+          "shares": 106000
         },
         {
           "fundName": "Fidelity Advisor Stock Selector Mid Cap Fund",
           "shares": 97313
-        },
-        {
-          "fundName": "Fidelity Advisor Industrials Fund",
-          "shares": 85200
         },
         {
           "fundName": "Fidelity Mid Cap Growth Index Fund",
@@ -597,12 +610,12 @@
           "shares": 53842
         },
         {
-          "fundName": "Fidelity Disciplined Equity Fund",
-          "shares": 52058
+          "fundName": "Fidelity ZERO Total Market Index Fund",
+          "shares": 41734
         },
         {
-          "fundName": "Fidelity ZERO Total Market Index Fund",
-          "shares": 40537
+          "fundName": "Fidelity Disciplined Equity Fund",
+          "shares": 34558
         },
         {
           "fundName": "Fidelity Growth Strategies Fund",
@@ -610,7 +623,7 @@
         },
         {
           "fundName": "Fidelity MSCI Industrials Index ETF",
-          "shares": 24850
+          "shares": 26278
         },
         {
           "fundName": "Nomura VIP Mid Cap Growth Series",
@@ -618,7 +631,7 @@
         },
         {
           "fundName": "Fidelity ZERO Large Cap Index Fund",
-          "shares": 22173
+          "shares": 21843
         },
         {
           "fundName": "Fidelity Founders Fund",
@@ -638,7 +651,7 @@
         },
         {
           "fundName": "Fidelity Magellan ETF",
-          "shares": 12774
+          "shares": 12429
         },
         {
           "fundName": "Fidelity Trend Fund",
@@ -654,7 +667,7 @@
         },
         {
           "fundName": "Fidelity Series Large Cap Growth Index Fund",
-          "shares": 5944
+          "shares": 5868
         },
         {
           "fundName": "Guardian Select Mid Cap Core VIP Fund",
@@ -708,8 +721,8 @@
     },
     {
       "manager": "BlackRock",
-      "fundCount": 38,
-      "shares": 2162622,
+      "fundCount": 39,
+      "shares": 2179510,
       "funds": [
         {
           "fundName": "iShares U.S. Aerospace &amp; Defense ETF",
@@ -737,7 +750,7 @@
         },
         {
           "fundName": "iShares Morningstar Mid-Cap Growth ETF",
-          "shares": 41743
+          "shares": 43785
         },
         {
           "fundName": "iShares Disciplined Volatility Equity Active ETF",
@@ -749,7 +762,7 @@
         },
         {
           "fundName": "iShares MSCI ACWI ETF",
-          "shares": 23874
+          "shares": 23744
         },
         {
           "fundName": "iShares Russell 3000 ETF",
@@ -757,7 +770,11 @@
         },
         {
           "fundName": "iShares U.S. Industrials ETF",
-          "shares": 17500
+          "shares": 16809
+        },
+        {
+          "fundName": "iShares ESG Optimized MSCI USA ETF",
+          "shares": 15559
         },
         {
           "fundName": "BlackRock Sustainable Aware Advantage Large Cap Core Fund",
@@ -768,16 +785,16 @@
           "shares": 13825
         },
         {
+          "fundName": "iShares Morningstar Mid-Cap ETF",
+          "shares": 9333
+        },
+        {
           "fundName": "BlackRock Advantage Large Cap Growth Fund",
           "shares": 9309
         },
         {
           "fundName": "Global Atlantic BlackRock Disciplined Mid Cap Growth Portfolio",
           "shares": 9175
-        },
-        {
-          "fundName": "iShares Morningstar Mid-Cap ETF",
-          "shares": 8943
         },
         {
           "fundName": "iShares MSCI USA Equal Weighted ETF",
@@ -788,12 +805,12 @@
           "shares": 8891
         },
         {
-          "fundName": "iShares Morningstar Growth ETF",
-          "shares": 7763
-        },
-        {
           "fundName": "iShares Core Dividend Growth ETF",
           "shares": 7729
+        },
+        {
+          "fundName": "iShares Morningstar Growth ETF",
+          "shares": 7595
         },
         {
           "fundName": "iShares MSCI World ETF",
@@ -809,11 +826,11 @@
         },
         {
           "fundName": "iShares Dow Jones U.S. ETF",
-          "shares": 3329
+          "shares": 3164
         },
         {
           "fundName": "iShares MSCI USA Size Factor ETF",
-          "shares": 2050
+          "shares": 2115
         },
         {
           "fundName": "BlackRock Advantage Large Cap Core Portfolio",
@@ -849,7 +866,7 @@
         },
         {
           "fundName": "iShares MSCI Kokusai ETF",
-          "shares": 239
+          "shares": 225
         },
         {
           "fundName": "BlackRock Balanced Fund, Inc.",
@@ -918,11 +935,11 @@
     {
       "manager": "Hartford",
       "fundCount": 2,
-      "shares": 271144,
+      "shares": 262839,
       "funds": [
         {
           "fundName": "THE HARTFORD MIDCAP FUND",
-          "shares": 223941
+          "shares": 215636
         },
         {
           "fundName": "HARTFORD MIDCAP HLS FUND",
@@ -1295,11 +1312,11 @@
     {
       "manager": "Janus Henderson",
       "fundCount": 1,
-      "shares": 1918,
+      "shares": 1901,
       "funds": [
         {
           "fundName": "Janus Henderson Mid Cap Growth Alpha ETF",
-          "shares": 1918
+          "shares": 1901
         }
       ]
     },
@@ -1332,12 +1349,12 @@
       "registrant": "Principal Funds, Inc",
       "manager": "Principal",
       "cik": "898745",
-      "shares": 4743022,
-      "value": 1220284700,
-      "reportDate": "2026-07-31",
-      "priorShares": 6152962,
-      "change": -1409940,
-      "pctOut": 5.6098,
+      "shares": 4472178,
+      "value": 1067598332,
+      "reportDate": "2026-10-31",
+      "priorShares": 4743022,
+      "change": -270844,
+      "pctOut": 5.289499999999999,
       "action": "Sold"
     },
     {
@@ -1475,13 +1492,13 @@
       "registrant": "VANGUARD SPECIALIZED FUNDS",
       "manager": "Vanguard Group",
       "cik": "734383",
-      "shares": 439066,
-      "value": 112962900,
-      "reportDate": "2026-07-31",
-      "priorShares": 435566,
-      "change": 3500,
-      "pctOut": 0.5193,
-      "action": "Bought"
+      "shares": 428875,
+      "value": 102381040,
+      "reportDate": "2026-10-31",
+      "priorShares": 439066,
+      "change": -10191,
+      "pctOut": 0.5073,
+      "action": "Sold"
     },
     {
       "fundName": "iShares Russell Mid-Cap Growth ETF",
@@ -1579,13 +1596,13 @@
       "registrant": "Fidelity Salem Street Trust",
       "manager": "FMR (Fidelity)",
       "cik": "35315",
-      "shares": 285586,
-      "value": 73475566,
-      "reportDate": "2026-07-31",
-      "priorShares": 277757,
-      "change": 7829,
-      "pctOut": 0.3378,
-      "action": "Bought"
+      "shares": 284892,
+      "value": 68009418,
+      "reportDate": "2026-10-31",
+      "priorShares": 285586,
+      "change": -694,
+      "pctOut": 0.337,
+      "action": "Sold"
     },
     {
       "fundName": "iShares Russell 1000 Growth ETF",
@@ -1658,8 +1675,8 @@
       "manager": "Vanguard Group",
       "cik": "34066",
       "shares": 229254,
-      "value": 58982469,
-      "reportDate": "2026-07-31",
+      "value": 54727515,
+      "reportDate": "2026-10-31",
       "priorShares": 229254,
       "change": 0,
       "pctOut": 0.2712,
@@ -1670,12 +1687,12 @@
       "registrant": "HARTFORD MUTUAL FUNDS, INC",
       "manager": "Hartford",
       "cik": "1006415",
-      "shares": 223941,
-      "value": 57615540,
-      "reportDate": "2026-07-31",
-      "priorShares": 233173,
-      "change": -9232,
-      "pctOut": 0.26489999999999997,
+      "shares": 215636,
+      "value": 51476626,
+      "reportDate": "2026-10-31",
+      "priorShares": 223941,
+      "change": -8305,
+      "pctOut": 0.255,
       "action": "Sold"
     },
     {
@@ -1848,6 +1865,19 @@
       "action": "No Change"
     },
     {
+      "fundName": "Fidelity Large Cap Growth Index Fund",
+      "registrant": "Fidelity Salem Street Trust",
+      "manager": "FMR (Fidelity)",
+      "cik": "35315",
+      "shares": 114804,
+      "value": 27406011,
+      "reportDate": "2026-10-31",
+      "priorShares": 99238,
+      "change": 15566,
+      "pctOut": 0.1358,
+      "action": "Bought"
+    },
+    {
       "fundName": "JPMorgan Mid Cap Equity Fund",
       "registrant": "JPMorgan Trust I",
       "manager": "JPMorgan",
@@ -1887,17 +1917,17 @@
       "action": "Bought"
     },
     {
-      "fundName": "Fidelity Large Cap Growth Index Fund",
-      "registrant": "Fidelity Salem Street Trust",
+      "fundName": "Fidelity Advisor Industrials Fund",
+      "registrant": "Fidelity Advisor Series VII",
       "manager": "FMR (Fidelity)",
-      "cik": "35315",
-      "shares": 99238,
-      "value": 25531953,
-      "reportDate": "2026-07-31",
-      "priorShares": 106403,
-      "change": -7165,
-      "pctOut": 0.11739999999999999,
-      "action": "Sold"
+      "cik": "315700",
+      "shares": 106000,
+      "value": 25304320,
+      "reportDate": "2026-10-31",
+      "priorShares": 85200,
+      "change": 20800,
+      "pctOut": 0.12539999999999998,
+      "action": "Bought"
     },
     {
       "fundName": "Fidelity Advisor Stock Selector Mid Cap Fund",
@@ -1950,19 +1980,6 @@
       "change": null,
       "pctOut": 0.1048,
       "action": "New"
-    },
-    {
-      "fundName": "Fidelity Advisor Industrials Fund",
-      "registrant": "Fidelity Advisor Series VII",
-      "manager": "FMR (Fidelity)",
-      "cik": "315700",
-      "shares": 85200,
-      "value": 21920256,
-      "reportDate": "2026-07-31",
-      "priorShares": 85200,
-      "change": 0,
-      "pctOut": 0.1008,
-      "action": "No Change"
     },
     {
       "fundName": "U.S. CORE EQUITY 2 PORTFOLIO",
@@ -2043,6 +2060,19 @@
       "action": "No Change"
     },
     {
+      "fundName": "VANGUARD TOTAL WORLD STOCK INDEX FUND",
+      "registrant": "VANGUARD INTERNATIONAL EQUITY INDEX FUNDS",
+      "manager": "Vanguard Group",
+      "cik": "857489",
+      "shares": 69222,
+      "value": 16524676,
+      "reportDate": "2026-10-31",
+      "priorShares": 64391,
+      "change": 4831,
+      "pctOut": 0.0819,
+      "action": "Bought"
+    },
+    {
       "fundName": "Mid Cap Growth Stock Portfolio",
       "registrant": "NORTHWESTERN MUTUAL SERIES FUND INC",
       "manager": "",
@@ -2069,19 +2099,6 @@
       "action": "Sold"
     },
     {
-      "fundName": "VANGUARD TOTAL WORLD STOCK INDEX FUND",
-      "registrant": "VANGUARD INTERNATIONAL EQUITY INDEX FUNDS",
-      "manager": "Vanguard Group",
-      "cik": "857489",
-      "shares": 64391,
-      "value": 16566516,
-      "reportDate": "2026-07-31",
-      "priorShares": 51081,
-      "change": 13310,
-      "pctOut": 0.0762,
-      "action": "Bought"
-    },
-    {
       "fundName": "Allspring Opportunity Fund",
       "registrant": "ALLSPRING FUNDS TRUST",
       "manager": "",
@@ -2106,6 +2123,19 @@
       "change": 0,
       "pctOut": 0.0754,
       "action": "No Change"
+    },
+    {
+      "fundName": "LargeCap Growth Fund I",
+      "registrant": "Principal Funds, Inc",
+      "manager": "Principal",
+      "cik": "898745",
+      "shares": 63664,
+      "value": 15197870,
+      "reportDate": "2026-10-31",
+      "priorShares": 43476,
+      "change": 20188,
+      "pctOut": 0.07529999999999999,
+      "action": "Bought"
     },
     {
       "fundName": "Nuveen Equity Index Fund",
@@ -2145,19 +2175,6 @@
       "change": 4706,
       "pctOut": 0.06369999999999999,
       "action": "Bought"
-    },
-    {
-      "fundName": "Fidelity Disciplined Equity Fund",
-      "registrant": "Fidelity Capital Trust",
-      "manager": "FMR (Fidelity)",
-      "cik": "275309",
-      "shares": 52058,
-      "value": 13393482,
-      "reportDate": "2026-07-31",
-      "priorShares": 52058,
-      "change": 0,
-      "pctOut": 0.0616,
-      "action": "No Change"
     },
     {
       "fundName": "ALGER CAPITAL APPRECIATION FUND",
@@ -2225,19 +2242,6 @@
       "action": "No Change"
     },
     {
-      "fundName": "Nationwide Geneva Mid Cap Growth Fund",
-      "registrant": "Nationwide Mutual Funds",
-      "manager": "",
-      "cik": "1048702",
-      "shares": 46601,
-      "value": 11989505,
-      "reportDate": "2026-07-31",
-      "priorShares": 47171,
-      "change": -570,
-      "pctOut": 0.055099999999999996,
-      "action": "Sold"
-    },
-    {
       "fundName": "Large Cap Index Master Portfolio",
       "registrant": "Master Investment Portfolio",
       "manager": "",
@@ -2249,6 +2253,19 @@
       "change": 0,
       "pctOut": 0.0531,
       "action": "No Change"
+    },
+    {
+      "fundName": "Nationwide Geneva Mid Cap Growth Fund",
+      "registrant": "Nationwide Mutual Funds",
+      "manager": "",
+      "cik": "1048702",
+      "shares": 44829,
+      "value": 10701579,
+      "reportDate": "2026-10-31",
+      "priorShares": 46601,
+      "change": -1772,
+      "pctOut": 0.053,
+      "action": "Sold"
     },
     {
       "fundName": "Dimensional U.S. Core Equity 2 ETF",
@@ -2264,16 +2281,16 @@
       "action": "Bought"
     },
     {
-      "fundName": "LargeCap Growth Fund I",
-      "registrant": "Principal Funds, Inc",
-      "manager": "Principal",
-      "cik": "898745",
-      "shares": 43476,
-      "value": 11185505,
-      "reportDate": "2026-07-31",
-      "priorShares": 2343,
-      "change": 41133,
-      "pctOut": 0.0514,
+      "fundName": "iShares Morningstar Mid-Cap Growth ETF",
+      "registrant": "iShares Trust",
+      "manager": "BlackRock",
+      "cik": "1100663",
+      "shares": 43785,
+      "value": 10452355,
+      "reportDate": "2026-10-31",
+      "priorShares": 41743,
+      "change": 2042,
+      "pctOut": 0.0518,
       "action": "Bought"
     },
     {
@@ -2355,29 +2372,16 @@
       "action": "Sold"
     },
     {
-      "fundName": "iShares Morningstar Mid-Cap Growth ETF",
-      "registrant": "iShares Trust",
-      "manager": "BlackRock",
-      "cik": "1100663",
-      "shares": 41743,
-      "value": 10739639,
-      "reportDate": "2026-07-31",
-      "priorShares": 38401,
-      "change": 3342,
-      "pctOut": 0.0494,
-      "action": "Bought"
-    },
-    {
       "fundName": "Fidelity ZERO Total Market Index Fund",
       "registrant": "Fidelity Concord Street Trust",
       "manager": "FMR (Fidelity)",
       "cik": "819118",
-      "shares": 40537,
-      "value": 10429359,
-      "reportDate": "2026-07-31",
-      "priorShares": 39481,
-      "change": 1056,
-      "pctOut": 0.0479,
+      "shares": 41734,
+      "value": 9962740,
+      "reportDate": "2026-10-31",
+      "priorShares": 40537,
+      "change": 1197,
+      "pctOut": 0.0494,
       "action": "Bought"
     },
     {
@@ -2444,6 +2448,19 @@
       "change": 0,
       "pctOut": 0.0415,
       "action": "No Change"
+    },
+    {
+      "fundName": "Fidelity Disciplined Equity Fund",
+      "registrant": "Fidelity Capital Trust",
+      "manager": "FMR (Fidelity)",
+      "cik": "275309",
+      "shares": 34558,
+      "value": 8249686,
+      "reportDate": "2026-10-31",
+      "priorShares": 52058,
+      "change": -17500,
+      "pctOut": 0.0409,
+      "action": "Sold"
     },
     {
       "fundName": "Victory Growth Fund",
@@ -2602,6 +2619,19 @@
       "action": "Sold"
     },
     {
+      "fundName": "Fidelity MSCI Industrials Index ETF",
+      "registrant": "Fidelity Covington Trust",
+      "manager": "FMR (Fidelity)",
+      "cik": "945908",
+      "shares": 26278,
+      "value": 6273088,
+      "reportDate": "2026-10-31",
+      "priorShares": 24850,
+      "change": 1428,
+      "pctOut": 0.031100000000000003,
+      "action": "Bought"
+    },
+    {
       "fundName": "STATE STREET SMALL/MID CAP EQUITY INDEX PORTFOLIO",
       "registrant": "STATE STREET INSTITUTIONAL INVESTMENT TRUST",
       "manager": "State Street",
@@ -2654,19 +2684,6 @@
       "action": "Sold"
     },
     {
-      "fundName": "Fidelity MSCI Industrials Index ETF",
-      "registrant": "FIDELITY COVINGTON TRUST",
-      "manager": "FMR (Fidelity)",
-      "cik": "945908",
-      "shares": 24850,
-      "value": 6393408,
-      "reportDate": "2026-07-31",
-      "priorShares": 22480,
-      "change": 2370,
-      "pctOut": 0.0294,
-      "action": "Bought"
-    },
-    {
       "fundName": "Pro-Blend Maximum Term Series",
       "registrant": "Manning & Napier Fund, Inc.",
       "manager": "",
@@ -2710,12 +2727,12 @@
       "registrant": "iShares Trust",
       "manager": "BlackRock",
       "cik": "1100663",
-      "shares": 23874,
-      "value": 6142303,
-      "reportDate": "2026-07-31",
-      "priorShares": 23928,
-      "change": -54,
-      "pctOut": 0.028200000000000003,
+      "shares": 23744,
+      "value": 5668168,
+      "reportDate": "2026-10-31",
+      "priorShares": 23874,
+      "change": -130,
+      "pctOut": 0.0281,
       "action": "Sold"
     },
     {
@@ -2745,19 +2762,6 @@
       "action": "Bought"
     },
     {
-      "fundName": "Fidelity ZERO Large Cap Index Fund",
-      "registrant": "Fidelity Concord Street Trust",
-      "manager": "FMR (Fidelity)",
-      "cik": "819118",
-      "shares": 22173,
-      "value": 5704669,
-      "reportDate": "2026-07-31",
-      "priorShares": 21509,
-      "change": 664,
-      "pctOut": 0.0262,
-      "action": "Bought"
-    },
-    {
       "fundName": "Alger Capital Appreciation Portfolio",
       "registrant": "ALGER PORTFOLIOS",
       "manager": "",
@@ -2768,6 +2772,19 @@
       "priorShares": 25518,
       "change": -3361,
       "pctOut": 0.0262,
+      "action": "Sold"
+    },
+    {
+      "fundName": "Fidelity ZERO Large Cap Index Fund",
+      "registrant": "Fidelity Concord Street Trust",
+      "manager": "FMR (Fidelity)",
+      "cik": "819118",
+      "shares": 21843,
+      "value": 5214361,
+      "reportDate": "2026-10-31",
+      "priorShares": 22173,
+      "change": -330,
+      "pctOut": 0.025799999999999997,
       "action": "Sold"
     },
     {
@@ -2854,25 +2871,12 @@
       "manager": "FMR (Fidelity)",
       "cik": "819118",
       "shares": 18356,
-      "value": 4722632,
-      "reportDate": "2026-07-31",
-      "priorShares": 15639,
-      "change": 2717,
+      "value": 4381944,
+      "reportDate": "2026-10-31",
+      "priorShares": 18356,
+      "change": 0,
       "pctOut": 0.0217,
-      "action": "Bought"
-    },
-    {
-      "fundName": "iShares U.S. Industrials ETF",
-      "registrant": "iShares Trust",
-      "manager": "BlackRock",
-      "cik": "1100663",
-      "shares": 17500,
-      "value": 4502400,
-      "reportDate": "2026-07-31",
-      "priorShares": 18878,
-      "change": -1378,
-      "pctOut": 0.0207,
-      "action": "Sold"
+      "action": "No Change"
     },
     {
       "fundName": "Victory 500 Index Fund",
@@ -2901,6 +2905,19 @@
       "action": "Sold"
     },
     {
+      "fundName": "iShares U.S. Industrials ETF",
+      "registrant": "iShares Trust",
+      "manager": "BlackRock",
+      "cik": "1100663",
+      "shares": 16809,
+      "value": 4012644,
+      "reportDate": "2026-10-31",
+      "priorShares": 17500,
+      "change": -691,
+      "pctOut": 0.0199,
+      "action": "Sold"
+    },
+    {
       "fundName": "College Retirement Equities Fund - Global Equities Account",
       "registrant": "College Retirement Equities Fund",
       "manager": "",
@@ -2925,6 +2942,19 @@
       "change": -910,
       "pctOut": 0.018799999999999997,
       "action": "Sold"
+    },
+    {
+      "fundName": "iShares ESG Optimized MSCI USA ETF",
+      "registrant": "iShares Trust",
+      "manager": "BlackRock",
+      "cik": "1100663",
+      "shares": 15559,
+      "value": 3714244,
+      "reportDate": "2026-10-31",
+      "priorShares": null,
+      "change": null,
+      "pctOut": 0.0184,
+      "action": "New"
     },
     {
       "fundName": "Dimensional US Core Equity Market ETF",
@@ -3044,19 +3074,6 @@
       "action": "Bought"
     },
     {
-      "fundName": "Fidelity Magellan ETF",
-      "registrant": "Fidelity Covington Trust",
-      "manager": "FMR (Fidelity)",
-      "cik": "945908",
-      "shares": 12774,
-      "value": 3286495,
-      "reportDate": "2026-07-31",
-      "priorShares": 12944,
-      "change": -170,
-      "pctOut": 0.0151,
-      "action": "Sold"
-    },
-    {
       "fundName": "SIMT Large Cap Growth Fund",
       "registrant": "SEI INSTITUTIONAL MANAGED TRUST",
       "manager": "",
@@ -3094,6 +3111,19 @@
       "change": 474,
       "pctOut": 0.014899999999999998,
       "action": "Bought"
+    },
+    {
+      "fundName": "Fidelity Magellan ETF",
+      "registrant": "Fidelity Covington Trust",
+      "manager": "FMR (Fidelity)",
+      "cik": "945908",
+      "shares": 12429,
+      "value": 2967051,
+      "reportDate": "2026-10-31",
+      "priorShares": 12774,
+      "change": -345,
+      "pctOut": 0.0147,
+      "action": "Sold"
     },
     {
       "fundName": "Invesco MSCI North America Climate ETF",
@@ -3213,6 +3243,19 @@
       "action": "Sold"
     },
     {
+      "fundName": "iShares Morningstar Mid-Cap ETF",
+      "registrant": "iShares Trust",
+      "manager": "BlackRock",
+      "cik": "1100663",
+      "shares": 9333,
+      "value": 2227974,
+      "reportDate": "2026-10-31",
+      "priorShares": 8943,
+      "change": 390,
+      "pctOut": 0.011000000000000001,
+      "action": "Bought"
+    },
+    {
       "fundName": "BlackRock Advantage Large Cap Growth Fund",
       "registrant": "BlackRock Funds",
       "manager": "BlackRock",
@@ -3263,19 +3306,6 @@
       "change": 0,
       "pctOut": 0.0106,
       "action": "No Change"
-    },
-    {
-      "fundName": "iShares Morningstar Mid-Cap ETF",
-      "registrant": "iShares Trust",
-      "manager": "BlackRock",
-      "cik": "1100663",
-      "shares": 8943,
-      "value": 2300855,
-      "reportDate": "2026-07-31",
-      "priorShares": 8345,
-      "change": 598,
-      "pctOut": 0.0106,
-      "action": "Bought"
     },
     {
       "fundName": "iShares MSCI USA Equal Weighted ETF",
@@ -3369,19 +3399,6 @@
       "action": "New"
     },
     {
-      "fundName": "iShares Morningstar Growth ETF",
-      "registrant": "iShares Trust",
-      "manager": "BlackRock",
-      "cik": "1100663",
-      "shares": 7763,
-      "value": 1997265,
-      "reportDate": "2026-07-31",
-      "priorShares": 7282,
-      "change": 481,
-      "pctOut": 0.0092,
-      "action": "Bought"
-    },
-    {
       "fundName": "iShares Core Dividend Growth ETF",
       "registrant": "iShares Trust",
       "manager": "BlackRock",
@@ -3393,6 +3410,19 @@
       "change": 556,
       "pctOut": 0.0091,
       "action": "Bought"
+    },
+    {
+      "fundName": "iShares Morningstar Growth ETF",
+      "registrant": "iShares Trust",
+      "manager": "BlackRock",
+      "cik": "1100663",
+      "shares": 7595,
+      "value": 1813078,
+      "reportDate": "2026-10-31",
+      "priorShares": 7763,
+      "change": -168,
+      "pctOut": 0.009000000000000001,
+      "action": "Sold"
     },
     {
       "fundName": "Virtus KAR Mid-Cap ETF",
@@ -3551,19 +3581,6 @@
       "action": "Sold"
     },
     {
-      "fundName": "Fidelity Series Large Cap Growth Index Fund",
-      "registrant": "Fidelity Salem Street Trust",
-      "manager": "FMR (Fidelity)",
-      "cik": "35315",
-      "shares": 5944,
-      "value": 1529272,
-      "reportDate": "2026-07-31",
-      "priorShares": 6224,
-      "change": -280,
-      "pctOut": 0.006999999999999999,
-      "action": "Sold"
-    },
-    {
       "fundName": "Diversified Equity Alpha Master Portfolio",
       "registrant": "Master Investment Portfolio",
       "manager": "",
@@ -3575,6 +3592,19 @@
       "change": 0,
       "pctOut": 0.006999999999999999,
       "action": "No Change"
+    },
+    {
+      "fundName": "Fidelity Series Large Cap Growth Index Fund",
+      "registrant": "Fidelity Salem Street Trust",
+      "manager": "FMR (Fidelity)",
+      "cik": "35315",
+      "shares": 5868,
+      "value": 1400809,
+      "reportDate": "2026-10-31",
+      "priorShares": 5944,
+      "change": -76,
+      "pctOut": 0.0069,
+      "action": "Sold"
     },
     {
       "fundName": "American Beacon Man Large Cap Growth Fund",
@@ -3647,8 +3677,8 @@
       "manager": "BlackRock",
       "cik": "844779",
       "shares": 5310,
-      "value": 1366157,
-      "reportDate": "2026-07-31",
+      "value": 1267603,
+      "reportDate": "2026-10-31",
       "priorShares": 5310,
       "change": 0,
       "pctOut": 0.0063,
@@ -3889,19 +3919,6 @@
       "action": "New"
     },
     {
-      "fundName": "iShares Dow Jones U.S. ETF",
-      "registrant": "iShares Trust",
-      "manager": "BlackRock",
-      "cik": "1100663",
-      "shares": 3329,
-      "value": 856485,
-      "reportDate": "2026-07-31",
-      "priorShares": 3349,
-      "change": -20,
-      "pctOut": 0.0039,
-      "action": "Sold"
-    },
-    {
       "fundName": "1290 VT GAMCO Small Company Value Portfolio",
       "registrant": "EQ Advisors Trust",
       "manager": "",
@@ -3939,6 +3956,19 @@
       "change": null,
       "pctOut": 0.0038000000000000004,
       "action": "New"
+    },
+    {
+      "fundName": "iShares Dow Jones U.S. ETF",
+      "registrant": "iShares Trust",
+      "manager": "BlackRock",
+      "cik": "1100663",
+      "shares": 3164,
+      "value": 755310,
+      "reportDate": "2026-10-31",
+      "priorShares": 3329,
+      "change": -165,
+      "pctOut": 0.0036999999999999997,
+      "action": "Sold"
     },
     {
       "fundName": "Global X Guru Index ETF",
@@ -4149,6 +4179,19 @@
       "action": "Bought"
     },
     {
+      "fundName": "iShares MSCI USA Size Factor ETF",
+      "registrant": "iShares Trust",
+      "manager": "BlackRock",
+      "cik": "1100663",
+      "shares": 2115,
+      "value": 504893,
+      "reportDate": "2026-10-31",
+      "priorShares": 2050,
+      "change": 65,
+      "pctOut": 0.0025,
+      "action": "Bought"
+    },
+    {
       "fundName": "Growth Equity Index Fund",
       "registrant": "GuideStone Funds",
       "manager": "",
@@ -4158,19 +4201,6 @@
       "reportDate": "2026-09-30",
       "priorShares": 1925,
       "change": 128,
-      "pctOut": 0.0024000000000000002,
-      "action": "Bought"
-    },
-    {
-      "fundName": "iShares MSCI USA Size Factor ETF",
-      "registrant": "iShares Trust",
-      "manager": "BlackRock",
-      "cik": "1100663",
-      "shares": 2050,
-      "value": 527424,
-      "reportDate": "2026-07-31",
-      "priorShares": 1656,
-      "change": 394,
       "pctOut": 0.0024000000000000002,
       "action": "Bought"
     },
@@ -4214,19 +4244,6 @@
       "action": "No Change"
     },
     {
-      "fundName": "Janus Henderson Mid Cap Growth Alpha ETF",
-      "registrant": "Janus Detroit Street Trust",
-      "manager": "Janus Henderson",
-      "cik": "1500604",
-      "shares": 1918,
-      "value": 493463,
-      "reportDate": "2026-07-31",
-      "priorShares": 1602,
-      "change": 316,
-      "pctOut": 0.0023,
-      "action": "Bought"
-    },
-    {
       "fundName": "Voya VACS Index Series MC Portfolio",
       "registrant": "Voya VARIABLE PORTFOLIOS INC",
       "manager": "Voya",
@@ -4238,6 +4255,19 @@
       "change": 3,
       "pctOut": 0.0023,
       "action": "Bought"
+    },
+    {
+      "fundName": "Janus Henderson Mid Cap Growth Alpha ETF",
+      "registrant": "Janus Detroit Street Trust",
+      "manager": "Janus Henderson",
+      "cik": "1500604",
+      "shares": 1901,
+      "value": 453807,
+      "reportDate": "2026-10-31",
+      "priorShares": 1918,
+      "change": -17,
+      "pctOut": 0.0022,
+      "action": "Sold"
     },
     {
       "fundName": "BlackRock Advantage Large Cap Core V.I. Fund",
@@ -4929,19 +4959,6 @@
       "action": "Sold"
     },
     {
-      "fundName": "Wilmington Large-Cap Strategy Fund",
-      "registrant": "Wilmington Funds",
-      "manager": "",
-      "cik": "830744",
-      "shares": 652,
-      "value": 167747,
-      "reportDate": "2026-07-31",
-      "priorShares": 652,
-      "change": 0,
-      "pctOut": 0.0007999999999999999,
-      "action": "No Change"
-    },
-    {
       "fundName": "THRIVENT MODERATE ALLOCATION FUND",
       "registrant": "Thrivent Mutual Funds",
       "manager": "",
@@ -4979,6 +4996,19 @@
       "change": 25,
       "pctOut": 0.0007,
       "action": "Bought"
+    },
+    {
+      "fundName": "Wilmington Large-Cap Strategy Fund",
+      "registrant": "Wilmington Funds",
+      "manager": "",
+      "cik": "830744",
+      "shares": 602,
+      "value": 143709,
+      "reportDate": "2026-10-30",
+      "priorShares": 652,
+      "change": -50,
+      "pctOut": 0.0007,
+      "action": "Sold"
     },
     {
       "fundName": "THRIVENT AGGRESSIVE ALLOCATION FUND",
@@ -5427,13 +5457,13 @@
       "registrant": "iShares Trust",
       "manager": "BlackRock",
       "cik": "1100663",
-      "shares": 239,
-      "value": 61490,
-      "reportDate": "2026-07-31",
+      "shares": 225,
+      "value": 53712,
+      "reportDate": "2026-10-31",
       "priorShares": 239,
-      "change": 0,
+      "change": -14,
       "pctOut": 0.00030000000000000003,
-      "action": "No Change"
+      "action": "Sold"
     },
     {
       "fundName": "Multifactor U.S. Equity Fund",

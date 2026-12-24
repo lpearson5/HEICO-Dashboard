@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T17:51:45.437Z",
+  "lastUpdated": "2026-12-24T17:41:49.644Z",
   "peers": [
     {
       "name": "RTX Corp.",
@@ -114,12 +114,6 @@
           "value": 4021791645
         },
         {
-          "fund": "iSHARES TRUST",
-          "manager": "BlackRock",
-          "shares": 17987239,
-          "value": 3339330920
-        },
-        {
           "fund": "WASHINGTON MUTUAL INVESTORS FUND",
           "manager": "Capital Group (American Funds)",
           "shares": 15036970,
@@ -226,6 +220,12 @@
           "manager": "JPMorgan",
           "shares": 2959919,
           "value": 549508962
+        },
+        {
+          "fund": "AMERICAN FUNDS GLOBAL BALANCED FUND",
+          "manager": "Capital Group (American Funds)",
+          "shares": 2295353,
+          "value": 494005873
         }
       ]
     },
@@ -336,12 +336,6 @@
       ],
       "topFunds": [
         {
-          "fund": "iSHARES TRUST",
-          "manager": "BlackRock",
-          "shares": 10548310,
-          "value": 1962513076
-        },
-        {
           "fund": "GROWTH FUND OF AMERICA",
           "manager": "Capital Group (American Funds)",
           "shares": 9423111,
@@ -444,16 +438,22 @@
           "value": 361791775
         },
         {
-          "fund": "FIDELITY SECURITIES FUND",
-          "manager": "FMR (Fidelity)",
-          "shares": 1322340,
-          "value": 285810568
-        },
-        {
           "fund": "FIDELITY DESTINY PORTFOLIOS",
           "manager": "FMR (Fidelity)",
           "shares": 1532273,
           "value": 285079392
+        },
+        {
+          "fund": "NEW PERSPECTIVE FUND",
+          "manager": "Capital Group (American Funds)",
+          "shares": 1267370,
+          "value": 235794189
+        },
+        {
+          "fund": "FIDELITY SECURITIES FUND",
+          "manager": "FMR (Fidelity)",
+          "shares": 1354240,
+          "value": 232319872
         }
       ]
     },
@@ -642,6 +642,12 @@
           "value": 325498378
         },
         {
+          "fund": "iSHARES TRUST",
+          "manager": "BlackRock",
+          "shares": 1396004,
+          "value": 278111917
+        },
+        {
           "fund": "VARIABLE INSURANCE PRODUCTS FUND II",
           "manager": "",
           "shares": 1185000,
@@ -676,12 +682,6 @@
           "manager": "MFS",
           "shares": 726074,
           "value": 177851826
-        },
-        {
-          "fund": "FIDELITY SELECT PORTFOLIOS",
-          "manager": "FMR (Fidelity)",
-          "shares": 722500,
-          "value": 176976375
         }
       ]
     },
@@ -810,10 +810,10 @@
           "value": 1774046877
         },
         {
-          "fund": "FIDELITY CONCORD STREET TRUST",
-          "manager": "FMR (Fidelity)",
-          "shares": 726074,
-          "value": 850769949
+          "fund": "PRINCIPAL FUNDS, INC.",
+          "manager": "Principal",
+          "shares": 871335,
+          "value": 999255691
         },
         {
           "fund": "CAPITAL WORLD GROWTH & INCOME FUND",
@@ -856,12 +856,6 @@
           "manager": "Capital Group (American Funds)",
           "shares": 400453,
           "value": 469226798
-        },
-        {
-          "fund": "PRINCIPAL FUNDS, INC.",
-          "manager": "Principal",
-          "shares": 293724,
-          "value": 344168160
         },
         {
           "fund": "SELECT SECTOR SPDR TRUST",
@@ -910,6 +904,12 @@
           "manager": "John Hancock",
           "shares": 119902,
           "value": 150402671
+        },
+        {
+          "fund": "NEW WORLD FUND INC",
+          "manager": "Capital Group (American Funds)",
+          "shares": 117855,
+          "value": 147834955
         }
       ]
     },
@@ -1032,16 +1032,10 @@
           "value": 435952936
         },
         {
-          "fund": "FIDELITY CONCORD STREET TRUST",
-          "manager": "FMR (Fidelity)",
-          "shares": 601392,
-          "value": 368623226
-        },
-        {
           "fund": "VANGUARD WINDSOR FUNDS",
           "manager": "Vanguard Group",
           "shares": 540000,
-          "value": 354007800
+          "value": 355444200
         },
         {
           "fund": "SPDR S&P 500 ETF TRUST  (SPY)",
@@ -1100,8 +1094,8 @@
         {
           "fund": "VANGUARD EXPLORER FUND",
           "manager": "Vanguard Group",
-          "shares": 175914,
-          "value": 115323941
+          "shares": 174199,
+          "value": 114663008
         },
         {
           "fund": "JP MORGAN MUTUAL FUND INVESTMENT TRUST",
@@ -1138,6 +1132,12 @@
           "manager": "Charles Schwab",
           "shares": 104251,
           "value": 68621136
+        },
+        {
+          "fund": "FIDELITY CAPITAL TRUST",
+          "manager": "FMR (Fidelity)",
+          "shares": 112000,
+          "value": 59003840
         }
       ]
     },
@@ -1296,6 +1296,12 @@
           "value": 51244191
         },
         {
+          "fund": "PRINCIPAL FUNDS, INC.",
+          "manager": "Principal",
+          "shares": 653273,
+          "value": 40574786
+        },
+        {
           "fund": "BARON INVESTMENT FUNDS TRUST (f/k/a BARON ASSET FUND)",
           "manager": "Baron Capital",
           "shares": 575000,
@@ -1306,12 +1312,6 @@
           "manager": "Vanguard Group",
           "shares": 528264,
           "value": 32498801
-        },
-        {
-          "fund": "PRINCIPAL FUNDS, INC.",
-          "manager": "Principal",
-          "shares": 418215,
-          "value": 28626817
         },
         {
           "fund": "AB DISCOVERY GROWTH FUND, INC.",
@@ -1506,6 +1506,12 @@
           "value": 59810154
         },
         {
+          "fund": "VANGUARD EXPLORER FUND",
+          "manager": "Vanguard Group",
+          "shares": 973104,
+          "value": 49453145
+        },
+        {
           "fund": "T. Rowe Price All-Cap Opportunities Fund, Inc.",
           "manager": "T. Rowe Price",
           "shares": 874118,
@@ -1540,12 +1546,6 @@
           "manager": "T. Rowe Price",
           "shares": 561723,
           "value": 27743499
-        },
-        {
-          "fund": "VANGUARD EXPLORER FUND",
-          "manager": "Vanguard Group",
-          "shares": 500000,
-          "value": 27150000
         },
         {
           "fund": "VANGUARD INDEX FUNDS",
@@ -1752,12 +1752,6 @@
           "value": 43110060
         },
         {
-          "fund": "iSHARES TRUST",
-          "manager": "BlackRock",
-          "shares": 260214,
-          "value": 42857246
-        },
-        {
           "fund": "T. Rowe Price Equity Funds, Inc.",
           "manager": "T. Rowe Price",
           "shares": 259221,
@@ -1822,6 +1816,12 @@
           "manager": "",
           "shares": 139948,
           "value": 23049436
+        },
+        {
+          "fund": "COLUMBIA ACORN TRUST",
+          "manager": "Columbia (Ameriprise)",
+          "shares": 129173,
+          "value": 21274793
         }
       ]
     },
@@ -1938,22 +1938,16 @@
           "value": 214724915
         },
         {
-          "fund": "iSHARES TRUST",
-          "manager": "BlackRock",
-          "shares": 968137,
-          "value": 161707923
-        },
-        {
           "fund": "VANGUARD EXPLORER FUND",
           "manager": "Vanguard Group",
-          "shares": 357165,
-          "value": 89173386
+          "shares": 377205,
+          "value": 70639180
         },
         {
           "fund": "VANGUARD WHITEHALL FUNDS",
           "manager": "Vanguard Group",
-          "shares": 317882,
-          "value": 65483692
+          "shares": 351354,
+          "value": 65798064
         },
         {
           "fund": "COLUMBIA ACORN TRUST",
@@ -2000,8 +1994,8 @@
         {
           "fund": "VANGUARD INTERNATIONAL EQUITY INDEX FUNDS",
           "manager": "Vanguard Group",
-          "shares": 86899,
-          "value": 17901194
+          "shares": 91529,
+          "value": 17140636
         },
         {
           "fund": "AIM GROWTH SERIES (INVESCO GROWTH SERIES)",
@@ -2050,6 +2044,12 @@
           "manager": "Vanguard Group",
           "shares": 47692,
           "value": 7965995
+        },
+        {
+          "fund": "VANGUARD VARIABLE INSURANCE FUNDS",
+          "manager": "Vanguard Group",
+          "shares": 31913,
+          "value": 7818685
         }
       ]
     }
