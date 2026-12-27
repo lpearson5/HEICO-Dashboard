@@ -2,13 +2,13 @@
   "ticker": "HEI",
   "cusip": "422806109",
   "sharesOutstanding": 55309782,
-  "lastUpdated": "2026-12-26T16:51:22.220Z",
+  "lastUpdated": "2026-12-27T17:20:12.624Z",
   "summary": {
-    "funds": 445,
-    "totalShares": 19738929,
-    "pctOut": 35.687999999999995,
+    "funds": 444,
+    "totalShares": 19738843,
+    "pctOut": 35.687799999999996,
     "newFunds": 23,
-    "sellouts": 47,
+    "sellouts": 48,
     "linkedManagers": 26,
     "linkedShares": 16908940
   },
@@ -593,6 +593,13 @@
       "manager": "",
       "lastShares": 106,
       "lastReport": "2026-03-31"
+    },
+    {
+      "fundName": "Motley Fool Momentum Factor ETF",
+      "registrant": "RBB Fund, Inc.",
+      "manager": "",
+      "lastShares": 86,
+      "lastReport": "2026-05-31"
     },
     {
       "fundName": "Burney U.S. Equity Select ETF",
@@ -7260,19 +7267,6 @@
       "reportDate": "2026-09-30",
       "priorShares": 67,
       "change": 22,
-      "pctOut": 0.00019999999999999998,
-      "action": "Bought"
-    },
-    {
-      "fundName": "Motley Fool Momentum Factor ETF",
-      "registrant": "RBB Fund, Inc.",
-      "manager": "",
-      "cik": "831114",
-      "shares": 86,
-      "value": 29943,
-      "reportDate": "2026-05-31",
-      "priorShares": 1,
-      "change": 85,
       "pctOut": 0.00019999999999999998,
       "action": "Bought"
     },

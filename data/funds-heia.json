@@ -2,15 +2,15 @@
   "ticker": "HEIA",
   "cusip": "422806208",
   "sharesOutstanding": 84548178,
-  "lastUpdated": "2026-12-26T16:51:22.220Z",
+  "lastUpdated": "2026-12-27T17:20:12.624Z",
   "summary": {
-    "funds": 353,
-    "totalShares": 27556302,
-    "pctOut": 32.5924,
+    "funds": 352,
+    "totalShares": 27544198,
+    "pctOut": 32.5781,
     "newFunds": 16,
-    "sellouts": 31,
+    "sellouts": 32,
     "linkedManagers": 24,
-    "linkedShares": 23247623
+    "linkedShares": 23235519
   },
   "newHolders": [
     {
@@ -264,6 +264,13 @@
       "manager": "WisdomTree",
       "lastShares": 12192,
       "lastReport": "2025-09-30"
+    },
+    {
+      "fundName": "Invesco MSCI North America Climate ETF",
+      "registrant": "Invesco Exchange-Traded Fund Trust II",
+      "manager": "Invesco",
+      "lastShares": 12104,
+      "lastReport": "2026-05-31"
     },
     {
       "fundName": "Goldman Sachs ActiveBeta(R) U.S. Large Cap Equity ETF",
@@ -1188,25 +1195,6 @@
       ]
     },
     {
-      "manager": "Invesco",
-      "fundCount": 3,
-      "shares": 31073,
-      "funds": [
-        {
-          "fundName": "Invesco MSCI USA ETF",
-          "shares": 13382
-        },
-        {
-          "fundName": "Invesco MSCI North America Climate ETF",
-          "shares": 12104
-        },
-        {
-          "fundName": "Invesco Russell 1000 Dynamic Multifactor ETF",
-          "shares": 5587
-        }
-      ]
-    },
-    {
       "manager": "John Hancock",
       "fundCount": 3,
       "shares": 30107,
@@ -1253,6 +1241,21 @@
         {
           "fundName": "State Street(R) SPDR(R) MSCI World StrategicFactors(SM) ETF",
           "shares": 20
+        }
+      ]
+    },
+    {
+      "manager": "Invesco",
+      "fundCount": 2,
+      "shares": 18969,
+      "funds": [
+        {
+          "fundName": "Invesco MSCI USA ETF",
+          "shares": 13382
+        },
+        {
+          "fundName": "Invesco Russell 1000 Dynamic Multifactor ETF",
+          "shares": 5587
         }
       ]
     },
@@ -3124,19 +3127,6 @@
       "change": -345,
       "pctOut": 0.0147,
       "action": "Sold"
-    },
-    {
-      "fundName": "Invesco MSCI North America Climate ETF",
-      "registrant": "Invesco Exchange-Traded Fund Trust II",
-      "manager": "Invesco",
-      "cik": "1378872",
-      "shares": 12104,
-      "value": 3144740,
-      "reportDate": "2026-05-31",
-      "priorShares": 10489,
-      "change": 1615,
-      "pctOut": 0.0143,
-      "action": "Bought"
     },
     {
       "fundName": "MoA Mid Cap Growth Fund",
