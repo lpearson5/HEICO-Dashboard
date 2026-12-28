@@ -2,15 +2,15 @@
   "ticker": "HEI",
   "cusip": "422806109",
   "sharesOutstanding": 55309782,
-  "lastUpdated": "2026-12-28T13:54:04.627Z",
+  "lastUpdated": "2026-12-28T21:28:59.974Z",
   "summary": {
-    "funds": 444,
-    "totalShares": 19738843,
-    "pctOut": 35.687799999999996,
-    "newFunds": 23,
+    "funds": 448,
+    "totalShares": 19790137,
+    "pctOut": 35.780499999999996,
+    "newFunds": 25,
     "sellouts": 48,
     "linkedManagers": 26,
-    "linkedShares": 16908940
+    "linkedShares": 16933962
   },
   "newHolders": [
     {
@@ -53,6 +53,19 @@
       "action": "New"
     },
     {
+      "fundName": "Clough Global Opportunities Fund",
+      "registrant": "CLOUGH GLOBAL OPPORTUNITIES FUND",
+      "manager": "",
+      "cik": "1350869",
+      "shares": 16478,
+      "value": 5295370,
+      "reportDate": "2026-10-31",
+      "priorShares": null,
+      "change": null,
+      "pctOut": 0.029799999999999997,
+      "action": "New"
+    },
+    {
       "fundName": "Victory Growth Fund",
       "registrant": "Victory Portfolios III",
       "manager": "",
@@ -79,6 +92,19 @@
       "action": "New"
     },
     {
+      "fundName": "Clough Global Equity Fund",
+      "registrant": "CLOUGH GLOBAL EQUITY FUND",
+      "manager": "",
+      "cik": "1316463",
+      "shares": 9968,
+      "value": 3203316,
+      "reportDate": "2026-10-31",
+      "priorShares": null,
+      "change": null,
+      "pctOut": 0.018000000000000002,
+      "action": "New"
+    },
+    {
       "fundName": "Eaton Vance Focused Growth Opportunities Fund",
       "registrant": "Eaton Vance Growth Trust",
       "manager": "Morgan Stanley",
@@ -89,6 +115,19 @@
       "priorShares": null,
       "change": null,
       "pctOut": 0.0142,
+      "action": "New"
+    },
+    {
+      "fundName": "Clough Global Dividend and Income Fund",
+      "registrant": "CLOUGH GLOBAL DIVIDEND AND INCOME FUND",
+      "manager": "",
+      "cik": "1288795",
+      "shares": 5139,
+      "value": 1651469,
+      "reportDate": "2026-10-31",
+      "priorShares": null,
+      "change": null,
+      "pctOut": 0.0093,
       "action": "New"
     },
     {
@@ -167,19 +206,6 @@
       "priorShares": null,
       "change": null,
       "pctOut": 0.0018,
-      "action": "New"
-    },
-    {
-      "fundName": "Dimensional US Large Cap Core Equity Market ETF",
-      "registrant": "Dimensional ETF Trust",
-      "manager": "Dimensional",
-      "cik": "1816125",
-      "shares": 923,
-      "value": 328920,
-      "reportDate": "2026-07-31",
-      "priorShares": null,
-      "change": null,
-      "pctOut": 0.0017,
       "action": "New"
     },
     {
@@ -781,7 +807,7 @@
     {
       "manager": "T. Rowe Price",
       "fundCount": 30,
-      "shares": 2142834,
+      "shares": 2142708,
       "funds": [
         {
           "fundName": "T. Rowe Price Growth Stock Fund, Inc.",
@@ -880,12 +906,12 @@
           "shares": 1708
         },
         {
-          "fundName": "SA T. Rowe Price VCP Balanced Portfolio",
-          "shares": 1440
-        },
-        {
           "fundName": "SA T. Rowe Price Allocation Moderately Aggressive Portfolio",
           "shares": 1355
+        },
+        {
+          "fundName": "SA T. Rowe Price VCP Balanced Portfolio",
+          "shares": 1314
         },
         {
           "fundName": "T. Rowe Price Spectrum Conservative Allocation Fund",
@@ -908,7 +934,7 @@
     {
       "manager": "FMR (Fidelity)",
       "fundCount": 38,
-      "shares": 2021869,
+      "shares": 2021071,
       "funds": [
         {
           "fundName": "Fidelity Advisor International Capital Appreciation Fund",
@@ -983,12 +1009,12 @@
           "shares": 9905
         },
         {
-          "fundName": "SA Fidelity Institutional AM International Growth Portfolio",
-          "shares": 9507
-        },
-        {
           "fundName": "LVIP Blended Mid Cap Managed Volatility Fund",
           "shares": 8978
+        },
+        {
+          "fundName": "SA Fidelity Institutional AM International Growth Portfolio",
+          "shares": 8709
         },
         {
           "fundName": "MML VIP T. Rowe Price Mid Cap Growth Fund",
@@ -1066,8 +1092,8 @@
     },
     {
       "manager": "BlackRock",
-      "fundCount": 34,
-      "shares": 1585467,
+      "fundCount": 35,
+      "shares": 1608669,
       "funds": [
         {
           "fundName": "BlackRock Mid-Cap Growth Equity Portfolio",
@@ -1090,12 +1116,12 @@
           "shares": 159941
         },
         {
-          "fundName": "iShares Core S&amp;P Total U.S. Stock Market ETF",
-          "shares": 46287
+          "fundName": "iShares Defense Industrials and Tech Active ETF",
+          "shares": 56125
         },
         {
-          "fundName": "iShares Defense Industrials Active ETF",
-          "shares": 44161
+          "fundName": "iShares Core S&amp;P Total U.S. Stock Market ETF",
+          "shares": 46287
         },
         {
           "fundName": "iShares Russell 1000 ETF",
@@ -1114,12 +1140,16 @@
           "shares": 11688
         },
         {
+          "fundName": "iShares Disciplined Volatility Equity Active ETF",
+          "shares": 11060
+        },
+        {
           "fundName": "iShares U.S. Industrials ETF",
           "shares": 9510
         },
         {
           "fundName": "iShares Russell Mid-Cap Index Fund",
-          "shares": 7816
+          "shares": 7994
         },
         {
           "fundName": "iShares MSCI USA Quality GARP ETF",
@@ -1547,7 +1577,7 @@
     {
       "manager": "Dimensional",
       "fundCount": 13,
-      "shares": 159656,
+      "shares": 162400,
       "funds": [
         {
           "fundName": "U.S. CORE EQUITY 2 PORTFOLIO",
@@ -1563,11 +1593,11 @@
         },
         {
           "fundName": "Dimensional U.S. Equity Market ETF",
-          "shares": 12955
+          "shares": 14275
         },
         {
           "fundName": "Dimensional US Core Equity Market ETF",
-          "shares": 9612
+          "shares": 10561
         },
         {
           "fundName": "U.S. Sustainability Core 1 Portfolio",
@@ -1583,19 +1613,19 @@
         },
         {
           "fundName": "Dimensional US Sustainability Core 1 ETF",
-          "shares": 1758
+          "shares": 1900
         },
         {
           "fundName": "Dimensional US Core Equity 1 ETF",
           "shares": 1735
         },
         {
-          "fundName": "JNL/DFA U.S. Core Equity Fund",
-          "shares": 1068
+          "fundName": "Dimensional US Large Cap Core Equity Market ETF",
+          "shares": 1256
         },
         {
-          "fundName": "Dimensional US Large Cap Core Equity Market ETF",
-          "shares": 923
+          "fundName": "JNL/DFA U.S. Core Equity Fund",
+          "shares": 1068
         },
         {
           "fundName": "AZL DFA U.S. Core Equity Fund",
@@ -2630,6 +2660,19 @@
       "action": "Bought"
     },
     {
+      "fundName": "iShares Defense Industrials and Tech Active ETF",
+      "registrant": "BlackRock ETF Trust",
+      "manager": "BlackRock",
+      "cik": "1761055",
+      "shares": 56125,
+      "value": 18036330,
+      "reportDate": "2026-10-31",
+      "priorShares": 44161,
+      "change": 11964,
+      "pctOut": 0.1015,
+      "action": "Bought"
+    },
+    {
       "fundName": "Victory Pioneer Disciplined Growth Fund",
       "registrant": "Victory Portfolios IV",
       "manager": "",
@@ -2771,19 +2814,6 @@
       "change": 1760,
       "pctOut": 0.0803,
       "action": "Bought"
-    },
-    {
-      "fundName": "iShares Defense Industrials Active ETF",
-      "registrant": "BlackRock ETF Trust",
-      "manager": "BlackRock",
-      "cik": "1761055",
-      "shares": 44161,
-      "value": 15737214,
-      "reportDate": "2026-07-31",
-      "priorShares": 56175,
-      "change": -12014,
-      "pctOut": 0.0798,
-      "action": "Sold"
     },
     {
       "fundName": "Fidelity Mid Cap Growth Index Fund",
@@ -3098,19 +3128,6 @@
       "action": "New"
     },
     {
-      "fundName": "Congress Mid Cap Growth Fund",
-      "registrant": "Professionally Managed Portfolios",
-      "manager": "",
-      "cik": "811030",
-      "shares": 26652,
-      "value": 9497707,
-      "reportDate": "2026-07-31",
-      "priorShares": 26652,
-      "change": 0,
-      "pctOut": 0.0482,
-      "action": "No Change"
-    },
-    {
       "fundName": "Eaton Vance Enhanced Equity Income Fund",
       "registrant": "Eaton Vance Enhanced Equity Income Fund",
       "manager": "Morgan Stanley",
@@ -3291,6 +3308,19 @@
       "change": null,
       "pctOut": 0.0422,
       "action": "New"
+    },
+    {
+      "fundName": "Congress Mid Cap Growth Fund",
+      "registrant": "Professionally Managed Portfolios",
+      "manager": "",
+      "cik": "811030",
+      "shares": 22152,
+      "value": 7118767,
+      "reportDate": "2026-10-31",
+      "priorShares": 26652,
+      "change": -4500,
+      "pctOut": 0.0401,
+      "action": "Sold"
     },
     {
       "fundName": "Stock Portfolio",
@@ -3579,6 +3609,19 @@
       "action": "Bought"
     },
     {
+      "fundName": "Clough Global Opportunities Fund",
+      "registrant": "CLOUGH GLOBAL OPPORTUNITIES FUND",
+      "manager": "",
+      "cik": "1350869",
+      "shares": 16478,
+      "value": 5295370,
+      "reportDate": "2026-10-31",
+      "priorShares": null,
+      "change": null,
+      "pctOut": 0.029799999999999997,
+      "action": "New"
+    },
+    {
       "fundName": "VALUE LINE ASSET ALLOCATION FUND INC",
       "registrant": "VALUE LINE ASSET ALLOCATION FUND INC",
       "manager": "",
@@ -3761,6 +3804,19 @@
       "action": "Bought"
     },
     {
+      "fundName": "Dimensional U.S. Equity Market ETF",
+      "registrant": "Dimensional ETF Trust",
+      "manager": "Dimensional",
+      "cik": "1816125",
+      "shares": 14275,
+      "value": 4587414,
+      "reportDate": "2026-10-31",
+      "priorShares": 12955,
+      "change": 1320,
+      "pctOut": 0.025799999999999997,
+      "action": "Bought"
+    },
+    {
       "fundName": "STATE STREET SMALL/MID CAP EQUITY INDEX PORTFOLIO",
       "registrant": "STATE STREET INSTITUTIONAL INVESTMENT TRUST",
       "manager": "State Street",
@@ -3823,19 +3879,6 @@
       "priorShares": 13290,
       "change": -179,
       "pctOut": 0.0237,
-      "action": "Sold"
-    },
-    {
-      "fundName": "Dimensional U.S. Equity Market ETF",
-      "registrant": "Dimensional ETF Trust",
-      "manager": "Dimensional",
-      "cik": "1816125",
-      "shares": 12955,
-      "value": 4616644,
-      "reportDate": "2026-07-31",
-      "priorShares": 13180,
-      "change": -225,
-      "pctOut": 0.0234,
       "action": "Sold"
     },
     {
@@ -3995,6 +4038,19 @@
       "action": "Bought"
     },
     {
+      "fundName": "iShares Disciplined Volatility Equity Active ETF",
+      "registrant": "BlackRock ETF Trust",
+      "manager": "BlackRock",
+      "cik": "1761055",
+      "shares": 11060,
+      "value": 3554242,
+      "reportDate": "2026-10-31",
+      "priorShares": 20894,
+      "change": -9834,
+      "pctOut": 0.02,
+      "action": "Sold"
+    },
+    {
       "fundName": "Riverbridge Growth Fund",
       "registrant": "INVESTMENT MANAGERS SERIES TRUST",
       "manager": "",
@@ -4008,6 +4064,19 @@
       "action": "Sold"
     },
     {
+      "fundName": "Dimensional US Core Equity Market ETF",
+      "registrant": "Dimensional ETF Trust",
+      "manager": "Dimensional",
+      "cik": "1816125",
+      "shares": 10561,
+      "value": 3393883,
+      "reportDate": "2026-10-31",
+      "priorShares": 9612,
+      "change": 949,
+      "pctOut": 0.019100000000000002,
+      "action": "Bought"
+    },
+    {
       "fundName": "Growth Stock Portfolio",
       "registrant": "NORTHWESTERN MUTUAL SERIES FUND INC",
       "manager": "",
@@ -4019,6 +4088,19 @@
       "change": -854,
       "pctOut": 0.0185,
       "action": "Sold"
+    },
+    {
+      "fundName": "Clough Global Equity Fund",
+      "registrant": "CLOUGH GLOBAL EQUITY FUND",
+      "manager": "",
+      "cik": "1316463",
+      "shares": 9968,
+      "value": 3203316,
+      "reportDate": "2026-10-31",
+      "priorShares": null,
+      "change": null,
+      "pctOut": 0.018000000000000002,
+      "action": "New"
     },
     {
       "fundName": "LVIP American Century Ultra(R) Fund",
@@ -4047,19 +4129,6 @@
       "action": "Sold"
     },
     {
-      "fundName": "Dimensional US Core Equity Market ETF",
-      "registrant": "Dimensional ETF Trust",
-      "manager": "Dimensional",
-      "cik": "1816125",
-      "shares": 9612,
-      "value": 3425332,
-      "reportDate": "2026-07-31",
-      "priorShares": 9015,
-      "change": 597,
-      "pctOut": 0.0174,
-      "action": "Bought"
-    },
-    {
       "fundName": "iShares U.S. Industrials ETF",
       "registrant": "iShares Trust",
       "manager": "BlackRock",
@@ -4069,19 +4138,6 @@
       "reportDate": "2026-10-31",
       "priorShares": 9908,
       "change": -398,
-      "pctOut": 0.0172,
-      "action": "Sold"
-    },
-    {
-      "fundName": "SA Fidelity Institutional AM International Growth Portfolio",
-      "registrant": "SUNAMERICA SERIES TRUST",
-      "manager": "FMR (Fidelity)",
-      "cik": "892538",
-      "shares": 9507,
-      "value": 3387915,
-      "reportDate": "2026-07-31",
-      "priorShares": 10697,
-      "change": -1190,
       "pctOut": 0.0172,
       "action": "Sold"
     },
@@ -4177,6 +4233,19 @@
       "action": "No Change"
     },
     {
+      "fundName": "SA Fidelity Institutional AM International Growth Portfolio",
+      "registrant": "SUNAMERICA SERIES TRUST",
+      "manager": "FMR (Fidelity)",
+      "cik": "892538",
+      "shares": 8709,
+      "value": 2798724,
+      "reportDate": "2026-10-31",
+      "priorShares": 9507,
+      "change": -798,
+      "pctOut": 0.0157,
+      "action": "Sold"
+    },
+    {
       "fundName": "Calvert VP SRI Balanced Portfolio",
       "registrant": "Calvert Variable Series, Inc.",
       "manager": "Morgan Stanley",
@@ -4186,19 +4255,6 @@
       "reportDate": "2026-09-30",
       "priorShares": 8900,
       "change": -200,
-      "pctOut": 0.0157,
-      "action": "Sold"
-    },
-    {
-      "fundName": "TCW Durable Growth ETF",
-      "registrant": "TCW ETF Trust",
-      "manager": "",
-      "cik": "1831313",
-      "shares": 8663,
-      "value": 3087147,
-      "reportDate": "2026-07-31",
-      "priorShares": 10108,
-      "change": -1445,
       "pctOut": 0.0157,
       "action": "Sold"
     },
@@ -4281,6 +4337,19 @@
       "action": "No Change"
     },
     {
+      "fundName": "iShares Russell Mid-Cap Index Fund",
+      "registrant": "BlackRock Funds",
+      "manager": "BlackRock",
+      "cik": "844779",
+      "shares": 7994,
+      "value": 2568952,
+      "reportDate": "2026-10-31",
+      "priorShares": 7816,
+      "change": 178,
+      "pctOut": 0.0145,
+      "action": "Bought"
+    },
+    {
       "fundName": "AQR Alternative Risk Premia Fund",
       "registrant": "AQR Funds",
       "manager": "",
@@ -4320,6 +4389,19 @@
       "action": "Bought"
     },
     {
+      "fundName": "TCW Durable Growth ETF",
+      "registrant": "TCW ETF Trust",
+      "manager": "",
+      "cik": "1831313",
+      "shares": 7898,
+      "value": 2538101,
+      "reportDate": "2026-10-31",
+      "priorShares": 8663,
+      "change": -765,
+      "pctOut": 0.0143,
+      "action": "Sold"
+    },
+    {
       "fundName": "Eaton Vance Focused Growth Opportunities Fund",
       "registrant": "Eaton Vance Growth Trust",
       "manager": "Morgan Stanley",
@@ -4331,19 +4413,6 @@
       "change": null,
       "pctOut": 0.0142,
       "action": "New"
-    },
-    {
-      "fundName": "iShares Russell Mid-Cap Index Fund",
-      "registrant": "BlackRock Funds",
-      "manager": "BlackRock",
-      "cik": "844779",
-      "shares": 7816,
-      "value": 2785310,
-      "reportDate": "2026-07-31",
-      "priorShares": 7276,
-      "change": 540,
-      "pctOut": 0.014100000000000001,
-      "action": "Bought"
     },
     {
       "fundName": "First Trust Large Cap Growth AlphaDEX Fund",
@@ -4695,6 +4764,19 @@
       "change": 3516,
       "pctOut": 0.0095,
       "action": "Bought"
+    },
+    {
+      "fundName": "Clough Global Dividend and Income Fund",
+      "registrant": "CLOUGH GLOBAL DIVIDEND AND INCOME FUND",
+      "manager": "",
+      "cik": "1288795",
+      "shares": 5139,
+      "value": 1651469,
+      "reportDate": "2026-10-31",
+      "priorShares": null,
+      "change": null,
+      "pctOut": 0.0093,
+      "action": "New"
     },
     {
       "fundName": "Zacks Small/Mid Cap ETF",
@@ -5092,12 +5174,12 @@
       "manager": "BlackRock",
       "cik": "1100663",
       "shares": 3296,
-      "value": 1174563,
-      "reportDate": "2026-07-31",
-      "priorShares": 2550,
-      "change": 746,
+      "value": 1059203,
+      "reportDate": "2026-10-31",
+      "priorShares": 3296,
+      "change": 0,
       "pctOut": 0.006,
-      "action": "Bought"
+      "action": "No Change"
     },
     {
       "fundName": "Federated Hermes Kaufmann Fund II",
@@ -5235,8 +5317,8 @@
       "manager": "BlackRock",
       "cik": "844779",
       "shares": 2759,
-      "value": 983197,
-      "reportDate": "2026-07-31",
+      "value": 886632,
+      "reportDate": "2026-10-31",
       "priorShares": 2759,
       "change": 0,
       "pctOut": 0.005,
@@ -5326,12 +5408,12 @@
       "manager": "FMR (Fidelity)",
       "cik": "892538",
       "shares": 2429,
-      "value": 865598,
-      "reportDate": "2026-07-31",
-      "priorShares": 3719,
-      "change": -1290,
+      "value": 780583,
+      "reportDate": "2026-10-31",
+      "priorShares": 2429,
+      "change": 0,
       "pctOut": 0.0044,
-      "action": "Sold"
+      "action": "No Change"
     },
     {
       "fundName": "Voya RussellTM Mid Cap Index Portfolio",
@@ -5490,6 +5572,19 @@
       "action": "Bought"
     },
     {
+      "fundName": "Dimensional US Sustainability Core 1 ETF",
+      "registrant": "Dimensional ETF Trust",
+      "manager": "Dimensional",
+      "cik": "1816125",
+      "shares": 1900,
+      "value": 610584,
+      "reportDate": "2026-10-31",
+      "priorShares": 1758,
+      "change": 142,
+      "pctOut": 0.0034,
+      "action": "Bought"
+    },
+    {
       "fundName": "WBI BullBear Quality 3000 ETF",
       "registrant": "Absolute Shares Trust",
       "manager": "",
@@ -5527,19 +5622,6 @@
       "change": -767,
       "pctOut": 0.0031999999999999997,
       "action": "Sold"
-    },
-    {
-      "fundName": "Dimensional US Sustainability Core 1 ETF",
-      "registrant": "Dimensional ETF Trust",
-      "manager": "Dimensional",
-      "cik": "1816125",
-      "shares": 1758,
-      "value": 626481,
-      "reportDate": "2026-07-31",
-      "priorShares": 1695,
-      "change": 63,
-      "pctOut": 0.0031999999999999997,
-      "action": "Bought"
     },
     {
       "fundName": "First Trust Multi Cap Growth AlphaDEX Fund",
@@ -5633,6 +5715,19 @@
       "action": "Sold"
     },
     {
+      "fundName": "Morningstar U.S. Equity Fund",
+      "registrant": "Morningstar Funds Trust",
+      "manager": "",
+      "cik": "1699360",
+      "shares": 1629,
+      "value": 523495,
+      "reportDate": "2026-10-30",
+      "priorShares": 1598,
+      "change": 31,
+      "pctOut": 0.0029,
+      "action": "Bought"
+    },
+    {
       "fundName": "Morgan Stanley Pathway Large Cap Equity ETF",
       "registrant": "MORGAN STANLEY PATHWAY FUNDS",
       "manager": "Morgan Stanley",
@@ -5644,19 +5739,6 @@
       "change": -6,
       "pctOut": 0.0029,
       "action": "Sold"
-    },
-    {
-      "fundName": "Morningstar U.S. Equity Fund",
-      "registrant": "Morningstar Funds Trust",
-      "manager": "",
-      "cik": "1699360",
-      "shares": 1598,
-      "value": 569463,
-      "reportDate": "2026-07-31",
-      "priorShares": 1598,
-      "change": 0,
-      "pctOut": 0.0029,
-      "action": "No Change"
     },
     {
       "fundName": "Blackstone Alternative Multi-Strategy Fund",
@@ -5711,19 +5793,6 @@
       "action": "Sold"
     },
     {
-      "fundName": "SA T. Rowe Price VCP Balanced Portfolio",
-      "registrant": "SUNAMERICA SERIES TRUST",
-      "manager": "T. Rowe Price",
-      "cik": "892538",
-      "shares": 1440,
-      "value": 513158,
-      "reportDate": "2026-07-31",
-      "priorShares": 71,
-      "change": 1369,
-      "pctOut": 0.0026,
-      "action": "Bought"
-    },
-    {
       "fundName": "1290 VT SmartBeta Equity ESG Portfolio",
       "registrant": "EQ Advisors Trust",
       "manager": "",
@@ -5768,12 +5837,25 @@
       "manager": "T. Rowe Price",
       "cik": "892538",
       "shares": 1355,
-      "value": 482868,
-      "reportDate": "2026-07-31",
-      "priorShares": 45,
-      "change": 1310,
+      "value": 435443,
+      "reportDate": "2026-10-31",
+      "priorShares": 1355,
+      "change": 0,
       "pctOut": 0.0024000000000000002,
-      "action": "Bought"
+      "action": "No Change"
+    },
+    {
+      "fundName": "SA T. Rowe Price VCP Balanced Portfolio",
+      "registrant": "SUNAMERICA SERIES TRUST",
+      "manager": "T. Rowe Price",
+      "cik": "892538",
+      "shares": 1314,
+      "value": 422267,
+      "reportDate": "2026-10-31",
+      "priorShares": 1440,
+      "change": -126,
+      "pctOut": 0.0024000000000000002,
+      "action": "Sold"
     },
     {
       "fundName": "AXS Knowledge Leaders ETF",
@@ -5824,6 +5906,19 @@
       "reportDate": "2026-09-30",
       "priorShares": 1165,
       "change": 102,
+      "pctOut": 0.0023,
+      "action": "Bought"
+    },
+    {
+      "fundName": "Dimensional US Large Cap Core Equity Market ETF",
+      "registrant": "Dimensional ETF Trust",
+      "manager": "Dimensional",
+      "cik": "1816125",
+      "shares": 1256,
+      "value": 403628,
+      "reportDate": "2026-10-31",
+      "priorShares": 923,
+      "change": 333,
       "pctOut": 0.0023,
       "action": "Bought"
     },
@@ -6140,19 +6235,6 @@
       "action": "Bought"
     },
     {
-      "fundName": "Dimensional US Large Cap Core Equity Market ETF",
-      "registrant": "Dimensional ETF Trust",
-      "manager": "Dimensional",
-      "cik": "1816125",
-      "shares": 923,
-      "value": 328920,
-      "reportDate": "2026-07-31",
-      "priorShares": null,
-      "change": null,
-      "pctOut": 0.0017,
-      "action": "New"
-    },
-    {
       "fundName": "VOYA RUSSELLTM MID CAP GROWTH INDEX PORTFOLIO",
       "registrant": "Voya VARIABLE PORTFOLIOS INC",
       "manager": "Voya",
@@ -6340,12 +6422,12 @@
       "manager": "",
       "cik": "1831313",
       "shares": 717,
-      "value": 255510,
-      "reportDate": "2026-07-31",
-      "priorShares": 704,
-      "change": 13,
+      "value": 230415,
+      "reportDate": "2026-10-31",
+      "priorShares": 717,
+      "change": 0,
       "pctOut": 0.0013,
-      "action": "Bought"
+      "action": "No Change"
     },
     {
       "fundName": "BlackRock Sustainable Aware Advantage Large Cap Core Fund",
@@ -6855,19 +6937,6 @@
       "action": "Bought"
     },
     {
-      "fundName": "SA Schroders VCP Global Allocation Portfolio",
-      "registrant": "SUNAMERICA SERIES TRUST",
-      "manager": "",
-      "cik": "892538",
-      "shares": 258,
-      "value": 91941,
-      "reportDate": "2026-07-31",
-      "priorShares": 223,
-      "change": 35,
-      "pctOut": 0.0005,
-      "action": "Bought"
-    },
-    {
       "fundName": "Destinations Small-Mid Cap Equity Fund",
       "registrant": "Brinker Capital Destinations Trust",
       "manager": "",
@@ -7022,6 +7091,19 @@
       "change": null,
       "pctOut": 0.00030000000000000003,
       "action": "New"
+    },
+    {
+      "fundName": "SA Schroders VCP Global Allocation Portfolio",
+      "registrant": "SUNAMERICA SERIES TRUST",
+      "manager": "",
+      "cik": "892538",
+      "shares": 180,
+      "value": 57845,
+      "reportDate": "2026-10-31",
+      "priorShares": 258,
+      "change": -78,
+      "pctOut": 0.00030000000000000003,
+      "action": "Sold"
     },
     {
       "fundName": "Strategic Allocation: Conservative Fund",
@@ -7535,11 +7617,11 @@
       "registrant": "Morningstar Funds Trust",
       "manager": "",
       "cik": "1699360",
-      "shares": 15,
-      "value": 5345,
-      "reportDate": "2026-07-31",
-      "priorShares": 1614,
-      "change": -1599,
+      "shares": 14,
+      "value": 4499,
+      "reportDate": "2026-10-30",
+      "priorShares": 15,
+      "change": -1,
       "pctOut": 0,
       "action": "Sold"
     },

@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T13:54:04.627Z",
+  "lastUpdated": "2026-12-28T21:28:59.974Z",
   "peers": [
     {
       "name": "RTX Corp.",
@@ -366,12 +366,6 @@
           "value": 1158061899
         },
         {
-          "fund": "SPDR DOW JONES INDUSTRIAL AVERAGE ETF TRUST  (DIA)",
-          "manager": "State Street",
-          "shares": 5116762,
-          "value": 1105936939
-        },
-        {
           "fund": "WASHINGTON MUTUAL INVESTORS FUND",
           "manager": "Capital Group (American Funds)",
           "shares": 4980264,
@@ -382,6 +376,12 @@
           "manager": "Capital Group (American Funds)",
           "shares": 4989805,
           "value": 928353220
+        },
+        {
+          "fund": "SPDR DOW JONES INDUSTRIAL AVERAGE ETF TRUST  (DIA)",
+          "manager": "State Street",
+          "shares": 5179069,
+          "value": 888469287
         },
         {
           "fund": "SELECT SECTOR SPDR TRUST",
@@ -432,16 +432,16 @@
           "value": 363092761
         },
         {
-          "fund": "BLACKROCK EQUITY DIVIDEND FUND",
-          "manager": "BlackRock",
-          "shares": 1673877,
-          "value": 361791775
-        },
-        {
           "fund": "FIDELITY DESTINY PORTFOLIOS",
           "manager": "FMR (Fidelity)",
           "shares": 1532273,
           "value": 285079392
+        },
+        {
+          "fund": "BLACKROCK EQUITY DIVIDEND FUND",
+          "manager": "BlackRock",
+          "shares": 1624437,
+          "value": 278672167
         },
         {
           "fund": "NEW PERSPECTIVE FUND",
@@ -642,12 +642,6 @@
           "value": 325498378
         },
         {
-          "fund": "iSHARES TRUST",
-          "manager": "BlackRock",
-          "shares": 1396004,
-          "value": 278111917
-        },
-        {
           "fund": "VARIABLE INSURANCE PRODUCTS FUND II",
           "manager": "",
           "shares": 1185000,
@@ -682,6 +676,12 @@
           "manager": "MFS",
           "shares": 726074,
           "value": 177851826
+        },
+        {
+          "fund": "FIDELITY SELECT PORTFOLIOS",
+          "manager": "FMR (Fidelity)",
+          "shares": 722500,
+          "value": 176976375
         }
       ]
     },
@@ -864,12 +864,6 @@
           "value": 335942689
         },
         {
-          "fund": "VANGUARD INSTITUTIONAL INDEX FUNDS",
-          "manager": "Vanguard Group",
-          "shares": 292395,
-          "value": 316546827
-        },
-        {
           "fund": "Franklin Custodian Funds",
           "manager": "Franklin Resources",
           "shares": 200000,
@@ -910,6 +904,12 @@
           "manager": "Capital Group (American Funds)",
           "shares": 117855,
           "value": 147834955
+        },
+        {
+          "fund": "T. Rowe Price Blue Chip Growth Fund, Inc.",
+          "manager": "T. Rowe Price",
+          "shares": 127897,
+          "value": 138461292
         }
       ]
     },
@@ -2016,12 +2016,6 @@
           "value": 11363608
         },
         {
-          "fund": "Dimensional ETF Trust",
-          "manager": "Dimensional",
-          "shares": 48782,
-          "value": 10049092
-        },
-        {
           "fund": "VANGUARD VALLEY FORGE FUNDS",
           "manager": "Vanguard Group",
           "shares": 54068,
@@ -2050,6 +2044,12 @@
           "manager": "Vanguard Group",
           "shares": 31913,
           "value": 7818685
+        },
+        {
+          "fund": "NORTHERN LIGHTS FUND TRUST II",
+          "manager": "",
+          "shares": 43693,
+          "value": 7298042
         }
       ]
     }
