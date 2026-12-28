@@ -43,6 +43,12 @@ const ACTION_COLORS: Record<Action, string> = {
   "Not Filed Yet": "bg-purple-100 text-purple-800 border-purple-200",
   Confidential:    "bg-slate-100 text-slate-700 border-slate-300",
 };
+// "Not Filed Yet" rows still unfiled after the 13F deadline (h.missedDeadline).
+const MISSED_DEADLINE_COLORS = "bg-rose-50 text-rose-700 border-rose-300 border-dashed";
+
+// "2026-11-16" -> "Nov 16, 2026"
+const fmtDeadline = (d: string) =>
+  new Date(`${d}T00:00:00Z`).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" });
 
 const ACTION_FILTER_ORDER: (Action | "All")[] = [
   "All", "New Position", "Bought", "Sold", "Sell Out", "No Change", "Not Filed Yet", "Confidential",
@@ -162,7 +168,11 @@ export default function Dashboard({
       const shares = notFiled ? h.priorShares : h.currentShares;
       if (shares == null) return;
       const value = notFiled ? null : h.currentValue;
-      const action = notFiled ? (h.action === "Confidential" ? "Confidential filing (last-filed shown)" : "Not filed yet (last-filed shown)") : h.action;
+      const action = notFiled
+        ? (h.action === "Confidential" ? "Confidential filing (last-filed shown)"
+          : h.missedDeadline ? "Missed 13F deadline (last-filed shown)"
+          : "Not filed yet (last-filed shown)")
+        : h.action;
       const key = normName(h.filerName);
       const prev = map[key];
       if (prev) {
@@ -186,6 +196,14 @@ export default function Dashboard({
     }
     return map;
   }, [hei, heia, investorStyles, esg, peerOverlap]);
+
+  // Once the 13F deadline has passed, every remaining "Not Filed Yet" holder has
+  // missed it: relabel the card, filter and badges so nobody reads them as pending.
+  const missedDeadline = !!data?.holdings.some((h) => h.missedDeadline);
+  const label = (a: Action | "All") => (a === "Not Filed Yet" && missedDeadline ? "Missed Deadline" : a);
+  const missedTitle = data?.filingDeadline
+    ? `No 13F filed for the quarter ended ${fmtDeadline(data.currentPeriod)}; it was due ${fmtDeadline(data.filingDeadline)}. Shares shown are from their last filing.`
+    : "No 13F filed by the deadline. Shares shown are from their last filing.";
 
   const summary = useMemo(() => {
     if (!data) return null;
@@ -422,11 +440,14 @@ export default function Dashboard({
                 { label: "Sellers",       key: "Sold",          color: "text-amber-600",  bg: "bg-amber-50",  border: "border-amber-100" },
                 { label: "Sell Outs",     key: "Sell Out",      color: "text-red-600",    bg: "bg-red-50",    border: "border-red-100" },
                 { label: "No Change",     key: "No Change",     color: "text-gray-600",   bg: "bg-gray-50",   border: "border-gray-200" },
-                { label: "Not Filed Yet", key: "Not Filed Yet", color: "text-purple-600", bg: "bg-purple-50", border: "border-purple-100" },
+                missedDeadline
+                  ? { label: "Missed Deadline", key: "Not Filed Yet", color: "text-rose-600", bg: "bg-rose-50", border: "border-rose-200" } as const
+                  : { label: "Not Filed Yet", key: "Not Filed Yet", color: "text-purple-600", bg: "bg-purple-50", border: "border-purple-100" } as const,
               ] as const
             ).map(({ label, key, color, bg, border }) => (
               <button
                 key={key}
+                title={key === "Not Filed Yet" && missedDeadline ? missedTitle : undefined}
                 onClick={() => setActionFilter(actionFilter === key ? "All" : key)}
                 className={`rounded-xl border p-4 text-left transition-all ${bg} ${border} ${
                   actionFilter === key ? "ring-2 ring-offset-1 ring-blue-500" : "hover:shadow-sm"
@@ -467,7 +488,7 @@ export default function Dashboard({
                     : "bg-white text-gray-600 border-gray-300 hover:border-gray-400"
                 }`}
               >
-                {a}
+                {label(a)}
               </button>
             ))}
             <button
@@ -500,7 +521,7 @@ export default function Dashboard({
           <div className="px-4 py-3 border-b border-gray-100 flex items-center justify-between">
             <span className="text-sm font-medium text-gray-700">
               {filtered.length.toLocaleString()} institution{filtered.length !== 1 ? "s" : ""}
-              {actionFilter !== "All" && ` · ${actionFilter}`}
+              {actionFilter !== "All" && ` · ${label(actionFilter)}`}
             </span>
           </div>
 
@@ -597,9 +618,15 @@ export default function Dashboard({
                         </span>
                       </td>
                       <td className="px-4 py-3 text-center">
-                        <span className={`inline-block px-2.5 py-0.5 text-xs font-semibold rounded-full border ${ACTION_COLORS[h.action]}`}>
-                          {h.action}
-                        </span>
+                        {h.missedDeadline ? (
+                          <span title={missedTitle} className={`inline-block px-2.5 py-0.5 text-xs font-semibold rounded-full border whitespace-nowrap ${MISSED_DEADLINE_COLORS}`}>
+                            Missed Deadline
+                          </span>
+                        ) : (
+                          <span className={`inline-block px-2.5 py-0.5 text-xs font-semibold rounded-full border ${ACTION_COLORS[h.action]}`}>
+                            {h.action}
+                          </span>
+                        )}
                       </td>
                     </tr>
                     );

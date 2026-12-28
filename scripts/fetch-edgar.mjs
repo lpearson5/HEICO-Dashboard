@@ -162,14 +162,24 @@ function mostRecentQuarterEnd(today) {
 // business days of buffer for deadline-day filings to reach EDGAR's index.
 // e.g. Q3-2026: Sep 30 + 45 = Sat Nov 14 → deadline Mon Nov 16 → settled Wed Nov 18.
 // Switching any earlier makes deadline-day filers look like sellouts.
-function quarterSettledDate(qeStr) {
+const skipWeekend = d => { while (d.getUTCDay() === 0 || d.getUTCDay() === 6) d.setUTCDate(d.getUTCDate() + 1); return d; };
+
+// The SEC 13F deadline itself: quarter-end + 45 days, weekend → Monday.
+function filingDeadline(qeStr) {
   const d = new Date(`${qeStr}T00:00:00Z`);
   d.setUTCDate(d.getUTCDate() + 45);
-  const skipWeekend = () => { while (d.getUTCDay() === 0 || d.getUTCDay() === 6) d.setUTCDate(d.getUTCDate() + 1); };
-  skipWeekend();
-  for (let i = 0; i < 2; i++) { d.setUTCDate(d.getUTCDate() + 1); skipWeekend(); }
+  return skipWeekend(d);
+}
+
+function quarterSettledDate(qeStr) {
+  const d = filingDeadline(qeStr);
+  for (let i = 0; i < 2; i++) { d.setUTCDate(d.getUTCDate() + 1); skipWeekend(d); }
   return d;
 }
+
+// A holder still without a filing once the quarter has settled (deadline + 2
+// business days) has missed the 13F deadline, not merely "not filed yet".
+const pastDeadline = (qeStr, today) => quarterSettledDate(qeStr).getTime() <= today.getTime();
 
 // The most recent quarter that has settled (see above). Used for the quarterly
 // Ownership Report and peer reports.
@@ -264,6 +274,33 @@ function parseInfoTable(xml) {
   return out;
 }
 
+// Cover page (primary_doc.xml) of a filing whose info table is only the CUSIP
+// 000000000 placeholder: confidential if it says holdings were omitted under a
+// confidential-treatment request, or it claims entries/value the table doesn't
+// show. An empty report (tableEntryTotal 0, nVerses Capital Q3-2026) is a filer
+// that reported no 13F securities, i.e. a real exit. Unreadable → stay
+// confidential (never risk a false sellout).
+async function isConfidentialFiling(cik, accession) {
+  const noD = accession.replace(/-/g, "");
+  const cover = await getRetry(`https://www.sec.gov/Archives/edgar/data/${cik}/${noD}/primary_doc.xml`);
+  if (!cover) return true;
+  const tag = t => (cover.match(new RegExp(`<(?:\\w+:)?${t}>\\s*([^<]*?)\\s*<`, "i")) || [])[1];
+  if (/^(true|y)/i.test(tag("isConfidentialOmitted") ?? "")) return true;
+  return Number(tag("tableEntryTotal") ?? 0) > 1 || Number(tag("tableValueTotal") ?? 0) > 0;
+}
+
+// Older cache records flagged confidential from the placeholder row alone: check
+// their cover pages once (sets confChecked). Runs before anything reads the cache.
+async function recheckConfidential(cache) {
+  for (const [accession, rec] of Object.entries(cache)) {
+    if (accession.startsWith("_") || !rec?.ok || !rec.confidential || rec.confChecked) continue;
+    rec.confidential = await isConfidentialFiling(rec.cik, accession);
+    rec.confChecked = true;
+    console.log(`  cover-page check: ${rec.name} ${rec.period} → ${rec.confidential ? "confidential" : "empty report (no holdings)"}`);
+    await sleep(150);
+  }
+}
+
 async function fetchFiling(h, cache) {
   // Reuse cache only for successful fetches; retry past failures (filings are
   // immutable, so a success never needs re-fetching).
@@ -281,9 +318,12 @@ async function fetchFiling(h, cache) {
   const positions = xml ? parseInfoTable(xml) : {};
   // Confidential-treatment filings (e.g. Norges Bank) replace the whole holdings
   // table with one placeholder row (CUSIP 000000000). That tells us nothing about
-  // HEICO — it must never be read as a sellout.
-  const confidential = !!xml && /<(?:\w+:)?cusip>\s*0{9}\s*</i.test(xml);
-  const rec = { cik: h.cik, name: h.name, period: h.period, fileDate: h.fileDate ?? null, positions, confidential, ok: !!xml };
+  // HEICO — it must never be read as a sellout. But an EMPTY report (0 holdings,
+  // e.g. nVerses Capital Q3-2026) uses the same placeholder row, so confirm on
+  // the cover page (see isConfidentialFiling).
+  const placeholder = !!xml && /<(?:\w+:)?cusip>\s*0{9}\s*</i.test(xml);
+  const confidential = placeholder ? await isConfidentialFiling(h.cik, h.accession) : false;
+  const rec = { cik: h.cik, name: h.name, period: h.period, fileDate: h.fileDate ?? null, positions, confidential, confChecked: true, ok: !!xml };
   if (rec.ok) cache[h.accession] = rec;   // don't persist failures
   return rec;
 }
@@ -561,6 +601,8 @@ async function main() {
   console.log("=== HEICO 13F Fetch (full-text search) ===");
   mkdirSync(DATA_DIR, { recursive: true });
   const cache = loadCache();
+  await recheckConfidential(cache);
+  saveCache(cache);
 
   // Live shares outstanding (for "% of shares outstanding" everywhere).
   const liveShares = await getSharesOutstanding();
@@ -733,13 +775,19 @@ async function main() {
         if (nv.exited && h.action === "Not Filed Yet") h.action = "Sell Out";
       }
       if (curByCik.get(h.filerCik)?.valueScaled) h.valueScaled = true;
+      // Still no 13F (and no 13F-NT) once the deadline has passed: flag it so the
+      // dashboard says "Missed Deadline" instead of implying a filing is on its way.
+      if (h.action === "Not Filed Yet" && !h.noticeReportedBy && pastDeadline(current, today)) h.missedDeadline = true;
     }
     annotateNewThisWeek(holdings, curFileDateByCik, today);
     const withPos  = holdings.filter(x => x.currentShares != null).length;
     const newCount = holdings.filter(x => x.newThisWeek).length;
+    const missed   = holdings.filter(x => x.missedDeadline);
+    if (missed.length) console.log(`  ${ticker}: ${missed.length} holder(s) missed the ${ymd(filingDeadline(current))} deadline: ${missed.map(x => x.filerName).join("; ")}`);
     writeFileSync(join(DATA_DIR, `${ticker.toLowerCase()}.json`), JSON.stringify({
       ticker, cusip: CUSIPS[ticker],
       currentPeriod: current, priorPeriod: prior,
+      filingDeadline: ymd(filingDeadline(current)),
       lastUpdated: today.toISOString(),
       holdings,
     }, null, 2));
@@ -892,12 +940,30 @@ async function buildMonthly(allHits, counts, cache, today) {
     const confidentialCiks = new Set(Object.entries(cache)
       .filter(([a, r]) => !a.startsWith("_") && r?.ok && r.confidential && r.period === quarters[0])
       .map(([, r]) => String(r.cik)));
+    // Held last quarter, nothing now: a Sellout only if they actually filed this
+    // quarter (a 13F-HR or a 13F-NT). Otherwise they missed the deadline and the
+    // position is unknown (Tredje AP-fonden, SG Americas… Q3-2026 showed as
+    // false sellouts). This quarter is past its deadline by construction.
+    const filedCur = new Set(Object.entries(cache)
+      .filter(([a, r]) => !a.startsWith("_") && r?.ok && r.period === quarters[0])
+      .map(([, r]) => String(r.cik)));
+    const missedCiks = new Set();
+    for (const [cik, byP] of byCik) {
+      if (byP[quarters[0]] || !byP[quarters[1]] || filedCur.has(String(cik))) continue;
+      const key = `${cik}|${quarters[0]}`;
+      if (cache._notice?.[key]) continue;
+      if (await findCurrentFiling(cik, quarters[0], cache)) continue;
+      if (await findNoticeFiling(cik, quarters[0], cache)) continue;
+      missedCiks.add(String(cik));
+    }
     const records = [];
     for (const [cik, byP] of byCik) {
       const shares = quarters.map(p => byP[p]?.shares ?? null);
       const cur = shares[0], prev = shares[1];
       const curPos = byP[quarters[0]];
-      const netChg = cur != null && prev != null ? cur - prev
+      const unknownNow = cur == null && prev != null && (confidentialCiks.has(String(cik)) || missedCiks.has(String(cik)));
+      const netChg = unknownNow ? null
+        : cur != null && prev != null ? cur - prev
         : cur != null ? cur : prev != null ? -prev : null;
       records.push({
         filerName: nameByCik.get(cik) ?? "Unknown",
@@ -906,7 +972,9 @@ async function buildMonthly(allHits, counts, cache, today) {
         netChg,
         currentValue: curPos?.value ?? null,
         pctOut: cur != null ? Math.round(cur / outShares * 1e4) / 1e4 * 100 : null,
-        action: cur == null && prev != null && confidentialCiks.has(String(cik)) ? "Confidential" : monthlyAction(cur, prev),
+        action: cur == null && prev != null && confidentialCiks.has(String(cik)) ? "Confidential"
+          : cur == null && prev != null && missedCiks.has(String(cik)) ? "Missed Deadline"
+          : monthlyAction(cur, prev),
         discretion: curPos?.discretion ?? null,   // SOLE / DFND / OTR
         voteSole: curPos?.voteSole ?? null,
         voteShared: curPos?.voteShared ?? null,
@@ -928,18 +996,21 @@ async function buildMonthly(allHits, counts, cache, today) {
       bought:     records.filter(r => r.action === "Bought").length,
       sold:       records.filter(r => r.action === "Sold").length,
       held:       records.filter(r => r.action === "No Change" && r.shares[0] != null).length,
+      missedDeadline: missedCiks.size,
     };
     const top10    = heldCur.slice(0, 10);
     const newList  = records.filter(r => r.action === "New").sort((a, b) => (b.shares[0] ?? 0) - (a.shares[0] ?? 0));
     const sellouts = records.filter(r => r.action === "Sellout").sort((a, b) => (b.shares[1] ?? 0) - (a.shares[1] ?? 0));
+    const missedDeadline = records.filter(r => r.action === "Missed Deadline").sort((a, b) => (b.shares[1] ?? 0) - (a.shares[1] ?? 0));
 
     writeFileSync(join(DATA_DIR, `monthly-${ticker.toLowerCase()}.json`), JSON.stringify({
       ticker, cusip: CUSIPS[ticker],
       quarters, sharesOutstanding: outShares,
+      filingDeadline: ymd(filingDeadline(quarters[0])),
       lastUpdated: today.toISOString(),
-      summary, top10, newHolders: newList, sellouts, holdings: records,
+      summary, top10, newHolders: newList, sellouts, missedDeadline, holdings: records,
     }, null, 2));
-    console.log(`  monthly ${ticker}: ${summary.institutions} holders, ${summary.pctOut.toFixed(2)}% of shares; ${summary.newHolders} new, ${summary.sellouts} sellouts`);
+    console.log(`  monthly ${ticker}: ${summary.institutions} holders, ${summary.pctOut.toFixed(2)}% of shares; ${summary.newHolders} new, ${summary.sellouts} sellouts, ${missedCiks.size} missed deadline`);
   }
 }
 

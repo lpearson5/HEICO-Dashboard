@@ -17,6 +17,7 @@ export interface Holding {
   mergedFrom?: { name: string; cik: string; priorShares: number }[];
   noticeReportedBy?: string[]; // this filer filed a 13F-NT; holdings reported by these managers
   valueScaled?: boolean;       // filer reported value in $ thousands; scaled to dollars
+  missedDeadline?: boolean;    // "Not Filed Yet" past the 13F filing deadline
 }
 
 export interface TickerData {
@@ -24,12 +25,13 @@ export interface TickerData {
   cusip: string;
   currentPeriod: string;
   priorPeriod: string;
+  filingDeadline?: string;     // SEC 13F deadline for currentPeriod (YYYY-MM-DD)
   lastUpdated: string;
   holdings: Holding[];
 }
 
 // ── Monthly snapshot (Phase 1: 13F, 4-quarter history) ──
-export type MonthlyAction = "New" | "Bought" | "Sold" | "Sellout" | "No Change" | "Confidential";
+export type MonthlyAction = "New" | "Bought" | "Sold" | "Sellout" | "No Change" | "Confidential" | "Missed Deadline";
 
 export interface MonthlyHolding {
   filerName: string;
@@ -56,6 +58,7 @@ export interface MonthlySummary {
   bought: number;
   sold: number;
   held: number;
+  missedDeadline?: number;
 }
 
 export interface MonthlyData {
@@ -68,6 +71,8 @@ export interface MonthlyData {
   top10: MonthlyHolding[];
   newHolders: MonthlyHolding[];
   sellouts: MonthlyHolding[];
+  missedDeadline?: MonthlyHolding[]; // held last quarter, no 13F by the deadline
+  filingDeadline?: string;     // SEC 13F deadline for quarters[0] (YYYY-MM-DD)
   holdings: MonthlyHolding[];
 }
 

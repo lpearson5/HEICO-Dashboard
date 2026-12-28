@@ -94,13 +94,14 @@ function structural() {
       add("INFO", "notice-pending", `${t}: ${h.filerName} filed a 13F-NT (reported by ${h.noticeReportedBy.join(", ")}), but none of those managers lists HEICO yet`);
 
     // 6d. Late filers: still "Not Filed Yet" more than 7 days past the 13F
-    // deadline (45 days after quarter end). Informational — real late filers exist.
+    // deadline (45 days after quarter end, weekend → Monday; the pipeline writes
+    // it as filingDeadline). Informational — real late filers exist.
     if (d.currentPeriod) {
-      const deadline = Date.parse(d.currentPeriod) + 45 * 86_400_000;
+      const deadline = d.filingDeadline ? Date.parse(d.filingDeadline) : Date.parse(d.currentPeriod) + 45 * 86_400_000;
       const late = (Date.now() - deadline) / 86_400_000;
       const nf = d.holdings.filter((h) => h.action === "Not Filed Yet");
       if (late > 7 && nf.length)
-        add("INFO", "late-filers", `${t}: ${nf.length} holder(s) still unfiled ${Math.floor(late)} days past the ${d.currentPeriod} 13F deadline: ${nf.map((h) => h.filerName).join("; ")}`);
+        add("INFO", "late-filers", `${t}: ${nf.length} holder(s) missed the ${d.filingDeadline ?? d.currentPeriod} 13F deadline (${Math.floor(late)} days ago): ${nf.map((h) => h.filerName).join("; ")}`);
     }
   }
 

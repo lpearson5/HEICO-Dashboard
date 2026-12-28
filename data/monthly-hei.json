@@ -8,16 +8,18 @@
     "2025-12-31"
   ],
   "sharesOutstanding": 55309782,
-  "lastUpdated": "2026-12-27T17:20:12.624Z",
+  "filingDeadline": "2026-11-16",
+  "lastUpdated": "2026-12-28T13:54:04.627Z",
   "summary": {
     "institutions": 777,
     "totalShares": 43463654,
     "pctOut": 78.58000000000001,
     "newHolders": 74,
-    "sellouts": 79,
+    "sellouts": 76,
     "bought": 277,
     "sold": 277,
-    "held": 149
+    "held": 149,
+    "missedDeadline": 4
   },
   "top10": [
     {
@@ -1559,24 +1561,6 @@
       "voteNone": null
     },
     {
-      "filerName": "SG Americas Securities, LLC",
-      "filerCik": "1313360",
-      "shares": [
-        null,
-        37867,
-        7198,
-        16943
-      ],
-      "netChg": -37867,
-      "currentValue": null,
-      "pctOut": null,
-      "action": "Sellout",
-      "discretion": null,
-      "voteSole": null,
-      "voteShared": null,
-      "voteNone": null
-    },
-    {
       "filerName": "VOLORIDGE INVESTMENT MANAGEMENT, LLC",
       "filerCik": "1556921",
       "shares": [
@@ -1694,24 +1678,6 @@
         6265
       ],
       "netChg": -6000,
-      "currentValue": null,
-      "pctOut": null,
-      "action": "Sellout",
-      "discretion": null,
-      "voteSole": null,
-      "voteShared": null,
-      "voteNone": null
-    },
-    {
-      "filerName": "Summit Trail Advisors, LLC",
-      "filerCik": "1698478",
-      "shares": [
-        null,
-        5420,
-        6195,
-        6518
-      ],
-      "netChg": -5420,
       "currentValue": null,
       "pctOut": null,
       "action": "Sellout",
@@ -2225,6 +2191,24 @@
       "voteNone": null
     },
     {
+      "filerName": "nVerses Capital, LLC",
+      "filerCik": "2011399",
+      "shares": [
+        null,
+        653,
+        null,
+        794
+      ],
+      "netChg": -653,
+      "currentValue": null,
+      "pctOut": null,
+      "action": "Sellout",
+      "discretion": null,
+      "voteSole": null,
+      "voteShared": null,
+      "voteNone": null
+    },
+    {
       "filerName": "Claret Asset Management Corp",
       "filerCik": "1735513",
       "shares": [
@@ -2567,24 +2551,6 @@
       "voteNone": null
     },
     {
-      "filerName": "Silicon Valley Capital Partners",
-      "filerCik": "1673633",
-      "shares": [
-        null,
-        71,
-        71,
-        71
-      ],
-      "netChg": -71,
-      "currentValue": null,
-      "pctOut": null,
-      "action": "Sellout",
-      "discretion": null,
-      "voteSole": null,
-      "voteShared": null,
-      "voteNone": null
-    },
-    {
       "filerName": "INTERNATIONAL ASSETS INVESTMENT MANAGEMENT, LLC",
       "filerCik": "1818604",
       "shares": [
@@ -2594,24 +2560,6 @@
         70
       ],
       "netChg": -60,
-      "currentValue": null,
-      "pctOut": null,
-      "action": "Sellout",
-      "discretion": null,
-      "voteSole": null,
-      "voteShared": null,
-      "voteNone": null
-    },
-    {
-      "filerName": "CVA Family Office, LLC",
-      "filerCik": "1802084",
-      "shares": [
-        null,
-        55,
-        59,
-        36
-      ],
-      "netChg": -55,
       "currentValue": null,
       "pctOut": null,
       "action": "Sellout",
@@ -2957,6 +2905,80 @@
       "currentValue": null,
       "pctOut": null,
       "action": "Sellout",
+      "discretion": null,
+      "voteSole": null,
+      "voteShared": null,
+      "voteNone": null
+    }
+  ],
+  "missedDeadline": [
+    {
+      "filerName": "SG Americas Securities, LLC",
+      "filerCik": "1313360",
+      "shares": [
+        null,
+        37867,
+        7198,
+        16943
+      ],
+      "netChg": null,
+      "currentValue": null,
+      "pctOut": null,
+      "action": "Missed Deadline",
+      "discretion": null,
+      "voteSole": null,
+      "voteShared": null,
+      "voteNone": null
+    },
+    {
+      "filerName": "Summit Trail Advisors, LLC",
+      "filerCik": "1698478",
+      "shares": [
+        null,
+        5420,
+        6195,
+        6518
+      ],
+      "netChg": null,
+      "currentValue": null,
+      "pctOut": null,
+      "action": "Missed Deadline",
+      "discretion": null,
+      "voteSole": null,
+      "voteShared": null,
+      "voteNone": null
+    },
+    {
+      "filerName": "Silicon Valley Capital Partners",
+      "filerCik": "1673633",
+      "shares": [
+        null,
+        71,
+        71,
+        71
+      ],
+      "netChg": null,
+      "currentValue": null,
+      "pctOut": null,
+      "action": "Missed Deadline",
+      "discretion": null,
+      "voteSole": null,
+      "voteShared": null,
+      "voteNone": null
+    },
+    {
+      "filerName": "CVA Family Office, LLC",
+      "filerCik": "1802084",
+      "shares": [
+        null,
+        55,
+        59,
+        36
+      ],
+      "netChg": null,
+      "currentValue": null,
+      "pctOut": null,
+      "action": "Missed Deadline",
       "discretion": null,
       "voteSole": null,
       "voteShared": null,
@@ -17517,7 +17539,7 @@
       "netChg": -653,
       "currentValue": null,
       "pctOut": null,
-      "action": "Confidential",
+      "action": "Sellout",
       "discretion": null,
       "voteSole": null,
       "voteShared": null,
@@ -17892,10 +17914,10 @@
         71,
         71
       ],
-      "netChg": -71,
+      "netChg": null,
       "currentValue": null,
       "pctOut": null,
-      "action": "Sellout",
+      "action": "Missed Deadline",
       "discretion": null,
       "voteSole": null,
       "voteShared": null,
@@ -19828,13 +19850,13 @@
       "voteNone": null
     },
     {
-      "filerName": "Sachetta, LLC",
-      "filerCik": "2010574",
+      "filerName": "PICTON MAHONEY ASSET MANAGEMENT",
+      "filerCik": "1539041",
       "shares": [
         null,
         null,
-        9,
-        10
+        1248,
+        1173
       ],
       "netChg": null,
       "currentValue": null,
@@ -19846,13 +19868,13 @@
       "voteNone": null
     },
     {
-      "filerName": "PICTON MAHONEY ASSET MANAGEMENT",
-      "filerCik": "1539041",
+      "filerName": "Sachetta, LLC",
+      "filerCik": "2010574",
       "shares": [
         null,
         null,
-        1248,
-        1173
+        9,
+        10
       ],
       "netChg": null,
       "currentValue": null,
@@ -19926,10 +19948,10 @@
         59,
         36
       ],
-      "netChg": -55,
+      "netChg": null,
       "currentValue": null,
       "pctOut": null,
-      "action": "Sellout",
+      "action": "Missed Deadline",
       "discretion": null,
       "voteSole": null,
       "voteShared": null,
@@ -19944,10 +19966,10 @@
         6195,
         6518
       ],
-      "netChg": -5420,
+      "netChg": null,
       "currentValue": null,
       "pctOut": null,
-      "action": "Sellout",
+      "action": "Missed Deadline",
       "discretion": null,
       "voteSole": null,
       "voteShared": null,
@@ -20070,7 +20092,7 @@
         null,
         30539
       ],
-      "netChg": -27151,
+      "netChg": null,
       "currentValue": null,
       "pctOut": null,
       "action": "Confidential",
@@ -20646,10 +20668,10 @@
         7198,
         16943
       ],
-      "netChg": -37867,
+      "netChg": null,
       "currentValue": null,
       "pctOut": null,
-      "action": "Sellout",
+      "action": "Missed Deadline",
       "discretion": null,
       "voteSole": null,
       "voteShared": null,

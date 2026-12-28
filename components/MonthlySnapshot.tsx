@@ -10,6 +10,7 @@ const ACTION_COLORS: Record<MonthlyAction, string> = {
   Sellout:     "bg-red-100 text-red-800 border-red-200",
   "No Change": "bg-gray-100 text-gray-600 border-gray-200",
   Confidential: "bg-slate-100 text-slate-700 border-slate-300",
+  "Missed Deadline": "bg-rose-50 text-rose-700 border-rose-300 border-dashed",
 };
 
 function fmt(n: number | null): string {
@@ -25,6 +26,10 @@ function fmtValue(n: number | null): string {
   if (n >= 1_000_000)     return `$${(n / 1_000_000).toFixed(1)}M`;
   if (n >= 1_000)         return `$${(n / 1_000).toFixed(1)}K`;
   return `$${n}`;
+}
+// "2026-11-16" -> "Nov 16, 2026"
+function fmtDate(d: string): string {
+  return new Date(`${d}T00:00:00Z`).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" });
 }
 // "2026-03-31" -> "Q1 2026"
 function qLabel(period: string): string {
@@ -170,6 +175,13 @@ export default function MonthlySnapshot({ data, funds, beneficial, peers }: { da
         <ListCard title={`Sold Out — 13F Institutions (${data.sellouts.length})`} accent="text-red-700"
           rows={data.sellouts} valueOf={(h) => h.shares[1]} />
       </div>
+      {data.missedDeadline && data.missedDeadline.length > 0 && (
+        <ListCard
+          title={`Missed Filing Deadline — no ${qLabel(quarters[0])} 13F${data.filingDeadline ? ` (due ${fmtDate(data.filingDeadline)})` : ""} (${data.missedDeadline.length})`}
+          accent="text-rose-700"
+          rows={data.missedDeadline} valueOf={(h) => h.shares[1]}
+          note={`Held HEICO in ${qLabel(quarters[1])} (shares shown) but have not filed a ${qLabel(quarters[0])} 13F. Position unknown, not counted as sold out.`} />
+      )}
       <p className="text-xs text-gray-500 -mt-2">
         Note: large firms often file under several separate SEC entities (e.g. <b>Two Sigma Investments, LP</b> vs <b>Two Sigma Advisers, LP</b>, or the Vanguard entities). Similar names with different actions are distinct filers — each with its own CIK shown — not duplicates.
       </p>
@@ -750,13 +762,16 @@ function ManagersSection({ managers, outShares }: { managers: FundManager[]; out
 }
 
 function ListCard({
-  title, accent, rows, valueOf,
+  title, accent, rows, valueOf, note,
 }: {
-  title: string; accent: string; rows: MonthlyHolding[]; valueOf: (h: MonthlyHolding) => number | null;
+  title: string; accent: string; rows: MonthlyHolding[]; valueOf: (h: MonthlyHolding) => number | null; note?: string;
 }) {
   return (
     <div className="bg-white rounded-xl border border-gray-200 shadow-sm overflow-hidden">
-      <div className={`px-4 py-3 border-b border-gray-100 text-sm font-semibold ${accent}`}>{title}</div>
+      <div className={`px-4 py-3 border-b border-gray-100 text-sm font-semibold ${accent}`}>
+        {title}
+        {note && <div className="text-xs font-normal text-gray-500 mt-0.5">{note}</div>}
+      </div>
       <div className="overflow-y-auto max-h-80 divide-y divide-gray-100">
         {rows.length === 0 ? (
           <div className="px-4 py-6 text-center text-gray-400 text-sm">None this quarter.</div>

@@ -8,16 +8,18 @@
     "2025-12-31"
   ],
   "sharesOutstanding": 84548178,
-  "lastUpdated": "2026-12-27T17:20:12.624Z",
+  "filingDeadline": "2026-11-16",
+  "lastUpdated": "2026-12-28T13:54:04.627Z",
   "summary": {
     "institutions": 683,
     "totalShares": 68236502,
     "pctOut": 80.71000000000001,
     "newHolders": 79,
-    "sellouts": 73,
+    "sellouts": 64,
     "bought": 250,
     "sold": 234,
-    "held": 120
+    "held": 120,
+    "missedDeadline": 9
   },
   "top10": [
     {
@@ -1666,24 +1668,6 @@
       "voteNone": null
     },
     {
-      "filerName": "Tredje AP-fonden",
-      "filerCik": "1650290",
-      "shares": [
-        null,
-        65942,
-        18842,
-        null
-      ],
-      "netChg": -65942,
-      "currentValue": null,
-      "pctOut": null,
-      "action": "Sellout",
-      "discretion": null,
-      "voteSole": null,
-      "voteShared": null,
-      "voteNone": null
-    },
-    {
       "filerName": "RIHO Partners, LLC",
       "filerCik": "2112884",
       "shares": [
@@ -1693,24 +1677,6 @@
         52929
       ],
       "netChg": -55055,
-      "currentValue": null,
-      "pctOut": null,
-      "action": "Sellout",
-      "discretion": null,
-      "voteSole": null,
-      "voteShared": null,
-      "voteNone": null
-    },
-    {
-      "filerName": "SG Americas Securities, LLC",
-      "filerCik": "1313360",
-      "shares": [
-        null,
-        34287,
-        73767,
-        28476
-      ],
-      "netChg": -34287,
       "currentValue": null,
       "pctOut": null,
       "action": "Sellout",
@@ -1765,24 +1731,6 @@
         3378
       ],
       "netChg": -6949,
-      "currentValue": null,
-      "pctOut": null,
-      "action": "Sellout",
-      "discretion": null,
-      "voteSole": null,
-      "voteShared": null,
-      "voteNone": null
-    },
-    {
-      "filerName": "Gilbert & Cook, Inc.",
-      "filerCik": "1675762",
-      "shares": [
-        null,
-        6163,
-        6017,
-        6458
-      ],
-      "netChg": -6163,
       "currentValue": null,
       "pctOut": null,
       "action": "Sellout",
@@ -1882,24 +1830,6 @@
       "voteNone": null
     },
     {
-      "filerName": "Summit Trail Advisors, LLC",
-      "filerCik": "1698478",
-      "shares": [
-        null,
-        3323,
-        5301,
-        3478
-      ],
-      "netChg": -3323,
-      "currentValue": null,
-      "pctOut": null,
-      "action": "Sellout",
-      "discretion": null,
-      "voteSole": null,
-      "voteShared": null,
-      "voteNone": null
-    },
-    {
       "filerName": "Envestnet Portfolio Solutions, Inc.",
       "filerCik": "1998033",
       "shares": [
@@ -1927,24 +1857,6 @@
         null
       ],
       "netChg": -2751,
-      "currentValue": null,
-      "pctOut": null,
-      "action": "Sellout",
-      "discretion": null,
-      "voteSole": null,
-      "voteShared": null,
-      "voteNone": null
-    },
-    {
-      "filerName": "TRANSCEND CAPITAL ADVISORS, LLC",
-      "filerCik": "1776082",
-      "shares": [
-        null,
-        1845,
-        null,
-        null
-      ],
-      "netChg": -1845,
       "currentValue": null,
       "pctOut": null,
       "action": "Sellout",
@@ -2332,24 +2244,6 @@
       "voteNone": null
     },
     {
-      "filerName": "CVA Family Office, LLC",
-      "filerCik": "1802084",
-      "shares": [
-        null,
-        452,
-        457,
-        422
-      ],
-      "netChg": -452,
-      "currentValue": null,
-      "pctOut": null,
-      "action": "Sellout",
-      "discretion": null,
-      "voteSole": null,
-      "voteShared": null,
-      "voteNone": null
-    },
-    {
       "filerName": "AdvisorNet Financial, Inc",
       "filerCik": "1409362",
       "shares": [
@@ -2710,24 +2604,6 @@
       "voteNone": null
     },
     {
-      "filerName": "WEBSTER BANK, N. A.",
-      "filerCik": "1105837",
-      "shares": [
-        null,
-        17,
-        null,
-        null
-      ],
-      "netChg": -17,
-      "currentValue": null,
-      "pctOut": null,
-      "action": "Sellout",
-      "discretion": null,
-      "voteSole": null,
-      "voteShared": null,
-      "voteNone": null
-    },
-    {
       "filerName": "Whipplewood Advisors, LLC",
       "filerCik": "2052510",
       "shares": [
@@ -2737,24 +2613,6 @@
         14
       ],
       "netChg": -15,
-      "currentValue": null,
-      "pctOut": null,
-      "action": "Sellout",
-      "discretion": null,
-      "voteSole": null,
-      "voteShared": null,
-      "voteNone": null
-    },
-    {
-      "filerName": "HM PAYSON & CO",
-      "filerCik": "928052",
-      "shares": [
-        null,
-        10,
-        10,
-        5
-      ],
-      "netChg": -10,
       "currentValue": null,
       "pctOut": null,
       "action": "Sellout",
@@ -2924,6 +2782,152 @@
       "voteSole": null,
       "voteShared": null,
       "voteNone": null
+    }
+  ],
+  "missedDeadline": [
+    {
+      "filerName": "Tredje AP-fonden",
+      "filerCik": "1650290",
+      "shares": [
+        null,
+        65942,
+        18842,
+        null
+      ],
+      "netChg": null,
+      "currentValue": null,
+      "pctOut": null,
+      "action": "Missed Deadline",
+      "discretion": null,
+      "voteSole": null,
+      "voteShared": null,
+      "voteNone": null
+    },
+    {
+      "filerName": "SG Americas Securities, LLC",
+      "filerCik": "1313360",
+      "shares": [
+        null,
+        34287,
+        73767,
+        28476
+      ],
+      "netChg": null,
+      "currentValue": null,
+      "pctOut": null,
+      "action": "Missed Deadline",
+      "discretion": null,
+      "voteSole": null,
+      "voteShared": null,
+      "voteNone": null
+    },
+    {
+      "filerName": "Gilbert & Cook, Inc.",
+      "filerCik": "1675762",
+      "shares": [
+        null,
+        6163,
+        6017,
+        6458
+      ],
+      "netChg": null,
+      "currentValue": null,
+      "pctOut": null,
+      "action": "Missed Deadline",
+      "discretion": null,
+      "voteSole": null,
+      "voteShared": null,
+      "voteNone": null
+    },
+    {
+      "filerName": "Summit Trail Advisors, LLC",
+      "filerCik": "1698478",
+      "shares": [
+        null,
+        3323,
+        5301,
+        3478
+      ],
+      "netChg": null,
+      "currentValue": null,
+      "pctOut": null,
+      "action": "Missed Deadline",
+      "discretion": null,
+      "voteSole": null,
+      "voteShared": null,
+      "voteNone": null
+    },
+    {
+      "filerName": "TRANSCEND CAPITAL ADVISORS, LLC",
+      "filerCik": "1776082",
+      "shares": [
+        null,
+        1845,
+        null,
+        null
+      ],
+      "netChg": null,
+      "currentValue": null,
+      "pctOut": null,
+      "action": "Missed Deadline",
+      "discretion": null,
+      "voteSole": null,
+      "voteShared": null,
+      "voteNone": null
+    },
+    {
+      "filerName": "CVA Family Office, LLC",
+      "filerCik": "1802084",
+      "shares": [
+        null,
+        452,
+        457,
+        422
+      ],
+      "netChg": null,
+      "currentValue": null,
+      "pctOut": null,
+      "action": "Missed Deadline",
+      "discretion": null,
+      "voteSole": null,
+      "voteShared": null,
+      "voteNone": null
+    },
+    {
+      "filerName": "WEBSTER BANK, N. A.",
+      "filerCik": "1105837",
+      "shares": [
+        null,
+        17,
+        null,
+        null
+      ],
+      "netChg": null,
+      "currentValue": null,
+      "pctOut": null,
+      "action": "Missed Deadline",
+      "discretion": null,
+      "voteSole": null,
+      "voteShared": null,
+      "voteNone": null
+    },
+    {
+      "filerName": "HM PAYSON & CO",
+      "filerCik": "928052",
+      "shares": [
+        null,
+        10,
+        10,
+        5
+      ],
+      "netChg": null,
+      "currentValue": null,
+      "pctOut": null,
+      "action": "Missed Deadline",
+      "discretion": null,
+      "voteSole": null,
+      "voteShared": null,
+      "voteNone": null
     },
     {
       "filerName": "Cordant, Inc.",
@@ -2934,10 +2938,10 @@
         null,
         null
       ],
-      "netChg": -1,
+      "netChg": null,
       "currentValue": null,
       "pctOut": null,
-      "action": "Sellout",
+      "action": "Missed Deadline",
       "discretion": null,
       "voteSole": null,
       "voteShared": null,
@@ -15542,10 +15546,10 @@
         18842,
         null
       ],
-      "netChg": -65942,
+      "netChg": null,
       "currentValue": null,
       "pctOut": null,
-      "action": "Sellout",
+      "action": "Missed Deadline",
       "discretion": null,
       "voteSole": null,
       "voteShared": null,
@@ -16226,10 +16230,10 @@
         457,
         422
       ],
-      "netChg": -452,
+      "netChg": null,
       "currentValue": null,
       "pctOut": null,
-      "action": "Sellout",
+      "action": "Missed Deadline",
       "discretion": null,
       "voteSole": null,
       "voteShared": null,
@@ -16244,10 +16248,10 @@
         5301,
         3478
       ],
-      "netChg": -3323,
+      "netChg": null,
       "currentValue": null,
       "pctOut": null,
-      "action": "Sellout",
+      "action": "Missed Deadline",
       "discretion": null,
       "voteSole": null,
       "voteShared": null,
@@ -16298,7 +16302,7 @@
         null,
         1368250
       ],
-      "netChg": -1376894,
+      "netChg": null,
       "currentValue": null,
       "pctOut": null,
       "action": "Confidential",
@@ -16640,10 +16644,10 @@
         73767,
         28476
       ],
-      "netChg": -34287,
+      "netChg": null,
       "currentValue": null,
       "pctOut": null,
-      "action": "Sellout",
+      "action": "Missed Deadline",
       "discretion": null,
       "voteSole": null,
       "voteShared": null,
@@ -17054,10 +17058,10 @@
         6017,
         6458
       ],
-      "netChg": -6163,
+      "netChg": null,
       "currentValue": null,
       "pctOut": null,
-      "action": "Sellout",
+      "action": "Missed Deadline",
       "discretion": null,
       "voteSole": null,
       "voteShared": null,
@@ -17162,10 +17166,10 @@
         null,
         null
       ],
-      "netChg": -1,
+      "netChg": null,
       "currentValue": null,
       "pctOut": null,
-      "action": "Sellout",
+      "action": "Missed Deadline",
       "discretion": null,
       "voteSole": null,
       "voteShared": null,
@@ -17586,6 +17590,24 @@
       "voteNone": null
     },
     {
+      "filerName": "First Pacific Financial",
+      "filerCik": "1810089",
+      "shares": [
+        null,
+        null,
+        27,
+        null
+      ],
+      "netChg": null,
+      "currentValue": null,
+      "pctOut": null,
+      "action": "No Change",
+      "discretion": null,
+      "voteSole": null,
+      "voteShared": null,
+      "voteNone": null
+    },
+    {
       "filerName": "MidFirst Bank",
       "filerCik": "2077076",
       "shares": [
@@ -17810,10 +17832,10 @@
         null,
         null
       ],
-      "netChg": -1845,
+      "netChg": null,
       "currentValue": null,
       "pctOut": null,
-      "action": "Sellout",
+      "action": "Missed Deadline",
       "discretion": null,
       "voteSole": null,
       "voteShared": null,
@@ -17828,10 +17850,10 @@
         null,
         null
       ],
-      "netChg": -17,
+      "netChg": null,
       "currentValue": null,
       "pctOut": null,
-      "action": "Sellout",
+      "action": "Missed Deadline",
       "discretion": null,
       "voteSole": null,
       "voteShared": null,
@@ -17972,10 +17994,10 @@
         10,
         5
       ],
-      "netChg": -10,
+      "netChg": null,
       "currentValue": null,
       "pctOut": null,
-      "action": "Sellout",
+      "action": "Missed Deadline",
       "discretion": null,
       "voteSole": null,
       "voteShared": null,
@@ -18102,24 +18124,6 @@
       "currentValue": null,
       "pctOut": null,
       "action": "Sellout",
-      "discretion": null,
-      "voteSole": null,
-      "voteShared": null,
-      "voteNone": null
-    },
-    {
-      "filerName": "First Pacific Financial",
-      "filerCik": "1810089",
-      "shares": [
-        null,
-        null,
-        27,
-        null
-      ],
-      "netChg": null,
-      "currentValue": null,
-      "pctOut": null,
-      "action": "No Change",
       "discretion": null,
       "voteSole": null,
       "voteShared": null,
