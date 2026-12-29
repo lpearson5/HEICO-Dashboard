@@ -2,15 +2,15 @@
   "ticker": "HEIA",
   "cusip": "422806208",
   "sharesOutstanding": 84548178,
-  "lastUpdated": "2026-12-28T21:28:59.974Z",
+  "lastUpdated": "2026-12-29T18:43:44.865Z",
   "summary": {
-    "funds": 352,
-    "totalShares": 27534376,
-    "pctOut": 32.5665,
-    "newFunds": 14,
+    "funds": 353,
+    "totalShares": 27549386,
+    "pctOut": 32.5842,
+    "newFunds": 15,
     "sellouts": 32,
     "linkedManagers": 24,
-    "linkedShares": 23238704
+    "linkedShares": 23231081
   },
   "newHolders": [
     {
@@ -167,6 +167,19 @@
       "priorShares": null,
       "change": null,
       "pctOut": 0.0007,
+      "action": "New"
+    },
+    {
+      "fundName": "Virtus Diversified Income &amp; Convertible Fund",
+      "registrant": "Virtus Diversified Income & Convertible Fund",
+      "manager": "",
+      "cik": "1636289",
+      "shares": 439,
+      "value": 104798,
+      "reportDate": "2026-10-30",
+      "priorShares": null,
+      "change": null,
+      "pctOut": 0.0005,
       "action": "New"
     },
     {
@@ -1017,15 +1030,15 @@
     {
       "manager": "Nuveen (TIAA)",
       "fundCount": 5,
-      "shares": 167686,
+      "shares": 160063,
       "funds": [
-        {
-          "fundName": "Nuveen Equity Index Fund",
-          "shares": 63483
-        },
         {
           "fundName": "Nuveen Quant Mid Cap Growth Fund",
           "shares": 59710
+        },
+        {
+          "fundName": "Nuveen Equity Index Fund",
+          "shares": 55860
         },
         {
           "fundName": "Nuveen Large Cap Growth Index Fund",
@@ -1704,8 +1717,8 @@
       "manager": "",
       "cik": "5506",
       "shares": 175566,
-      "value": 45169620,
-      "reportDate": "2026-07-31",
+      "value": 41911116,
+      "reportDate": "2026-10-31",
       "priorShares": 175566,
       "change": 0,
       "pctOut": 0.2077,
@@ -1795,8 +1808,8 @@
       "manager": "Capital Group (American Funds)",
       "cik": "1785347",
       "shares": 122045,
-      "value": 31399738,
-      "reportDate": "2026-07-31",
+      "value": 29134582,
+      "reportDate": "2026-10-31",
       "priorShares": 122045,
       "change": 0,
       "pctOut": 0.1443,
@@ -2102,30 +2115,17 @@
       "action": "Bought"
     },
     {
-      "fundName": "Nuveen Equity Index Fund",
-      "registrant": "TIAA-CREF Funds",
-      "manager": "Nuveen (TIAA)",
-      "cik": "1084380",
-      "shares": 63483,
-      "value": 16332906,
-      "reportDate": "2026-07-31",
-      "priorShares": 63483,
-      "change": 0,
-      "pctOut": 0.0751,
-      "action": "No Change"
-    },
-    {
       "fundName": "Nuveen Quant Mid Cap Growth Fund",
       "registrant": "TIAA-CREF Funds",
       "manager": "Nuveen (TIAA)",
       "cik": "1084380",
       "shares": 59710,
-      "value": 15362189,
-      "reportDate": "2026-07-31",
-      "priorShares": 60680,
-      "change": -970,
+      "value": 14253971,
+      "reportDate": "2026-10-31",
+      "priorShares": 59710,
+      "change": 0,
       "pctOut": 0.0706,
-      "action": "Sold"
+      "action": "No Change"
     },
     {
       "fundName": "BBH Select Mid Cap ETF",
@@ -2138,6 +2138,19 @@
       "priorShares": 72312,
       "change": -13015,
       "pctOut": 0.0701,
+      "action": "Sold"
+    },
+    {
+      "fundName": "Nuveen Equity Index Fund",
+      "registrant": "TIAA-CREF Funds",
+      "manager": "Nuveen (TIAA)",
+      "cik": "1084380",
+      "shares": 55860,
+      "value": 13334899,
+      "reportDate": "2026-10-31",
+      "priorShares": 63483,
+      "change": -7623,
+      "pctOut": 0.0661,
       "action": "Sold"
     },
     {
@@ -2217,6 +2230,19 @@
       "change": 0,
       "pctOut": 0.0558,
       "action": "No Change"
+    },
+    {
+      "fundName": "Vulcan Value Partners Fund",
+      "registrant": "Elevation Series Trust",
+      "manager": "",
+      "cik": "1936157",
+      "shares": 44926,
+      "value": 10724735,
+      "reportDate": "2026-10-31",
+      "priorShares": 21014,
+      "change": 23912,
+      "pctOut": 0.0531,
+      "action": "Bought"
     },
     {
       "fundName": "Large Cap Index Master Portfolio",
@@ -2328,12 +2354,12 @@
       "manager": "Nuveen (TIAA)",
       "cik": "1084380",
       "shares": 42021,
-      "value": 10811163,
-      "reportDate": "2026-07-31",
-      "priorShares": 45465,
-      "change": -3444,
+      "value": 10031253,
+      "reportDate": "2026-10-31",
+      "priorShares": 42021,
+      "change": 0,
       "pctOut": 0.04970000000000001,
-      "action": "Sold"
+      "action": "No Change"
     },
     {
       "fundName": "Fidelity ZERO Total Market Index Fund",
@@ -2778,19 +2804,6 @@
       "action": "Sold"
     },
     {
-      "fundName": "Vulcan Value Partners Fund",
-      "registrant": "Elevation Series Trust",
-      "manager": "",
-      "cik": "1936157",
-      "shares": 21014,
-      "value": 5406482,
-      "reportDate": "2026-07-31",
-      "priorShares": 24873,
-      "change": -3859,
-      "pctOut": 0.0249,
-      "action": "Sold"
-    },
-    {
       "fundName": "iShares Russell 3000 ETF",
       "registrant": "iShares Trust",
       "manager": "BlackRock",
@@ -2986,19 +2999,6 @@
       "action": "Sold"
     },
     {
-      "fundName": "Direxion Daily Aerospace &amp; Defense Bull 3X Shares",
-      "registrant": "Direxion Shares ETF Trust",
-      "manager": "",
-      "cik": "1424958",
-      "shares": 13850,
-      "value": 3563328,
-      "reportDate": "2026-07-31",
-      "priorShares": 16893,
-      "change": -3043,
-      "pctOut": 0.0164,
-      "action": "Sold"
-    },
-    {
       "fundName": "VANGUARD TAX-MANAGED BALANCED FUND",
       "registrant": "VANGUARD TAX-MANAGED FUNDS",
       "manager": "Vanguard Group",
@@ -3100,6 +3100,19 @@
       "priorShares": 12774,
       "change": -345,
       "pctOut": 0.0147,
+      "action": "Sold"
+    },
+    {
+      "fundName": "Direxion Daily Aerospace &amp; Defense Bull 3X Shares",
+      "registrant": "Direxion Shares ETF Trust",
+      "manager": "",
+      "cik": "1424958",
+      "shares": 12141,
+      "value": 2898300,
+      "reportDate": "2026-10-31",
+      "priorShares": 13850,
+      "change": -1709,
+      "pctOut": 0.0144,
       "action": "Sold"
     },
     {
@@ -5105,6 +5118,19 @@
       "action": "Sold"
     },
     {
+      "fundName": "Virtus Diversified Income &amp; Convertible Fund",
+      "registrant": "Virtus Diversified Income & Convertible Fund",
+      "manager": "",
+      "cik": "1636289",
+      "shares": 439,
+      "value": 104798,
+      "reportDate": "2026-10-30",
+      "priorShares": null,
+      "change": null,
+      "pctOut": 0.0005,
+      "action": "New"
+    },
+    {
       "fundName": "SIMT Mid-Cap Fund",
       "registrant": "SEI INSTITUTIONAL MANAGED TRUST",
       "manager": "",
@@ -5460,13 +5486,13 @@
       "registrant": "E Trade Trust",
       "manager": "",
       "cik": "2048903",
-      "shares": 198,
-      "value": 50941,
-      "reportDate": "2026-07-31",
-      "priorShares": 160,
-      "change": 38,
+      "shares": 189,
+      "value": 45118,
+      "reportDate": "2026-10-31",
+      "priorShares": 198,
+      "change": -9,
       "pctOut": 0.00019999999999999998,
-      "action": "Bought"
+      "action": "Sold"
     },
     {
       "fundName": "Longview Advantage ETF",
@@ -5578,12 +5604,12 @@
       "manager": "",
       "cik": "2048903",
       "shares": 94,
-      "value": 24184,
-      "reportDate": "2026-07-31",
-      "priorShares": 71,
-      "change": 23,
+      "value": 22440,
+      "reportDate": "2026-10-31",
+      "priorShares": 94,
+      "change": 0,
       "pctOut": 0.00009999999999999999,
-      "action": "Bought"
+      "action": "No Change"
     },
     {
       "fundName": "THRIVENT CONSERVATIVE ALLOCATION FUND",

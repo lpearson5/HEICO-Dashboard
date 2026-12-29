@@ -2,15 +2,15 @@
   "ticker": "HEI",
   "cusip": "422806109",
   "sharesOutstanding": 55309782,
-  "lastUpdated": "2026-12-28T21:28:59.974Z",
+  "lastUpdated": "2026-12-29T18:43:44.865Z",
   "summary": {
-    "funds": 448,
-    "totalShares": 19790137,
-    "pctOut": 35.780499999999996,
-    "newFunds": 25,
+    "funds": 449,
+    "totalShares": 19651757,
+    "pctOut": 35.5303,
+    "newFunds": 26,
     "sellouts": 48,
     "linkedManagers": 26,
-    "linkedShares": 16933962
+    "linkedShares": 16795659
   },
   "newHolders": [
     {
@@ -323,6 +323,19 @@
       "priorShares": null,
       "change": null,
       "pctOut": 0.00009999999999999999,
+      "action": "New"
+    },
+    {
+      "fundName": "NYLIM Global Equity R&amp;D Leaders ETF",
+      "registrant": "NYLIM ETF Trust",
+      "manager": "",
+      "cik": "1415995",
+      "shares": 24,
+      "value": 7713,
+      "reportDate": "2026-10-31",
+      "priorShares": null,
+      "change": null,
+      "pctOut": 0,
       "action": "New"
     },
     {
@@ -681,7 +694,7 @@
     {
       "manager": "Capital Group (American Funds)",
       "fundCount": 10,
-      "shares": 4008886,
+      "shares": 3956058,
       "funds": [
         {
           "fundName": "Growth Fund of America",
@@ -701,7 +714,7 @@
         },
         {
           "fundName": "American Funds Global Insight Fund",
-          "shares": 131544
+          "shares": 78716
         },
         {
           "fundName": "Washington Mutual Investors Fund",
@@ -1348,49 +1361,6 @@
       ]
     },
     {
-      "manager": "Invesco",
-      "fundCount": 9,
-      "shares": 435419,
-      "funds": [
-        {
-          "fundName": "Invesco Aerospace &amp; Defense ETF",
-          "shares": 381292
-        },
-        {
-          "fundName": "Invesco Dorsey Wright Momentum ETF",
-          "shares": 24777
-        },
-        {
-          "fundName": "Invesco Bloomberg Pricing Power ETF",
-          "shares": 11219
-        },
-        {
-          "fundName": "Invesco MSCI USA ETF",
-          "shares": 7529
-        },
-        {
-          "fundName": "Invesco RAFI US 1000 ETF",
-          "shares": 4174
-        },
-        {
-          "fundName": "Invesco Russell 1000 Dynamic Multifactor ETF",
-          "shares": 3407
-        },
-        {
-          "fundName": "Invesco Dividend AchieversTM ETF",
-          "shares": 1563
-        },
-        {
-          "fundName": "Invesco Russell 1000 Equal Weight ETF",
-          "shares": 1036
-        },
-        {
-          "fundName": "Invesco Nasdaq Free Cash Flow Achievers ETF",
-          "shares": 422
-        }
-      ]
-    },
-    {
       "manager": "American Century",
       "fundCount": 8,
       "shares": 407047,
@@ -1426,6 +1396,49 @@
         {
           "fundName": "Avantis Total Equity Markets ETF",
           "shares": 19
+        }
+      ]
+    },
+    {
+      "manager": "Invesco",
+      "fundCount": 9,
+      "shares": 351136,
+      "funds": [
+        {
+          "fundName": "Invesco Aerospace &amp; Defense ETF",
+          "shares": 297009
+        },
+        {
+          "fundName": "Invesco Dorsey Wright Momentum ETF",
+          "shares": 24777
+        },
+        {
+          "fundName": "Invesco Bloomberg Pricing Power ETF",
+          "shares": 11219
+        },
+        {
+          "fundName": "Invesco MSCI USA ETF",
+          "shares": 7529
+        },
+        {
+          "fundName": "Invesco RAFI US 1000 ETF",
+          "shares": 4174
+        },
+        {
+          "fundName": "Invesco Russell 1000 Dynamic Multifactor ETF",
+          "shares": 3407
+        },
+        {
+          "fundName": "Invesco Dividend AchieversTM ETF",
+          "shares": 1563
+        },
+        {
+          "fundName": "Invesco Russell 1000 Equal Weight ETF",
+          "shares": 1036
+        },
+        {
+          "fundName": "Invesco Nasdaq Free Cash Flow Achievers ETF",
+          "shares": 422
         }
       ]
     },
@@ -1673,13 +1686,32 @@
       ]
     },
     {
+      "manager": "Neuberger Berman",
+      "fundCount": 3,
+      "shares": 111846,
+      "funds": [
+        {
+          "fundName": "Neuberger Mid Cap Growth Fund",
+          "shares": 81311
+        },
+        {
+          "fundName": "Neuberger Disrupters ETF",
+          "shares": 15773
+        },
+        {
+          "fundName": "Mid Cap Growth Portfolio",
+          "shares": 14762
+        }
+      ]
+    },
+    {
       "manager": "Nuveen (TIAA)",
       "fundCount": 6,
-      "shares": 112866,
+      "shares": 111674,
       "funds": [
         {
           "fundName": "Nuveen Growth Opportunities ETF",
-          "shares": 45408
+          "shares": 44216
         },
         {
           "fundName": "Nuveen Equity Index Fund",
@@ -1700,25 +1732,6 @@
         {
           "fundName": "Nuveen Life Stock Index Fund",
           "shares": 627
-        }
-      ]
-    },
-    {
-      "manager": "Neuberger Berman",
-      "fundCount": 3,
-      "shares": 111846,
-      "funds": [
-        {
-          "fundName": "Neuberger Mid Cap Growth Fund",
-          "shares": 81311
-        },
-        {
-          "fundName": "Neuberger Disrupters ETF",
-          "shares": 15773
-        },
-        {
-          "fundName": "Mid Cap Growth Portfolio",
-          "shares": 14762
         }
       ]
     },
@@ -1976,8 +1989,8 @@
       "manager": "Capital Group (American Funds)",
       "cik": "104865",
       "shares": 770068,
-      "value": 274421432,
-      "reportDate": "2026-07-31",
+      "value": 247469053,
+      "reportDate": "2026-10-31",
       "priorShares": 770068,
       "change": 0,
       "pctOut": 1.3922999999999999,
@@ -2114,19 +2127,6 @@
       "action": "Sold"
     },
     {
-      "fundName": "Invesco Aerospace &amp; Defense ETF",
-      "registrant": "Invesco Exchange-Traded Fund Trust",
-      "manager": "Invesco",
-      "cik": "1209466",
-      "shares": 381292,
-      "value": 135877217,
-      "reportDate": "2026-07-31",
-      "priorShares": 367144,
-      "change": 14148,
-      "pctOut": 0.6894,
-      "action": "Bought"
-    },
-    {
       "fundName": "T. Rowe Price Mid-Cap Growth Fund, Inc.",
       "registrant": "T. ROWE PRICE MID-CAP GROWTH FUND, INC.",
       "manager": "T. Rowe Price",
@@ -2151,6 +2151,19 @@
       "change": 6867,
       "pctOut": 0.5881,
       "action": "Bought"
+    },
+    {
+      "fundName": "Invesco Aerospace &amp; Defense ETF",
+      "registrant": "Invesco Exchange-Traded Fund Trust",
+      "manager": "Invesco",
+      "cik": "1209466",
+      "shares": 297009,
+      "value": 95446812,
+      "reportDate": "2026-10-31",
+      "priorShares": 381292,
+      "change": -84283,
+      "pctOut": 0.5369999999999999,
+      "action": "Sold"
     },
     {
       "fundName": "T. Rowe Price Large-Cap Growth Fund",
@@ -2387,19 +2400,6 @@
       "action": "Sold"
     },
     {
-      "fundName": "American Funds Global Insight Fund",
-      "registrant": "American Funds Global Insight Fund",
-      "manager": "Capital Group (American Funds)",
-      "cik": "1785347",
-      "shares": 131544,
-      "value": 46877020,
-      "reportDate": "2026-07-31",
-      "priorShares": 131544,
-      "change": 0,
-      "pctOut": 0.23779999999999998,
-      "action": "No Change"
-    },
-    {
       "fundName": "T. Rowe Price Diversified Mid-Cap Growth Fund, Inc.",
       "registrant": "T. ROWE PRICE DIVERSIFIED MID-CAP GROWTH FUND, INC.",
       "manager": "T. Rowe Price",
@@ -2567,6 +2567,19 @@
       "change": 19986,
       "pctOut": 0.147,
       "action": "Bought"
+    },
+    {
+      "fundName": "American Funds Global Insight Fund",
+      "registrant": "American Funds Global Insight Fund",
+      "manager": "Capital Group (American Funds)",
+      "cik": "1785347",
+      "shares": 78716,
+      "value": 25296174,
+      "reportDate": "2026-10-31",
+      "priorShares": 131544,
+      "change": -52828,
+      "pctOut": 0.1423,
+      "action": "Sold"
     },
     {
       "fundName": "Voya Large Cap Growth Portfolio",
@@ -2790,19 +2803,6 @@
       "action": "Sold"
     },
     {
-      "fundName": "Nuveen Growth Opportunities ETF",
-      "registrant": "NuShares ETF Trust",
-      "manager": "Nuveen (TIAA)",
-      "cik": "1635073",
-      "shares": 45408,
-      "value": 16181595,
-      "reportDate": "2026-07-31",
-      "priorShares": 54056,
-      "change": -8648,
-      "pctOut": 0.0821,
-      "action": "Sold"
-    },
-    {
       "fundName": "Washington Mutual Investors Fund",
       "registrant": "AMERICAN FUNDS INSURANCE SERIES",
       "manager": "Capital Group (American Funds)",
@@ -2814,6 +2814,19 @@
       "change": 1760,
       "pctOut": 0.0803,
       "action": "Bought"
+    },
+    {
+      "fundName": "Nuveen Growth Opportunities ETF",
+      "registrant": "NuShares ETF Trust",
+      "manager": "Nuveen (TIAA)",
+      "cik": "1635073",
+      "shares": 44216,
+      "value": 14209254,
+      "reportDate": "2026-10-31",
+      "priorShares": 45408,
+      "change": -1192,
+      "pctOut": 0.0799,
+      "action": "Sold"
     },
     {
       "fundName": "Fidelity Mid Cap Growth Index Fund",
@@ -3016,8 +3029,8 @@
       "manager": "Nuveen (TIAA)",
       "cik": "1084380",
       "shares": 35420,
-      "value": 12622271,
-      "reportDate": "2026-07-31",
+      "value": 11382571,
+      "reportDate": "2026-10-31",
       "priorShares": 35420,
       "change": 0,
       "pctOut": 0.064,
@@ -3250,12 +3263,12 @@
       "manager": "Nuveen (TIAA)",
       "cik": "1084380",
       "shares": 24685,
-      "value": 8796747,
-      "reportDate": "2026-07-31",
-      "priorShares": 26482,
-      "change": -1797,
+      "value": 7932772,
+      "reportDate": "2026-10-31",
+      "priorShares": 24685,
+      "change": 0,
       "pctOut": 0.0446,
-      "action": "Sold"
+      "action": "No Change"
     },
     {
       "fundName": "iShares Morningstar Mid-Cap Growth ETF",
@@ -4467,19 +4480,6 @@
       "action": "No Change"
     },
     {
-      "fundName": "Direxion Daily Aerospace &amp; Defense Bull 3X Shares",
-      "registrant": "Direxion Shares ETF Trust",
-      "manager": "",
-      "cik": "1424958",
-      "shares": 7184,
-      "value": 2560090,
-      "reportDate": "2026-07-31",
-      "priorShares": 8771,
-      "change": -1587,
-      "pctOut": 0.013,
-      "action": "Sold"
-    },
-    {
       "fundName": "Alger Mid Cap Growth Portfolio",
       "registrant": "ALGER PORTFOLIOS",
       "manager": "",
@@ -4595,6 +4595,19 @@
       "change": 3161,
       "pctOut": 0.012,
       "action": "Bought"
+    },
+    {
+      "fundName": "Direxion Daily Aerospace &amp; Defense Bull 3X Shares",
+      "registrant": "Direxion Shares ETF Trust",
+      "manager": "",
+      "cik": "1424958",
+      "shares": 6599,
+      "value": 2120655,
+      "reportDate": "2026-10-31",
+      "priorShares": 7184,
+      "change": -585,
+      "pctOut": 0.0119,
+      "action": "Sold"
     },
     {
       "fundName": "T. Rowe Price Mid-Cap Growth Portfolio",
@@ -5221,6 +5234,19 @@
       "action": "No Change"
     },
     {
+      "fundName": "THE CHESAPEAKE GROWTH FUND",
+      "registrant": "Chesapeake Investment Trust",
+      "manager": "",
+      "cik": "893759",
+      "shares": 3090,
+      "value": 993002,
+      "reportDate": "2026-10-31",
+      "priorShares": 2625,
+      "change": 465,
+      "pctOut": 0.0056,
+      "action": "Bought"
+    },
+    {
       "fundName": "MML VIP T. Rowe Price Blue Chip Growth Fund",
       "registrant": "MML SERIES INVESTMENT FUND",
       "manager": "FMR (Fidelity)",
@@ -5361,19 +5387,6 @@
       "priorShares": 2490,
       "change": 166,
       "pctOut": 0.0048000000000000004,
-      "action": "Bought"
-    },
-    {
-      "fundName": "THE CHESAPEAKE GROWTH FUND",
-      "registrant": "Chesapeake Investment Trust",
-      "manager": "",
-      "cik": "893759",
-      "shares": 2625,
-      "value": 935445,
-      "reportDate": "2026-07-31",
-      "priorShares": 2240,
-      "change": 385,
-      "pctOut": 0.004699999999999999,
       "action": "Bought"
     },
     {
@@ -7332,12 +7345,12 @@
       "manager": "",
       "cik": "2048903",
       "shares": 89,
-      "value": 31716,
-      "reportDate": "2026-07-31",
-      "priorShares": 64,
-      "change": 25,
+      "value": 28601,
+      "reportDate": "2026-10-31",
+      "priorShares": 89,
+      "change": 0,
       "pctOut": 0.00019999999999999998,
-      "action": "Bought"
+      "action": "No Change"
     },
     {
       "fundName": "WisdomTree Efficient U.S. Plus International Equity Fund",
@@ -7350,6 +7363,19 @@
       "priorShares": 67,
       "change": 22,
       "pctOut": 0.00019999999999999998,
+      "action": "Bought"
+    },
+    {
+      "fundName": "E*TRADE No Fee Total Market Index Fund",
+      "registrant": "E Trade Trust",
+      "manager": "",
+      "cik": "2048903",
+      "shares": 69,
+      "value": 22174,
+      "reportDate": "2026-10-31",
+      "priorShares": 50,
+      "change": 19,
+      "pctOut": 0.00009999999999999999,
       "action": "Bought"
     },
     {
@@ -7439,19 +7465,6 @@
       "value": 16069,
       "reportDate": "2026-09-30",
       "priorShares": 53,
-      "change": 0,
-      "pctOut": 0.00009999999999999999,
-      "action": "No Change"
-    },
-    {
-      "fundName": "E*TRADE No Fee Total Market Index Fund",
-      "registrant": "E Trade Trust",
-      "manager": "",
-      "cik": "2048903",
-      "shares": 50,
-      "value": 17818,
-      "reportDate": "2026-07-31",
-      "priorShares": 50,
       "change": 0,
       "pctOut": 0.00009999999999999999,
       "action": "No Change"
@@ -7558,6 +7571,19 @@
       "priorShares": null,
       "change": null,
       "pctOut": 0.00009999999999999999,
+      "action": "New"
+    },
+    {
+      "fundName": "NYLIM Global Equity R&amp;D Leaders ETF",
+      "registrant": "NYLIM ETF Trust",
+      "manager": "",
+      "cik": "1415995",
+      "shares": 24,
+      "value": 7713,
+      "reportDate": "2026-10-31",
+      "priorShares": null,
+      "change": null,
+      "pctOut": 0,
       "action": "New"
     },
     {

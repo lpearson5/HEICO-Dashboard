@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T21:28:59.974Z",
+  "lastUpdated": "2026-12-29T18:43:44.865Z",
   "peers": [
     {
       "name": "RTX Corp.",
@@ -114,16 +114,16 @@
           "value": 4021791645
         },
         {
-          "fund": "WASHINGTON MUTUAL INVESTORS FUND",
-          "manager": "Capital Group (American Funds)",
-          "shares": 15036970,
-          "value": 3236256683
-        },
-        {
           "fund": "SPDR S&P 500 ETF TRUST  (SPY)",
           "manager": "State Street",
           "shares": 16537205,
           "value": 3070132108
+        },
+        {
+          "fund": "WASHINGTON MUTUAL INVESTORS FUND",
+          "manager": "Capital Group (American Funds)",
+          "shares": 13612473,
+          "value": 2719772105
         },
         {
           "fund": "VANGUARD INDEX FUNDS",
@@ -138,16 +138,16 @@
           "value": 2165195478
         },
         {
-          "fund": "CAPITAL INCOME BUILDER",
-          "manager": "Capital Group (American Funds)",
-          "shares": 9491160,
-          "value": 2042687455
-        },
-        {
           "fund": "AMERICAN MUTUAL FUND",
           "manager": "",
           "shares": 9431257,
-          "value": 2029795132
+          "value": 1884365149
+        },
+        {
+          "fund": "CAPITAL INCOME BUILDER",
+          "manager": "Capital Group (American Funds)",
+          "shares": 9251571,
+          "value": 1848463886
         },
         {
           "fund": "SELECT SECTOR SPDR TRUST",
@@ -192,6 +192,12 @@
           "value": 875821433
         },
         {
+          "fund": "INVESCO EXCHANGE-TRADED FUND TRUST",
+          "manager": "Invesco",
+          "shares": 3562488,
+          "value": 711785102
+        },
+        {
           "fund": "AMERICAN FUNDS INSURANCE SERIES",
           "manager": "Capital Group (American Funds)",
           "shares": 3809781,
@@ -220,12 +226,6 @@
           "manager": "JPMorgan",
           "shares": 2959919,
           "value": 549508962
-        },
-        {
-          "fund": "AMERICAN FUNDS GLOBAL BALANCED FUND",
-          "manager": "Capital Group (American Funds)",
-          "shares": 2295353,
-          "value": 494005873
         }
       ]
     },
@@ -366,12 +366,6 @@
           "value": 1158061899
         },
         {
-          "fund": "WASHINGTON MUTUAL INVESTORS FUND",
-          "manager": "Capital Group (American Funds)",
-          "shares": 4980264,
-          "value": 1076434261
-        },
-        {
           "fund": "AMERICAN FUNDS FUNDAMENTAL INVESTORS",
           "manager": "Capital Group (American Funds)",
           "shares": 4989805,
@@ -382,6 +376,12 @@
           "manager": "State Street",
           "shares": 5179069,
           "value": 888469287
+        },
+        {
+          "fund": "WASHINGTON MUTUAL INVESTORS FUND",
+          "manager": "Capital Group (American Funds)",
+          "shares": 4955264,
+          "value": 850075539
         },
         {
           "fund": "SELECT SECTOR SPDR TRUST",
@@ -420,6 +420,12 @@
           "value": 601306158
         },
         {
+          "fund": "INVESCO EXCHANGE-TRADED FUND TRUST",
+          "manager": "Invesco",
+          "shares": 3441240,
+          "value": 590344722
+        },
+        {
           "fund": "FIDELITY SELECT PORTFOLIOS",
           "manager": "FMR (Fidelity)",
           "shares": 1889900,
@@ -448,12 +454,6 @@
           "manager": "Capital Group (American Funds)",
           "shares": 1267370,
           "value": 235794189
-        },
-        {
-          "fund": "FIDELITY SECURITIES FUND",
-          "manager": "FMR (Fidelity)",
-          "shares": 1354240,
-          "value": 232319872
         }
       ]
     },
@@ -648,6 +648,12 @@
           "value": 268023300
         },
         {
+          "fund": "INVESCO EXCHANGE-TRADED FUND TRUST",
+          "manager": "Invesco",
+          "shares": 1341831,
+          "value": 267319572
+        },
+        {
           "fund": "FIDELITY CONTRAFUND",
           "manager": "FMR (Fidelity)",
           "shares": 1175183,
@@ -676,12 +682,6 @@
           "manager": "MFS",
           "shares": 726074,
           "value": 177851826
-        },
-        {
-          "fund": "FIDELITY SELECT PORTFOLIOS",
-          "manager": "FMR (Fidelity)",
-          "shares": 722500,
-          "value": 176976375
         }
       ]
     },
@@ -864,10 +864,22 @@
           "value": 335942689
         },
         {
+          "fund": "VANGUARD INSTITUTIONAL INDEX FUNDS",
+          "manager": "Vanguard Group",
+          "shares": 292395,
+          "value": 316546827
+        },
+        {
           "fund": "Franklin Custodian Funds",
           "manager": "Franklin Resources",
           "shares": 200000,
           "value": 265970000
+        },
+        {
+          "fund": "INVESCO EXCHANGE-TRADED FUND TRUST",
+          "manager": "Invesco",
+          "shares": 228415,
+          "value": 261948606
         },
         {
           "fund": "VANGUARD CHESTER FUNDS",
@@ -892,18 +904,6 @@
           "manager": "Charles Schwab",
           "shares": 135742,
           "value": 159054331
-        },
-        {
-          "fund": "JOHN HANCOCK INVESTMENT TRUST",
-          "manager": "John Hancock",
-          "shares": 119902,
-          "value": 150402671
-        },
-        {
-          "fund": "NEW WORLD FUND INC",
-          "manager": "Capital Group (American Funds)",
-          "shares": 117855,
-          "value": 147834955
         },
         {
           "fund": "T. Rowe Price Blue Chip Growth Fund, Inc.",
@@ -1110,12 +1110,6 @@
           "value": 96446988
         },
         {
-          "fund": "INVESCO EXCHANGE-TRADED FUND TRUST",
-          "manager": "Invesco",
-          "shares": 135283,
-          "value": 89047329
-        },
-        {
           "fund": "JP MORGAN FLEMING MUTUAL FUND GROUP INC",
           "manager": "JPMorgan",
           "shares": 123341,
@@ -1138,6 +1132,12 @@
           "manager": "FMR (Fidelity)",
           "shares": 112000,
           "value": 59003840
+        },
+        {
+          "fund": "INVESCO EXCHANGE-TRADED FUND TRUST",
+          "manager": "Invesco",
+          "shares": 84199,
+          "value": 55422308
         }
       ]
     },
@@ -1326,6 +1326,12 @@
           "value": 25690690
         },
         {
+          "fund": "INVESCO EXCHANGE-TRADED FUND TRUST",
+          "manager": "Invesco",
+          "shares": 410719,
+          "value": 25509757
+        },
+        {
           "fund": "Federated Hermes Equity Funds",
           "manager": "",
           "shares": 405000,
@@ -1360,12 +1366,6 @@
           "manager": "",
           "shares": 327235,
           "value": 20131497
-        },
-        {
-          "fund": "ARTISAN PARTNERS FUNDS INC",
-          "manager": "",
-          "shares": 237229,
-          "value": 19123030
         }
       ]
     },
@@ -2004,16 +2004,16 @@
           "value": 12067475
         },
         {
-          "fund": "TIAA-CREF FUNDS",
-          "manager": "Nuveen (TIAA)",
-          "shares": 57054,
-          "value": 11753124
-        },
-        {
           "fund": "Invesco Exchange-Traded Fund Trust II",
           "manager": "Invesco",
           "shares": 59777,
           "value": 11363608
+        },
+        {
+          "fund": "TIAA-CREF FUNDS",
+          "manager": "Nuveen (TIAA)",
+          "shares": 53662,
+          "value": 10049283
         },
         {
           "fund": "VANGUARD VALLEY FORGE FUNDS",
