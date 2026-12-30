@@ -2,11 +2,11 @@
   "ticker": "HEIA",
   "cusip": "422806208",
   "sharesOutstanding": 84548178,
-  "lastUpdated": "2026-12-29T18:43:44.865Z",
+  "lastUpdated": "2026-12-30T23:09:07.835Z",
   "summary": {
     "funds": 353,
-    "totalShares": 27549386,
-    "pctOut": 32.5842,
+    "totalShares": 27553218,
+    "pctOut": 32.5888,
     "newFunds": 15,
     "sellouts": 32,
     "linkedManagers": 24,
@@ -1535,8 +1535,8 @@
       "manager": "",
       "cik": "92751",
       "shares": 343395,
-      "value": 88348666,
-      "reportDate": "2026-07-31",
+      "value": 81975254,
+      "reportDate": "2026-10-30",
       "priorShares": 343395,
       "change": 0,
       "pctOut": 0.40619999999999995,
@@ -1625,12 +1625,12 @@
       "registrant": "ALGER INSTITUTIONAL FUNDS",
       "manager": "",
       "cik": "911415",
-      "shares": 259082,
-      "value": 66656617,
-      "reportDate": "2026-07-31",
-      "priorShares": 227208,
-      "change": 31874,
-      "pctOut": 0.3064,
+      "shares": 270722,
+      "value": 64626756,
+      "reportDate": "2026-10-30",
+      "priorShares": 259082,
+      "change": 11640,
+      "pctOut": 0.3202,
       "action": "Bought"
     },
     {
@@ -2024,19 +2024,6 @@
       "action": "No Change"
     },
     {
-      "fundName": "ALGER CAPITAL APPRECIATION INSTITUTIONAL FUND",
-      "registrant": "ALGER INSTITUTIONAL FUNDS",
-      "manager": "",
-      "cik": "911415",
-      "shares": 69694,
-      "value": 17930872,
-      "reportDate": "2026-07-31",
-      "priorShares": 69694,
-      "change": 0,
-      "pctOut": 0.0824,
-      "action": "No Change"
-    },
-    {
       "fundName": "VANGUARD TOTAL WORLD STOCK INDEX FUND",
       "registrant": "VANGUARD INTERNATIONAL EQUITY INDEX FUNDS",
       "manager": "Vanguard Group",
@@ -2115,6 +2102,19 @@
       "action": "Bought"
     },
     {
+      "fundName": "ALGER CAPITAL APPRECIATION INSTITUTIONAL FUND",
+      "registrant": "ALGER INSTITUTIONAL FUNDS",
+      "manager": "",
+      "cik": "911415",
+      "shares": 62112,
+      "value": 14827377,
+      "reportDate": "2026-10-30",
+      "priorShares": 69694,
+      "change": -7582,
+      "pctOut": 0.0735,
+      "action": "Sold"
+    },
+    {
       "fundName": "Nuveen Quant Mid Cap Growth Fund",
       "registrant": "TIAA-CREF Funds",
       "manager": "Nuveen (TIAA)",
@@ -2167,19 +2167,6 @@
       "action": "Bought"
     },
     {
-      "fundName": "ALGER CAPITAL APPRECIATION FUND",
-      "registrant": "ALGER FUNDS",
-      "manager": "",
-      "cik": "3521",
-      "shares": 51989,
-      "value": 13375730,
-      "reportDate": "2026-07-31",
-      "priorShares": 51989,
-      "change": 0,
-      "pctOut": 0.0615,
-      "action": "No Change"
-    },
-    {
       "fundName": "iShares Russell 1000 ETF",
       "registrant": "iShares Trust",
       "manager": "BlackRock",
@@ -2190,6 +2177,19 @@
       "priorShares": 52402,
       "change": -528,
       "pctOut": 0.061399999999999996,
+      "action": "Sold"
+    },
+    {
+      "fundName": "ALGER CAPITAL APPRECIATION FUND",
+      "registrant": "ALGER FUNDS",
+      "manager": "",
+      "cik": "3521",
+      "shares": 50019,
+      "value": 11940536,
+      "reportDate": "2026-10-30",
+      "priorShares": 51989,
+      "change": -1970,
+      "pctOut": 0.059199999999999996,
       "action": "Sold"
     },
     {
@@ -3311,6 +3311,32 @@
       "action": "Sold"
     },
     {
+      "fundName": "Virtus KAR Mid-Cap ETF",
+      "registrant": "Virtus ETF Trust II",
+      "manager": "",
+      "cik": "1648403",
+      "shares": 8531,
+      "value": 2036520,
+      "reportDate": "2026-10-30",
+      "priorShares": 7244,
+      "change": 1287,
+      "pctOut": 0.0101,
+      "action": "Bought"
+    },
+    {
+      "fundName": "Innovator Equity Managed Floor ETF",
+      "registrant": "Innovator ETFs Trust",
+      "manager": "",
+      "cik": "1415726",
+      "shares": 8394,
+      "value": 2003816,
+      "reportDate": "2026-10-31",
+      "priorShares": 8072,
+      "change": 322,
+      "pctOut": 0.009899999999999999,
+      "action": "Bought"
+    },
+    {
       "fundName": "Argent Mid Cap ETF",
       "registrant": "EA Series Trust",
       "manager": "",
@@ -3321,19 +3347,6 @@
       "priorShares": 8014,
       "change": 364,
       "pctOut": 0.009899999999999999,
-      "action": "Bought"
-    },
-    {
-      "fundName": "Innovator Equity Managed Floor ETF",
-      "registrant": "Innovator ETFs Trust",
-      "manager": "",
-      "cik": "1415726",
-      "shares": 8072,
-      "value": 2076764,
-      "reportDate": "2026-07-31",
-      "priorShares": 6595,
-      "change": 1477,
-      "pctOut": 0.0095,
       "action": "Bought"
     },
     {
@@ -3400,19 +3413,6 @@
       "change": -168,
       "pctOut": 0.009000000000000001,
       "action": "Sold"
-    },
-    {
-      "fundName": "Virtus KAR Mid-Cap ETF",
-      "registrant": "Virtus ETF Trust II",
-      "manager": "",
-      "cik": "1648403",
-      "shares": 7244,
-      "value": 1863736,
-      "reportDate": "2026-07-31",
-      "priorShares": 6848,
-      "change": 396,
-      "pctOut": 0.0086,
-      "action": "Bought"
     },
     {
       "fundName": "Penn Series Mid Cap Growth Fund",
@@ -3952,13 +3952,13 @@
       "registrant": "GLOBAL X FUNDS",
       "manager": "",
       "cik": "1432353",
-      "shares": 3056,
-      "value": 786248,
-      "reportDate": "2026-07-31",
-      "priorShares": 2476,
-      "change": 580,
+      "shares": 3015,
+      "value": 719741,
+      "reportDate": "2026-10-31",
+      "priorShares": 3056,
+      "change": -41,
       "pctOut": 0.0036,
-      "action": "Bought"
+      "action": "Sold"
     },
     {
       "fundName": "Dimensional US Sustainability Core 1 ETF",
@@ -4767,6 +4767,19 @@
       "action": "Bought"
     },
     {
+      "fundName": "Alger Concentrated Equity Fund",
+      "registrant": "ALGER FUNDS",
+      "manager": "",
+      "cik": "3521",
+      "shares": 938,
+      "value": 223919,
+      "reportDate": "2026-10-31",
+      "priorShares": 779,
+      "change": 159,
+      "pctOut": 0.0011,
+      "action": "Bought"
+    },
+    {
       "fundName": "THRIVENT MODERATELY AGGRESSIVE ALLOCATION FUND",
       "registrant": "Thrivent Mutual Funds",
       "manager": "",
@@ -4869,19 +4882,6 @@
       "change": 16,
       "pctOut": 0.0009,
       "action": "Bought"
-    },
-    {
-      "fundName": "Alger Concentrated Equity Fund",
-      "registrant": "ALGER FUNDS",
-      "manager": "",
-      "cik": "3521",
-      "shares": 779,
-      "value": 200421,
-      "reportDate": "2026-07-31",
-      "priorShares": 779,
-      "change": 0,
-      "pctOut": 0.0009,
-      "action": "No Change"
     },
     {
       "fundName": "The U.S. Equity Portfolio",
@@ -5118,6 +5118,19 @@
       "action": "Sold"
     },
     {
+      "fundName": "Knights of Columbus U.S. ALL CAP INDEX FUND",
+      "registrant": "ADVISORS' INNER CIRCLE III",
+      "manager": "",
+      "cik": "1593547",
+      "shares": 448,
+      "value": 106947,
+      "reportDate": "2026-10-31",
+      "priorShares": 426,
+      "change": 22,
+      "pctOut": 0.0005,
+      "action": "Bought"
+    },
+    {
       "fundName": "Virtus Diversified Income &amp; Convertible Fund",
       "registrant": "Virtus Diversified Income & Convertible Fund",
       "manager": "",
@@ -5142,19 +5155,6 @@
       "change": 0,
       "pctOut": 0.0005,
       "action": "No Change"
-    },
-    {
-      "fundName": "Knights of Columbus U.S. ALL CAP INDEX FUND",
-      "registrant": "ADVISORS' INNER CIRCLE III",
-      "manager": "",
-      "cik": "1593547",
-      "shares": 426,
-      "value": 109601,
-      "reportDate": "2026-07-31",
-      "priorShares": 415,
-      "change": 11,
-      "pctOut": 0.0005,
-      "action": "Bought"
     },
     {
       "fundName": "THRIVENT AGGRESSIVE ALLOCATION PORTFOLIO",
@@ -5209,19 +5209,6 @@
       "action": "Sold"
     },
     {
-      "fundName": "AMT Diversified Equity Fund",
-      "registrant": "ADVISER MANAGED TRUST",
-      "manager": "",
-      "cik": "1502608",
-      "shares": 356,
-      "value": 91592,
-      "reportDate": "2026-07-31",
-      "priorShares": 356,
-      "change": 0,
-      "pctOut": 0.00039999999999999996,
-      "action": "No Change"
-    },
-    {
       "fundName": "State Street Total Return V.I.S. Fund",
       "registrant": "STATE STREET VARIABLE INSURANCE SERIES FUNDS INC",
       "manager": "State Street",
@@ -5259,6 +5246,19 @@
       "change": 11,
       "pctOut": 0.00039999999999999996,
       "action": "Bought"
+    },
+    {
+      "fundName": "AMT Diversified Equity Fund",
+      "registrant": "ADVISER MANAGED TRUST",
+      "manager": "",
+      "cik": "1502608",
+      "shares": 330,
+      "value": 78778,
+      "reportDate": "2026-10-31",
+      "priorShares": 356,
+      "change": -26,
+      "pctOut": 0.00039999999999999996,
+      "action": "Sold"
     },
     {
       "fundName": "AZL MSCI Global Equity Index Fund",
@@ -5313,6 +5313,19 @@
       "action": "No Change"
     },
     {
+      "fundName": "Innovator Equity Managed 100 Buffer ETF",
+      "registrant": "Innovator ETFs Trust",
+      "manager": "",
+      "cik": "1415726",
+      "shares": 293,
+      "value": 69945,
+      "reportDate": "2026-10-31",
+      "priorShares": 285,
+      "change": 8,
+      "pctOut": 0.00030000000000000003,
+      "action": "Bought"
+    },
+    {
       "fundName": "State Street(R) SPDR(R) MSCI USA StrategicFactors(SM) ETF",
       "registrant": "SPDR SERIES TRUST",
       "manager": "State Street",
@@ -5324,19 +5337,6 @@
       "change": 0,
       "pctOut": 0.00030000000000000003,
       "action": "No Change"
-    },
-    {
-      "fundName": "Innovator Equity Managed 100 Buffer ETF",
-      "registrant": "Innovator ETFs Trust",
-      "manager": "",
-      "cik": "1415726",
-      "shares": 285,
-      "value": 73325,
-      "reportDate": "2026-07-31",
-      "priorShares": 267,
-      "change": 18,
-      "pctOut": 0.00030000000000000003,
-      "action": "Bought"
     },
     {
       "fundName": "Symmetry Panoramic Global Equity Fund",
@@ -5360,19 +5360,6 @@
       "value": 63932,
       "reportDate": "2026-09-30",
       "priorShares": 280,
-      "change": 0,
-      "pctOut": 0.00030000000000000003,
-      "action": "No Change"
-    },
-    {
-      "fundName": "Virtus U.S. Dividend ETF",
-      "registrant": "Virtus ETF Trust II",
-      "manager": "",
-      "cik": "1648403",
-      "shares": 276,
-      "value": 71009,
-      "reportDate": "2026-07-31",
-      "priorShares": 276,
       "change": 0,
       "pctOut": 0.00030000000000000003,
       "action": "No Change"
@@ -5415,6 +5402,19 @@
       "change": 39,
       "pctOut": 0.00030000000000000003,
       "action": "Bought"
+    },
+    {
+      "fundName": "Virtus U.S. Dividend ETF",
+      "registrant": "Virtus ETF Trust II",
+      "manager": "",
+      "cik": "1648403",
+      "shares": 265,
+      "value": 63261,
+      "reportDate": "2026-10-30",
+      "priorShares": 276,
+      "change": -11,
+      "pctOut": 0.00030000000000000003,
+      "action": "Sold"
     },
     {
       "fundName": "Xtrackers Russell US Multifactor ETF",
@@ -5495,6 +5495,19 @@
       "action": "Sold"
     },
     {
+      "fundName": "Innovator Equity Managed 10 Buffer ETF",
+      "registrant": "Innovator ETFs Trust",
+      "manager": "",
+      "cik": "1415726",
+      "shares": 176,
+      "value": 42015,
+      "reportDate": "2026-10-31",
+      "priorShares": 152,
+      "change": 24,
+      "pctOut": 0.00019999999999999998,
+      "action": "Bought"
+    },
+    {
       "fundName": "Longview Advantage ETF",
       "registrant": "RBB Fund Trust",
       "manager": "",
@@ -5519,19 +5532,6 @@
       "change": 0,
       "pctOut": 0.00019999999999999998,
       "action": "No Change"
-    },
-    {
-      "fundName": "Innovator Equity Managed 10 Buffer ETF",
-      "registrant": "Innovator ETFs Trust",
-      "manager": "",
-      "cik": "1415726",
-      "shares": 152,
-      "value": 39107,
-      "reportDate": "2026-07-31",
-      "priorShares": 84,
-      "change": 68,
-      "pctOut": 0.00019999999999999998,
-      "action": "Bought"
     },
     {
       "fundName": "Global X Adaptive U.S. Risk Management ETF",
@@ -5877,12 +5877,12 @@
       "manager": "",
       "cik": "1415726",
       "shares": 10,
-      "value": 2573,
-      "reportDate": "2026-07-31",
-      "priorShares": 9,
-      "change": 1,
+      "value": 2387,
+      "reportDate": "2026-10-31",
+      "priorShares": 10,
+      "change": 0,
       "pctOut": 0,
-      "action": "Bought"
+      "action": "No Change"
     },
     {
       "fundName": "NPF Core Equity ETF",

@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-29T18:43:44.865Z",
+  "lastUpdated": "2026-12-30T23:09:07.835Z",
   "peers": [
     {
       "name": "RTX Corp.",
@@ -192,22 +192,10 @@
           "value": 875821433
         },
         {
-          "fund": "INVESCO EXCHANGE-TRADED FUND TRUST",
-          "manager": "Invesco",
-          "shares": 3562488,
-          "value": 711785102
-        },
-        {
           "fund": "AMERICAN FUNDS INSURANCE SERIES",
           "manager": "Capital Group (American Funds)",
           "shares": 3809781,
           "value": 707285843
-        },
-        {
-          "fund": "Global X Funds",
-          "manager": "",
-          "shares": 3245361,
-          "value": 674158841
         },
         {
           "fund": "FIDELITY SELECT PORTFOLIOS",
@@ -226,6 +214,18 @@
           "manager": "JPMorgan",
           "shares": 2959919,
           "value": 549508962
+        },
+        {
+          "fund": "AMERICAN FUNDS FUNDAMENTAL INVESTORS",
+          "manager": "Capital Group (American Funds)",
+          "shares": 2651014,
+          "value": 492160749
+        },
+        {
+          "fund": "FIDELITY SALEM STREET TRUST",
+          "manager": "FMR (Fidelity)",
+          "shares": 2296274,
+          "value": 458795545
         }
       ]
     },
@@ -420,12 +420,6 @@
           "value": 601306158
         },
         {
-          "fund": "INVESCO EXCHANGE-TRADED FUND TRUST",
-          "manager": "Invesco",
-          "shares": 3441240,
-          "value": 590344722
-        },
-        {
           "fund": "FIDELITY SELECT PORTFOLIOS",
           "manager": "FMR (Fidelity)",
           "shares": 1889900,
@@ -454,6 +448,12 @@
           "manager": "Capital Group (American Funds)",
           "shares": 1267370,
           "value": 235794189
+        },
+        {
+          "fund": "FIDELITY SECURITIES FUND",
+          "manager": "FMR (Fidelity)",
+          "shares": 1354240,
+          "value": 232319872
         }
       ]
     },
@@ -612,12 +612,6 @@
           "value": 452897118
         },
         {
-          "fund": "NEW PERSPECTIVE FUND",
-          "manager": "Capital Group (American Funds)",
-          "shares": 2160849,
-          "value": 424023399
-        },
-        {
           "fund": "AIM COUNSELOR SERIES TRUST (INVESCO COUNSELOR SERIES TRUST)",
           "manager": "Invesco",
           "shares": 1647995,
@@ -630,28 +624,10 @@
           "value": 366796106
         },
         {
-          "fund": "Global X Funds",
-          "manager": "",
-          "shares": 1482784,
-          "value": 363207941
-        },
-        {
           "fund": "Fidelity Rutland Square Trust II",
           "manager": "FMR (Fidelity)",
           "shares": 1328836,
           "value": 325498378
-        },
-        {
-          "fund": "VARIABLE INSURANCE PRODUCTS FUND II",
-          "manager": "",
-          "shares": 1185000,
-          "value": 268023300
-        },
-        {
-          "fund": "INVESCO EXCHANGE-TRADED FUND TRUST",
-          "manager": "Invesco",
-          "shares": 1341831,
-          "value": 267319572
         },
         {
           "fund": "FIDELITY CONTRAFUND",
@@ -682,6 +658,30 @@
           "manager": "MFS",
           "shares": 726074,
           "value": 177851826
+        },
+        {
+          "fund": "FIDELITY SELECT PORTFOLIOS",
+          "manager": "FMR (Fidelity)",
+          "shares": 722500,
+          "value": 176976375
+        },
+        {
+          "fund": "NYLIM FUNDS",
+          "manager": "",
+          "shares": 583112,
+          "value": 164589193
+        },
+        {
+          "fund": "SPDR SERIES TRUST",
+          "manager": "State Street",
+          "shares": 717803,
+          "value": 162352683
+        },
+        {
+          "fund": "VANGUARD SCOTTSDALE FUNDS",
+          "manager": "Vanguard Group",
+          "shares": 649268,
+          "value": 159038197
         }
       ]
     },
@@ -876,12 +876,6 @@
           "value": 265970000
         },
         {
-          "fund": "INVESCO EXCHANGE-TRADED FUND TRUST",
-          "manager": "Invesco",
-          "shares": 228415,
-          "value": 261948606
-        },
-        {
           "fund": "VANGUARD CHESTER FUNDS",
           "manager": "Vanguard Group",
           "shares": 241750,
@@ -910,6 +904,12 @@
           "manager": "T. Rowe Price",
           "shares": 127897,
           "value": 138461292
+        },
+        {
+          "fund": "VanEck ETF Trust",
+          "manager": "",
+          "shares": 126566,
+          "value": 137020352
         }
       ]
     },
@@ -1134,10 +1134,10 @@
           "value": 59003840
         },
         {
-          "fund": "INVESCO EXCHANGE-TRADED FUND TRUST",
-          "manager": "Invesco",
-          "shares": 84199,
-          "value": 55422308
+          "fund": "DELAWARE GROUP EQUITY FUNDS II",
+          "manager": "",
+          "shares": 85954,
+          "value": 53276868
         }
       ]
     },

@@ -2,15 +2,15 @@
   "ticker": "HEI",
   "cusip": "422806109",
   "sharesOutstanding": 55309782,
-  "lastUpdated": "2026-12-29T18:43:44.865Z",
+  "lastUpdated": "2026-12-30T23:09:07.835Z",
   "summary": {
-    "funds": 449,
-    "totalShares": 19651757,
-    "pctOut": 35.5303,
-    "newFunds": 26,
+    "funds": 451,
+    "totalShares": 19651927,
+    "pctOut": 35.530699999999996,
+    "newFunds": 29,
     "sellouts": 48,
     "linkedManagers": 26,
-    "linkedShares": 16795659
+    "linkedShares": 16795805
   },
   "newHolders": [
     {
@@ -154,6 +154,45 @@
       "priorShares": null,
       "change": null,
       "pctOut": 0.008,
+      "action": "New"
+    },
+    {
+      "fundName": "Indexperts Quality Earnings Focused ETF",
+      "registrant": "SPINNAKER ETF SERIES",
+      "manager": "",
+      "cik": "1484018",
+      "shares": 2968,
+      "value": 953796,
+      "reportDate": "2026-10-31",
+      "priorShares": null,
+      "change": null,
+      "pctOut": 0.005399999999999999,
+      "action": "New"
+    },
+    {
+      "fundName": "Indexperts Gorilla Aggressive Growth ETF",
+      "registrant": "SPINNAKER ETF SERIES",
+      "manager": "",
+      "cik": "1484018",
+      "shares": 1924,
+      "value": 618297,
+      "reportDate": "2026-10-31",
+      "priorShares": null,
+      "change": null,
+      "pctOut": 0.0034999999999999996,
+      "action": "New"
+    },
+    {
+      "fundName": "First Trust Lunt U.S. Factor Rotation ETF",
+      "registrant": "First Trust Exchange-Traded Fund",
+      "manager": "First Trust",
+      "cik": "1329377",
+      "shares": 1760,
+      "value": 533597,
+      "reportDate": "2026-09-30",
+      "priorShares": null,
+      "change": null,
+      "pctOut": 0.0031999999999999997,
       "action": "New"
     },
     {
@@ -1402,7 +1441,7 @@
     {
       "manager": "Invesco",
       "fundCount": 9,
-      "shares": 351136,
+      "shares": 351282,
       "funds": [
         {
           "fundName": "Invesco Aerospace &amp; Defense ETF",
@@ -1422,7 +1461,7 @@
         },
         {
           "fundName": "Invesco RAFI US 1000 ETF",
-          "shares": 4174
+          "shares": 4320
         },
         {
           "fundName": "Invesco Russell 1000 Dynamic Multifactor ETF",
@@ -2938,8 +2977,8 @@
       "manager": "",
       "cik": "911415",
       "shares": 38300,
-      "value": 13648588,
-      "reportDate": "2026-07-31",
+      "value": 12308088,
+      "reportDate": "2026-10-30",
       "priorShares": 38300,
       "change": 0,
       "pctOut": 0.0692,
@@ -3185,8 +3224,8 @@
       "manager": "",
       "cik": "3521",
       "shares": 25348,
-      "value": 9033013,
-      "reportDate": "2026-07-31",
+      "value": 8145833,
+      "reportDate": "2026-10-30",
       "priorShares": 25348,
       "change": 0,
       "pctOut": 0.0458,
@@ -3367,8 +3406,8 @@
       "manager": "",
       "cik": "3521",
       "shares": 21297,
-      "value": 7589399,
-      "reportDate": "2026-07-31",
+      "value": 6844004,
+      "reportDate": "2026-10-30",
       "priorShares": 21297,
       "change": 0,
       "pctOut": 0.0385,
@@ -3700,19 +3739,6 @@
       "action": "Sold"
     },
     {
-      "fundName": "ALGER MID CAP GROWTH FUND",
-      "registrant": "ALGER FUNDS",
-      "manager": "",
-      "cik": "3521",
-      "shares": 15047,
-      "value": 5362149,
-      "reportDate": "2026-07-31",
-      "priorShares": 13939,
-      "change": 1108,
-      "pctOut": 0.0272,
-      "action": "Bought"
-    },
-    {
       "fundName": "AdvisorShares Focused Equity ETF",
       "registrant": "AdvisorShares Trust",
       "manager": "",
@@ -3737,6 +3763,19 @@
       "change": null,
       "pctOut": 0.0268,
       "action": "New"
+    },
+    {
+      "fundName": "ALGER MID CAP GROWTH FUND",
+      "registrant": "ALGER FUNDS",
+      "manager": "",
+      "cik": "3521",
+      "shares": 14805,
+      "value": 4757735,
+      "reportDate": "2026-10-30",
+      "priorShares": 15047,
+      "change": -242,
+      "pctOut": 0.0268,
+      "action": "Sold"
     },
     {
       "fundName": "Fidelity MSCI Industrials Index ETF",
@@ -3947,6 +3986,19 @@
       "action": "Bought"
     },
     {
+      "fundName": "Innovator Equity Managed Floor ETF",
+      "registrant": "Innovator ETFs Trust",
+      "manager": "",
+      "cik": "1415726",
+      "shares": 11865,
+      "value": 3812936,
+      "reportDate": "2026-10-31",
+      "priorShares": 11405,
+      "change": 460,
+      "pctOut": 0.0215,
+      "action": "Bought"
+    },
+    {
       "fundName": "Mid-Cap Growth Portfolio",
       "registrant": "PACIFIC SELECT FUND",
       "manager": "",
@@ -3983,32 +4035,6 @@
       "priorShares": 17680,
       "change": -6086,
       "pctOut": 0.021,
-      "action": "Sold"
-    },
-    {
-      "fundName": "Innovator Equity Managed Floor ETF",
-      "registrant": "Innovator ETFs Trust",
-      "manager": "",
-      "cik": "1415726",
-      "shares": 11405,
-      "value": 4064286,
-      "reportDate": "2026-07-31",
-      "priorShares": 9295,
-      "change": 2110,
-      "pctOut": 0.0206,
-      "action": "Bought"
-    },
-    {
-      "fundName": "Dunham Focused Large Cap Growth Fund",
-      "registrant": "Dunham Funds",
-      "manager": "",
-      "cik": "1420040",
-      "shares": 11288,
-      "value": 4022592,
-      "reportDate": "2026-07-31",
-      "priorShares": 12127,
-      "change": -839,
-      "pctOut": 0.0204,
       "action": "Sold"
     },
     {
@@ -4074,6 +4100,19 @@
       "priorShares": 14619,
       "change": -3772,
       "pctOut": 0.0196,
+      "action": "Sold"
+    },
+    {
+      "fundName": "Dunham Focused Large Cap Growth Fund",
+      "registrant": "Dunham Funds",
+      "manager": "",
+      "cik": "1420040",
+      "shares": 10633,
+      "value": 3417021,
+      "reportDate": "2026-10-31",
+      "priorShares": 11288,
+      "change": -655,
+      "pctOut": 0.019200000000000002,
       "action": "Sold"
     },
     {
@@ -4766,19 +4805,6 @@
       "action": "Sold"
     },
     {
-      "fundName": "AAM Transformers ETF",
-      "registrant": "ETF Series Solutions",
-      "manager": "",
-      "cik": "1540305",
-      "shares": 5279,
-      "value": 1881224,
-      "reportDate": "2026-07-31",
-      "priorShares": 1763,
-      "change": 3516,
-      "pctOut": 0.0095,
-      "action": "Bought"
-    },
-    {
       "fundName": "Clough Global Dividend and Income Fund",
       "registrant": "CLOUGH GLOBAL DIVIDEND AND INCOME FUND",
       "manager": "",
@@ -4935,6 +4961,19 @@
       "action": "No Change"
     },
     {
+      "fundName": "Invesco RAFI US 1000 ETF",
+      "registrant": "Invesco Exchange-Traded Fund Trust",
+      "manager": "Invesco",
+      "cik": "1209466",
+      "shares": 4320,
+      "value": 1388275,
+      "reportDate": "2026-10-31",
+      "priorShares": 4174,
+      "change": 146,
+      "pctOut": 0.0078,
+      "action": "Bought"
+    },
+    {
       "fundName": "JNL/Mellon Industrials Sector Fund",
       "registrant": "JNL Series Trust",
       "manager": "",
@@ -4946,19 +4985,6 @@
       "change": -280,
       "pctOut": 0.0078,
       "action": "Sold"
-    },
-    {
-      "fundName": "Invesco RAFI US 1000 ETF",
-      "registrant": "Invesco Exchange-Traded Fund Trust",
-      "manager": "Invesco",
-      "cik": "1209466",
-      "shares": 4174,
-      "value": 1487447,
-      "reportDate": "2026-07-31",
-      "priorShares": 3955,
-      "change": 219,
-      "pctOut": 0.0075,
-      "action": "Bought"
     },
     {
       "fundName": "iShares MSCI World ETF",
@@ -5286,6 +5312,19 @@
       "action": "Sold"
     },
     {
+      "fundName": "Indexperts Quality Earnings Focused ETF",
+      "registrant": "SPINNAKER ETF SERIES",
+      "manager": "",
+      "cik": "1484018",
+      "shares": 2968,
+      "value": 953796,
+      "reportDate": "2026-10-31",
+      "priorShares": null,
+      "change": null,
+      "pctOut": 0.005399999999999999,
+      "action": "New"
+    },
+    {
       "fundName": "JNL/Mellon U.S. Stock Market Index Fund",
       "registrant": "JNL Series Trust",
       "manager": "",
@@ -5321,19 +5360,6 @@
       "reportDate": "2026-10-30",
       "priorShares": 3320,
       "change": -538,
-      "pctOut": 0.005,
-      "action": "Sold"
-    },
-    {
-      "fundName": "Alger Dynamic Opportunities Fund",
-      "registrant": "ALGER FUNDS II",
-      "manager": "",
-      "cik": "92751",
-      "shares": 2775,
-      "value": 988899,
-      "reportDate": "2026-07-31",
-      "priorShares": 3268,
-      "change": -493,
       "pctOut": 0.005,
       "action": "Sold"
     },
@@ -5381,13 +5407,13 @@
       "registrant": "ALGER INSTITUTIONAL FUNDS",
       "manager": "",
       "cik": "911415",
-      "shares": 2656,
-      "value": 946492,
-      "reportDate": "2026-07-31",
-      "priorShares": 2490,
-      "change": 166,
-      "pctOut": 0.0048000000000000004,
-      "action": "Bought"
+      "shares": 2600,
+      "value": 835536,
+      "reportDate": "2026-10-30",
+      "priorShares": 2656,
+      "change": -56,
+      "pctOut": 0.004699999999999999,
+      "action": "Sold"
     },
     {
       "fundName": "WisdomTree U.S. Efficient Core Fund",
@@ -5478,6 +5504,19 @@
       "priorShares": 2554,
       "change": -229,
       "pctOut": 0.0042,
+      "action": "Sold"
+    },
+    {
+      "fundName": "AAM Transformers ETF",
+      "registrant": "ETF Series Solutions",
+      "manager": "",
+      "cik": "1540305",
+      "shares": 2283,
+      "value": 733665,
+      "reportDate": "2026-10-31",
+      "priorShares": 5279,
+      "change": -2996,
+      "pctOut": 0.0041,
       "action": "Sold"
     },
     {
@@ -5572,6 +5611,19 @@
       "action": "Sold"
     },
     {
+      "fundName": "Indexperts Gorilla Aggressive Growth ETF",
+      "registrant": "SPINNAKER ETF SERIES",
+      "manager": "",
+      "cik": "1484018",
+      "shares": 1924,
+      "value": 618297,
+      "reportDate": "2026-10-31",
+      "priorShares": null,
+      "change": null,
+      "pctOut": 0.0034999999999999996,
+      "action": "New"
+    },
+    {
       "fundName": "DAC 3D Dividend Growth ETF",
       "registrant": "EA Series Trust",
       "manager": "",
@@ -5631,10 +5683,10 @@
       "shares": 1760,
       "value": 533597,
       "reportDate": "2026-09-30",
-      "priorShares": 2527,
-      "change": -767,
+      "priorShares": null,
+      "change": null,
       "pctOut": 0.0031999999999999997,
-      "action": "Sold"
+      "action": "New"
     },
     {
       "fundName": "First Trust Multi Cap Growth AlphaDEX Fund",
@@ -5832,6 +5884,19 @@
       "action": "Sold"
     },
     {
+      "fundName": "Alger Dynamic Opportunities Fund",
+      "registrant": "ALGER FUNDS II",
+      "manager": "",
+      "cik": "92751",
+      "shares": 1388,
+      "value": 446048,
+      "reportDate": "2026-10-30",
+      "priorShares": 2775,
+      "change": -1387,
+      "pctOut": 0.0025,
+      "action": "Sold"
+    },
+    {
       "fundName": "PD Large-Cap Growth Index Portfolio",
       "registrant": "PACIFIC SELECT FUND",
       "manager": "",
@@ -5902,8 +5967,8 @@
       "manager": "",
       "cik": "764859",
       "shares": 1280,
-      "value": 456141,
-      "reportDate": "2026-07-31",
+      "value": 411341,
+      "reportDate": "2026-10-31",
       "priorShares": 1280,
       "change": 0,
       "pctOut": 0.0023,
@@ -6950,6 +7015,19 @@
       "action": "Bought"
     },
     {
+      "fundName": "Knights of Columbus U.S. ALL CAP INDEX FUND",
+      "registrant": "ADVISORS' INNER CIRCLE III",
+      "manager": "",
+      "cik": "1593547",
+      "shares": 255,
+      "value": 81947,
+      "reportDate": "2026-10-31",
+      "priorShares": 241,
+      "change": 14,
+      "pctOut": 0.0005,
+      "action": "Bought"
+    },
+    {
       "fundName": "Destinations Small-Mid Cap Equity Fund",
       "registrant": "Brinker Capital Destinations Trust",
       "manager": "",
@@ -6963,15 +7041,15 @@
       "action": "Bought"
     },
     {
-      "fundName": "Knights of Columbus U.S. ALL CAP INDEX FUND",
-      "registrant": "ADVISORS' INNER CIRCLE III",
+      "fundName": "Innovator Equity Managed 10 Buffer ETF",
+      "registrant": "Innovator ETFs Trust",
       "manager": "",
-      "cik": "1593547",
-      "shares": 241,
-      "value": 85883,
-      "reportDate": "2026-07-31",
-      "priorShares": 236,
-      "change": 5,
+      "cik": "1415726",
+      "shares": 240,
+      "value": 77126,
+      "reportDate": "2026-10-31",
+      "priorShares": 204,
+      "change": 36,
       "pctOut": 0.00039999999999999996,
       "action": "Bought"
     },
@@ -7015,32 +7093,6 @@
       "action": "No Change"
     },
     {
-      "fundName": "Innovator Equity Managed 10 Buffer ETF",
-      "registrant": "Innovator ETFs Trust",
-      "manager": "",
-      "cik": "1415726",
-      "shares": 204,
-      "value": 72697,
-      "reportDate": "2026-07-31",
-      "priorShares": 126,
-      "change": 78,
-      "pctOut": 0.00039999999999999996,
-      "action": "Bought"
-    },
-    {
-      "fundName": "AMT Diversified Equity Fund",
-      "registrant": "ADVISER MANAGED TRUST",
-      "manager": "",
-      "cik": "1502608",
-      "shares": 202,
-      "value": 71985,
-      "reportDate": "2026-07-31",
-      "priorShares": 202,
-      "change": 0,
-      "pctOut": 0.00039999999999999996,
-      "action": "No Change"
-    },
-    {
       "fundName": "State Street Balanced Index Fund",
       "registrant": "STATE STREET INSTITUTIONAL INVESTMENT TRUST",
       "manager": "State Street",
@@ -7078,6 +7130,19 @@
       "change": 3,
       "pctOut": 0.00039999999999999996,
       "action": "Bought"
+    },
+    {
+      "fundName": "AMT Diversified Equity Fund",
+      "registrant": "ADVISER MANAGED TRUST",
+      "manager": "",
+      "cik": "1502608",
+      "shares": 185,
+      "value": 59452,
+      "reportDate": "2026-10-31",
+      "priorShares": 202,
+      "change": -17,
+      "pctOut": 0.00030000000000000003,
+      "action": "Sold"
     },
     {
       "fundName": "Wilshire 5000 Index Fund",
@@ -7249,19 +7314,6 @@
       "action": "Sold"
     },
     {
-      "fundName": "AAM Sawgrass U.S. Large Cap Quality Growth ETF",
-      "registrant": "ETF Series Solutions",
-      "manager": "",
-      "cik": "1540305",
-      "shares": 126,
-      "value": 44901,
-      "reportDate": "2026-07-31",
-      "priorShares": 152,
-      "change": -26,
-      "pctOut": 0.00019999999999999998,
-      "action": "Sold"
-    },
-    {
       "fundName": "iShares MSCI Kokusai ETF",
       "registrant": "iShares Trust",
       "manager": "BlackRock",
@@ -7297,6 +7349,19 @@
       "reportDate": "2026-09-30",
       "priorShares": 123,
       "change": -19,
+      "pctOut": 0.00019999999999999998,
+      "action": "Sold"
+    },
+    {
+      "fundName": "AAM Sawgrass U.S. Large Cap Quality Growth ETF",
+      "registrant": "ETF Series Solutions",
+      "manager": "",
+      "cik": "1540305",
+      "shares": 102,
+      "value": 32779,
+      "reportDate": "2026-10-31",
+      "priorShares": 126,
+      "change": -24,
       "pctOut": 0.00019999999999999998,
       "action": "Sold"
     },
@@ -7721,13 +7786,13 @@
       "registrant": "Innovator ETFs Trust",
       "manager": "",
       "cik": "1415726",
-      "shares": 6,
-      "value": 2138,
-      "reportDate": "2026-07-31",
-      "priorShares": 5,
-      "change": 1,
+      "shares": 5,
+      "value": 1607,
+      "reportDate": "2026-10-31",
+      "priorShares": 6,
+      "change": -1,
       "pctOut": 0,
-      "action": "Bought"
+      "action": "Sold"
     },
     {
       "fundName": "Global X U.S. 500 ETF",
